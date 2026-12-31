@@ -1,0 +1,10 @@
+# KERNO PHASE 7.6 RELEASE ARTIFACTS (2026-12-27T09:25:02Z)
+# Operating configuration: KERNO_CORE (LLM disabled, no GGUF, no llama.cpp, no cloud AI)
+# Git metadata: NOT PRESENT (is_git_repo = false; source-to-binary signed provenance unavailable)
+d29243e046bedc150e50b74034f619da5eaefd208bb7d976193b0631d0ce8c07  release/cli/windows-x86_64/kerno.exe  (6371840 bytes / 6.08 MiB)
+654d82feb4f076136f4490754573a3aa4e8c8e03d8cbbb988204b851b963aa8b  release/windows/kerno-desktop.exe  (10180096 bytes / 9.71 MiB)
+86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5  release/windows/WebView2Loader.dll  (160880 bytes / 0.15 MiB)
+# Pre-Phase-7.6 baseline (Phase 7.5 v0.3.1):
+# 2a3c89836610f527586d3d445489fbfe961d42692e4de454d0a79f86e7630835  release/cli/windows-x86_64/kerno.exe  (6371840 bytes)
+# 637f914cd119ca6a8ef6bff2042050321898230c67b59b0aa50df797f8769170  release/windows/kerno-desktop.exe  (10179072 bytes)
+# Note: release/windows/WebView2Loader.dll was MISSING prior to Phase 7.6 staging fix.

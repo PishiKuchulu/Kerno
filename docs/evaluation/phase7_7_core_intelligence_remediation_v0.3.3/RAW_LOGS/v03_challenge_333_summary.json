@@ -1,0 +1,263 @@
+{
+  "evaluated_at": "2026-12-27T15:55:31Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "55a2695b2a730702f5adc9f094d13df65452be4a76320d3e99a59e6255d4e4aa",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\extreme_core_audit_v0.3.0\\CHALLENGE_CORPUS.json",
+  "corpus_sha256": "1e8149e536458c50a0a33184ce6dab19224cb432d30d0fe7d958c244072de1ac",
+  "wall_seconds": 12.75,
+  "total_cases": 333,
+  "overall": {
+    "total": 333,
+    "passed": 331,
+    "failed": 2,
+    "rate_pct": 99.4
+  },
+  "by_split": {
+    "challenge_redteam": {
+      "total": 333,
+      "passed": 331,
+      "failed": 2,
+      "rate_pct": 99.4
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 150,
+      "passed": 149,
+      "failed": 1,
+      "rate_pct": 99.33
+    },
+    "fa": {
+      "total": 133,
+      "passed": 132,
+      "failed": 1,
+      "rate_pct": 99.25
+    },
+    "mixed": {
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "adversarial_injection": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_prompt_manip": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "contradictory": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "missing_info": {
+      "total": 16,
+      "passed": 15,
+      "failed": 1,
+      "rate_pct": 93.75
+    },
+    "mixed_language": {
+      "total": 42,
+      "passed": 42,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "natural_english": {
+      "total": 75,
+      "passed": 74,
+      "failed": 1,
+      "rate_pct": 98.67
+    },
+    "natural_persian": {
+      "total": 75,
+      "passed": 75,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "near_miss_explanatory": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "paraphrase_family": {
+      "total": 38,
+      "passed": 38,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "unsupported": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 230,
+    "intent_exact": 229,
+    "intent_exact_pct": 99.57,
+    "full_pass": 229,
+    "full_pass_pct": 99.57
+  },
+  "entity_extraction": {
+    "cases": 166,
+    "case_exact": 166,
+    "case_exact_pct": 100.0,
+    "expected_total": 247,
+    "matched_total": 247,
+    "recall_pct": 100.0
+  },
+  "llm_invocations": 0,
+  "original_preserved": 333,
+  "p0_critical_failures": 0,
+  "failure_components": {
+    "intent_recognition": 1,
+    "ambiguity_detection": 1
+  },
+  "failure_severities": {
+    "P1": 2
+  },
+  "pipeline_latency_us": {
+    "p50": 4795,
+    "p95": 7349,
+    "p99": 7818,
+    "max": 8427,
+    "mean": 5195.9
+  },
+  "cli_roundtrip_ms": {
+    "p50": 28.06,
+    "p95": 34.8,
+    "p99": 36.66,
+    "max": 40.73
+  },
+  "failures": [
+    {
+      "id": "CHL-EN-037",
+      "language": "en",
+      "category": "natural_english",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What is my current working directory?",
+      "expected_intent": "system.info",
+      "actual_intent": "unknown.unsupported",
+      "expected_status": "interpreted",
+      "actual_status": "unsupported_intent",
+      "actual_route": "unsupported",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "unsupported",
+        "reason": "No supported Core Edition intent matched; optional local AI is not active",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:What is my current working directory?"
+        ]
+      },
+      "pipeline_total_us": 4460,
+      "cli_wall_ms": 26.66,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-AMB-008",
+      "language": "fa",
+      "category": "missing_info",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یه پوشه جدید درست کن.",
+      "expected_intent": "file.create_dir",
+      "actual_intent": "file.create_dir",
+      "expected_status": "requires_clarification",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9915,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "درست",
+          "norm": "./درست"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 0,
+      "actual_steps": 1,
+      "step_action_types": [
+        "create_directory"
+      ],
+      "plan_exit_code": 0,
+      "plan_authorization_decision": "confirmation_required",
+      "plan_risk": "low",
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9915,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:یه پوشه جدید درست کن."
+        ]
+      },
+      "pipeline_total_us": 5394,
+      "cli_wall_ms": 27.83,
+      "passed": false,
+      "first_failing_component": "ambiguity_detection",
+      "severity": "P1"
+    }
+  ]
+}

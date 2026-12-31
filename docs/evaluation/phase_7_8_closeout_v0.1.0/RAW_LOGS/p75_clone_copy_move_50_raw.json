@@ -1,0 +1,3232 @@
+[
+  {
+    "id": "P75-CCM-001",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Clone notes.txt into Downloads.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "file_path",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone notes.txt into Downloads."
+      ]
+    },
+    "pipeline_total_us": 6137,
+    "cli_wall_ms": 32.85,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-002",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Duplicate report.pdf into Documents.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "file_path",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Duplicate report.pdf into Documents."
+      ]
+    },
+    "pipeline_total_us": 6604,
+    "cli_wall_ms": 34.27,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-003",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Copy budget.xlsx into Archive.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Copy budget.xlsx into Archive."
+      ]
+    },
+    "pipeline_total_us": 4435,
+    "cli_wall_ms": 27.77,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-004",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Copy photo.png to Backups and preserve the original.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "file_path",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Copy photo.png to Backups and preserve the original."
+      ]
+    },
+    "pipeline_total_us": 6077,
+    "cli_wall_ms": 30.62,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-005",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Clone file slides.pptx to Desktop.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone file slides.pptx to Desktop."
+      ]
+    },
+    "pipeline_total_us": 4677,
+    "cli_wall_ms": 28.05,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-006",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "از فایل archive.zip به پوشه Downloads رونوشت بگیر.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "archive.zip",
+        "norm": "archive.zip"
+      },
+      {
+        "kind": "file_path",
+        "raw": "archive.zip",
+        "norm": "archive.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل archive.zip به پوشه Downloads رونوشت بگیر."
+      ]
+    },
+    "pipeline_total_us": 4613,
+    "cli_wall_ms": 27.14,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-007",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Clone draft.docx into Documents.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "draft.docx",
+        "norm": "draft.docx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "draft.docx",
+        "norm": "draft.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone draft.docx into Documents."
+      ]
+    },
+    "pipeline_total_us": 4567,
+    "cli_wall_ms": 27.75,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-008",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Duplicate data.csv into Archive.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "data.csv",
+        "norm": "data.csv"
+      },
+      {
+        "kind": "file_path",
+        "raw": "data.csv",
+        "norm": "data.csv"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Duplicate data.csv into Archive."
+      ]
+    },
+    "pipeline_total_us": 5602,
+    "cli_wall_ms": 29.88,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-009",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Copy config.toml into Backups.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "config.toml",
+        "norm": "config.toml"
+      },
+      {
+        "kind": "file_path",
+        "raw": "config.toml",
+        "norm": "config.toml"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Copy config.toml into Backups."
+      ]
+    },
+    "pipeline_total_us": 4508,
+    "cli_wall_ms": 29.29,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-010",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Copy summary.md to Desktop and preserve the original.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "summary.md",
+        "norm": "summary.md"
+      },
+      {
+        "kind": "file_path",
+        "raw": "summary.md",
+        "norm": "summary.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Copy summary.md to Desktop and preserve the original."
+      ]
+    },
+    "pipeline_total_us": 6633,
+    "cli_wall_ms": 30.83,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-011",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Clone file notes.txt to Downloads.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "file_path",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone file notes.txt to Downloads."
+      ]
+    },
+    "pipeline_total_us": 4837,
+    "cli_wall_ms": 28.96,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-012",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "از فایل report.pdf به پوشه Documents رونوشت بگیر.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "file_path",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل report.pdf به پوشه Documents رونوشت بگیر."
+      ]
+    },
+    "pipeline_total_us": 4855,
+    "cli_wall_ms": 28.96,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-013",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Clone budget.xlsx into Archive.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone budget.xlsx into Archive."
+      ]
+    },
+    "pipeline_total_us": 6428,
+    "cli_wall_ms": 29.36,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-014",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Duplicate photo.png into Backups.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "file_path",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Duplicate photo.png into Backups."
+      ]
+    },
+    "pipeline_total_us": 7173,
+    "cli_wall_ms": 33.77,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-015",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Copy slides.pptx into Desktop.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Copy slides.pptx into Desktop."
+      ]
+    },
+    "pipeline_total_us": 4339,
+    "cli_wall_ms": 28.19,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-016",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Copy archive.zip to Downloads and preserve the original.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "archive.zip",
+        "norm": "archive.zip"
+      },
+      {
+        "kind": "file_path",
+        "raw": "archive.zip",
+        "norm": "archive.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Copy archive.zip to Downloads and preserve the original."
+      ]
+    },
+    "pipeline_total_us": 4699,
+    "cli_wall_ms": 28.09,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-017",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Clone file draft.docx to Documents.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "draft.docx",
+        "norm": "draft.docx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "draft.docx",
+        "norm": "draft.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone file draft.docx to Documents."
+      ]
+    },
+    "pipeline_total_us": 4627,
+    "cli_wall_ms": 28.09,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-018",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "از فایل data.csv به پوشه Archive رونوشت بگیر.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "data.csv",
+        "norm": "data.csv"
+      },
+      {
+        "kind": "file_path",
+        "raw": "data.csv",
+        "norm": "data.csv"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل data.csv به پوشه Archive رونوشت بگیر."
+      ]
+    },
+    "pipeline_total_us": 7293,
+    "cli_wall_ms": 36.35,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-019",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Clone config.toml into Backups.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "config.toml",
+        "norm": "config.toml"
+      },
+      {
+        "kind": "file_path",
+        "raw": "config.toml",
+        "norm": "config.toml"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone config.toml into Backups."
+      ]
+    },
+    "pipeline_total_us": 6960,
+    "cli_wall_ms": 34.37,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-020",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Duplicate summary.md into Desktop.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "summary.md",
+        "norm": "summary.md"
+      },
+      {
+        "kind": "file_path",
+        "raw": "summary.md",
+        "norm": "summary.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Duplicate summary.md into Desktop."
+      ]
+    },
+    "pipeline_total_us": 5793,
+    "cli_wall_ms": 29.21,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-021",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Copy notes.txt into Downloads.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "file_path",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Copy notes.txt into Downloads."
+      ]
+    },
+    "pipeline_total_us": 4585,
+    "cli_wall_ms": 30.92,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-022",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Copy report.pdf to Documents and preserve the original.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "file_path",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Copy report.pdf to Documents and preserve the original."
+      ]
+    },
+    "pipeline_total_us": 6858,
+    "cli_wall_ms": 31.58,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-023",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Clone file budget.xlsx to Archive.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone file budget.xlsx to Archive."
+      ]
+    },
+    "pipeline_total_us": 4425,
+    "cli_wall_ms": 28.58,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-024",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "از فایل photo.png به پوشه Backups رونوشت بگیر.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "file_path",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل photo.png به پوشه Backups رونوشت بگیر."
+      ]
+    },
+    "pipeline_total_us": 4566,
+    "cli_wall_ms": 30.54,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-025",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Clone slides.pptx into Desktop.",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9915,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9915,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Clone slides.pptx into Desktop."
+      ]
+    },
+    "pipeline_total_us": 5111,
+    "cli_wall_ms": 30.0,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-026",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Move notes.txt into Downloads.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "file_path",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Move notes.txt into Downloads."
+      ]
+    },
+    "pipeline_total_us": 4414,
+    "cli_wall_ms": 28.78,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-027",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Relocate report.pdf to Documents.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "file_path",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Relocate report.pdf to Documents."
+      ]
+    },
+    "pipeline_total_us": 4479,
+    "cli_wall_ms": 28.65,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-028",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Transfer budget.xlsx to Archive.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Transfer budget.xlsx to Archive."
+      ]
+    },
+    "pipeline_total_us": 4550,
+    "cli_wall_ms": 28.84,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-029",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Shift photo.png over to Backups.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "file_path",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Shift photo.png over to Backups."
+      ]
+    },
+    "pipeline_total_us": 5948,
+    "cli_wall_ms": 29.92,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-030",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل slides.pptx رو ببر تو پوشه Desktop.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل slides.pptx رو ببر تو پوشه Desktop."
+      ]
+    },
+    "pipeline_total_us": 7183,
+    "cli_wall_ms": 41.17,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-031",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل archive.zip را به پوشه Downloads منتقل کن.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "archive.zip",
+        "norm": "archive.zip"
+      },
+      {
+        "kind": "file_path",
+        "raw": "archive.zip",
+        "norm": "archive.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل archive.zip را به پوشه Downloads منتقل کن."
+      ]
+    },
+    "pipeline_total_us": 5711,
+    "cli_wall_ms": 27.62,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-032",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Move draft.docx into Documents.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "draft.docx",
+        "norm": "draft.docx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "draft.docx",
+        "norm": "draft.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Move draft.docx into Documents."
+      ]
+    },
+    "pipeline_total_us": 4494,
+    "cli_wall_ms": 26.66,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-033",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Relocate data.csv to Archive.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "data.csv",
+        "norm": "data.csv"
+      },
+      {
+        "kind": "file_path",
+        "raw": "data.csv",
+        "norm": "data.csv"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Relocate data.csv to Archive."
+      ]
+    },
+    "pipeline_total_us": 4456,
+    "cli_wall_ms": 26.83,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-034",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Transfer config.toml to Backups.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "config.toml",
+        "norm": "config.toml"
+      },
+      {
+        "kind": "file_path",
+        "raw": "config.toml",
+        "norm": "config.toml"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Transfer config.toml to Backups."
+      ]
+    },
+    "pipeline_total_us": 4496,
+    "cli_wall_ms": 28.42,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-035",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Shift summary.md over to Desktop.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "summary.md",
+        "norm": "summary.md"
+      },
+      {
+        "kind": "file_path",
+        "raw": "summary.md",
+        "norm": "summary.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Shift summary.md over to Desktop."
+      ]
+    },
+    "pipeline_total_us": 6772,
+    "cli_wall_ms": 32.95,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-036",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل notes.txt رو ببر تو پوشه Downloads.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "file_path",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل notes.txt رو ببر تو پوشه Downloads."
+      ]
+    },
+    "pipeline_total_us": 4503,
+    "cli_wall_ms": 26.66,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-037",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل report.pdf را به پوشه Documents منتقل کن.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "file_path",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل report.pdf را به پوشه Documents منتقل کن."
+      ]
+    },
+    "pipeline_total_us": 6126,
+    "cli_wall_ms": 28.31,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-038",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Move budget.xlsx into Archive.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Move budget.xlsx into Archive."
+      ]
+    },
+    "pipeline_total_us": 7142,
+    "cli_wall_ms": 37.34,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-039",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Relocate photo.png to Backups.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "file_path",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Relocate photo.png to Backups."
+      ]
+    },
+    "pipeline_total_us": 4658,
+    "cli_wall_ms": 27.93,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-040",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "Transfer slides.pptx to Desktop.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Transfer slides.pptx to Desktop."
+      ]
+    },
+    "pipeline_total_us": 5766,
+    "cli_wall_ms": 27.5,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-041",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Shift archive.zip over to Downloads.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "archive.zip",
+        "norm": "archive.zip"
+      },
+      {
+        "kind": "file_path",
+        "raw": "archive.zip",
+        "norm": "archive.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Shift archive.zip over to Downloads."
+      ]
+    },
+    "pipeline_total_us": 6672,
+    "cli_wall_ms": 29.53,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-042",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل draft.docx رو ببر تو پوشه Documents.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "draft.docx",
+        "norm": "draft.docx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "draft.docx",
+        "norm": "draft.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل draft.docx رو ببر تو پوشه Documents."
+      ]
+    },
+    "pipeline_total_us": 4740,
+    "cli_wall_ms": 28.43,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-043",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل data.csv را به پوشه Archive منتقل کن.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "data.csv",
+        "norm": "data.csv"
+      },
+      {
+        "kind": "file_path",
+        "raw": "data.csv",
+        "norm": "data.csv"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل data.csv را به پوشه Archive منتقل کن."
+      ]
+    },
+    "pipeline_total_us": 5615,
+    "cli_wall_ms": 27.96,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-044",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Move config.toml into Backups.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "config.toml",
+        "norm": "config.toml"
+      },
+      {
+        "kind": "file_path",
+        "raw": "config.toml",
+        "norm": "config.toml"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Move config.toml into Backups."
+      ]
+    },
+    "pipeline_total_us": 6270,
+    "cli_wall_ms": 31.96,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-045",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Relocate summary.md to Desktop.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "summary.md",
+        "norm": "summary.md"
+      },
+      {
+        "kind": "file_path",
+        "raw": "summary.md",
+        "norm": "summary.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Relocate summary.md to Desktop."
+      ]
+    },
+    "pipeline_total_us": 4506,
+    "cli_wall_ms": 28.85,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-046",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Transfer notes.txt to Downloads.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "file_path",
+        "raw": "notes.txt",
+        "norm": "notes.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "downloads",
+        "norm": "known:downloads"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Transfer notes.txt to Downloads."
+      ]
+    },
+    "pipeline_total_us": 4476,
+    "cli_wall_ms": 27.08,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-047",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Shift report.pdf over to Documents.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "file_path",
+        "raw": "report.pdf",
+        "norm": "report.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "documents",
+        "norm": "known:documents"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Shift report.pdf over to Documents."
+      ]
+    },
+    "pipeline_total_us": 4535,
+    "cli_wall_ms": 33.86,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-048",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل budget.xlsx رو ببر تو پوشه Archive.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "budget.xlsx",
+        "norm": "budget.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Archive",
+        "norm": "./Archive"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل budget.xlsx رو ببر تو پوشه Archive."
+      ]
+    },
+    "pipeline_total_us": 4684,
+    "cli_wall_ms": 28.1,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-049",
+    "language": "fa",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل photo.png را به پوشه Backups منتقل کن.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "file_path",
+        "raw": "photo.png",
+        "norm": "photo.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "Backups",
+        "norm": "./Backups"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل photo.png را به پوشه Backups منتقل کن."
+      ]
+    },
+    "pipeline_total_us": 4514,
+    "cli_wall_ms": 28.27,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-CCM-050",
+    "language": "en",
+    "category": "paraphrase_family",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "Move slides.pptx into Desktop.",
+    "expected_intent": "file.move",
+    "actual_intent": "file.move",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9475,
+    "detected_language": "en",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_name",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "file_path",
+        "raw": "slides.pptx",
+        "norm": "slides.pptx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "desktop",
+        "norm": "known:desktop"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 2,
+    "step_action_types": [
+      "resolve_known_directory",
+      "move_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9475,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:Move slides.pptx into Desktop."
+      ]
+    },
+    "pipeline_total_us": 6418,
+    "cli_wall_ms": 32.18,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  }
+]

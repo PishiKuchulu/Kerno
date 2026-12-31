@@ -1,0 +1,53 @@
+{
+  "product": "Kerno",
+  "version": "0.1.0",
+  "edition": "KERNO_CORE",
+  "distribution_form": "staged_portable_release_build",
+  "installer_available": false,
+  "audit_phase": "phase_7_9_release_readiness_v0.1.0",
+  "release_decision": "CORE_RELEASE_BLOCKED",
+  "verified_host": {
+    "os": "Windows 10 Pro",
+    "version": "10.0.19045",
+    "arch": "x86_64",
+    "webview2_runtime_version": "158.0.4370.33",
+    "is_git_repo": false
+  },
+  "artifacts": [
+    {
+      "path": "cli/windows-x86_64/kerno.exe",
+      "size_bytes": 6412288,
+      "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+      "subsystem": "WINDOWS_CUI",
+      "arch": "x86_64",
+      "sha256sums_match": true
+    },
+    {
+      "path": "windows/kerno-desktop.exe",
+      "size_bytes": 10220032,
+      "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+      "subsystem": "WINDOWS_GUI",
+      "arch": "x86_64",
+      "sha256sums_match": true
+    },
+    {
+      "path": "windows/WebView2Loader.dll",
+      "size_bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "subsystem": "DLL",
+      "arch": "x86_64",
+      "sha256sums_match": true
+    }
+  ],
+  "blockers": [
+    "P79-003 (FAIL): root release/RELEASE_MANIFEST.json carries stale Stage 5 hashes/sizes for kerno.exe and kerno-desktop.exe and omits WebView2Loader.dll",
+    "P79-016 (FAIL): documentation drift (release/README.md, release/RELEASE_NOTES.md stale sizes; docs/INSTALLATION.md omits WebView2Loader.dll for portable Desktop; 'Windows 11' claim vs verified Windows 10 Pro 10.0.19045)",
+    "P79-010 (BLOCKED_ENVIRONMENT): OS-level airgap test (NIC disabled / Windows Firewall block) not executed without owner authorization; child msedgewebview2.exe made 1 TLS connection to 150.171.22.17:443 / login.live.com in Run 1 (Kerno Rust binaries made 0 outbound calls)"
+  ],
+  "platform_limitations": [
+    "Linux native runtime/CI verification: BLOCKED_ENVIRONMENT (no native runner or WSL distro)",
+    "macOS native runtime/CI verification: BLOCKED_ENVIRONMENT (no native runner)",
+    "Conventional installer (MSI/NSIS/DEB/DMG): not built; portable staged binaries only"
+  ],
+  "phase_8_started": false
+}

@@ -1,0 +1,16 @@
+[package]
+name = "command-i18n"
+description = "Bilingual Persian and English localization, script detection, and non-destructive Unicode normalization for COMMAND."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+command-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+unicode-normalization.workspace = true

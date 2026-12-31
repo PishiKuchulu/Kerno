@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T12:26:57Z",
+  "product": "Kerno",
+  "version": "0.1.0",
+  "edition": "KERNO_CORE",
+  "distribution_form": "staged_portable_release_build",
+  "qualified_platform": "Windows 10 Pro 10.0.19045 x86_64",
+  "webview2_runtime_verified": "158.0.4370.33",
+  "release_decision": "CORE_PORTABLE_RELEASE_READY",
+  "decision_statement": "Qualified for staged portable Kerno 0.1.0 KERNO_CORE release on Windows 10 Pro 10.0.19045 x86_64 under approved waiver WAIVER-P79-010-CORE-L1-v0.1.0. This decision does not qualify Strict Offline or establish complete process-tree airgap compliance.",
+  "waiver": {
+    "id": "WAIVER-P79-010-CORE-L1-v0.1.0",
+    "status": "APPROVED",
+    "approval_date": "2026-12-28",
+    "approval_source": "Explicit project-owner authorization provided in the active project conversation",
+    "digital_signature_claimed": false,
+    "pfp_authority_verdict": "SUFFICIENT_UNDER_PFP_V5_8_0",
+    "original_proposal": {
+      "path": "docs/evaluation/dual_offline_policy_v0.1.0/P79_010_WAIVER_PROPOSAL.md",
+      "size_bytes": 6802,
+      "sha256": "8cdb6413d259d80f4bbd87975f1e28822f27e58802b7b52554f6e3b605b8002b",
+      "modified": false
+    },
+    "p79_010_core_offline_status": "WAIVED_WITH_APPROVED_SCOPE_EXCEPTION",
+    "p79_010_strict_offline_status": "BLOCKED_ENVIRONMENT",
+    "strict_offline_implementation": "NOT_IMPLEMENTED",
+    "strict_offline_qualification": "NOT_QUALIFIED",
+    "phase_8_status": "NOT_STARTED"
+  },
+  "live_verification": {
+    "cargo_test_workspace_offline": {
+      "command": "cargo test --workspace --offline",
+      "exit_code": 0,
+      "suites": 41,
+      "passed": 118,
+      "failed": 0,
+      "ignored": 0
+    },
+    "frontend_typecheck": {
+      "command": "npm.cmd run typecheck (apps/command-desktop)",
+      "exit_code": 0
+    },
+    "frontend_vitest": {
+      "command": "npm.cmd test (apps/command-desktop)",
+      "exit_code": 0,
+      "test_files_passed": 1,
+      "tests_passed": 5,
+      "tests_failed": 0
+    },
+    "release_manifest_verified": "9/9",
+    "sha256sums_verified_utf8_sig": "3/3",
+    "binaries_unchanged": "4/4",
+    "webview2_loader_colocated": true,
+    "public_disclosures_verified": "21/21",
+    "pfp_runtime_dependencies": 0,
+    "core_gguf_files": 0,
+    "immutable_baseline_preserved": "527/527",
+    "dual_offline_policy_preserved": "12/12"
+  },
+  "updated_release_docs": [
+    {
+      "path": "release/README.md",
+      "before_size": 2103,
+      "before_sha256": "4bdd68a35cce7ae2cce01a58b1d1a173f70a50811133689ec3538cc362779f83",
+      "after_size": 3819,
+      "after_sha256": "d9245cebd2c975b6328a6a3d072331e31b01c1a8d87252dbd41034ffa2189adb"
+    },
+    {
+      "path": "release/RELEASE_NOTES.md",
+      "before_size": 3402,
+      "before_sha256": "64f88421e5e7762926031ed9719da1f3d9e902d984a95d7a110a86443d05e8fe",
+      "after_size": 4403,
+      "after_sha256": "9048c4be620881be7a033c982bd4f83257891024aa0aa71524abe9ba311628b3"
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "before_size": 6673,
+      "before_sha256": "2ed87ac07db3141bd8ff4213fbb1765b53cf18b9720e56d91348fe42048783b6",
+      "after_size": 7894,
+      "after_sha256": "b56de357df1a2dab86181d630319483364b1931a875f57c0a7d60fe80b353e67"
+    },
+    {
+      "path": "release/RELEASE_MANIFEST.json",
+      "before_size": 2792,
+      "before_sha256": "4d6881ed9d81c49c8794827534e58ed2e7fb80e32f8da5d48cb1eac56070f721",
+      "after_size": 3612,
+      "after_sha256": "efdb630577e9253dc71437686a5d04ef466fac4b0ff719d09610037163227423"
+    }
+  ],
+  "release_manifest_artifacts": [
+    {
+      "path": "release/windows/kerno-desktop.exe",
+      "size_bytes": 10220032,
+      "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+      "matches_release_manifest": true
+    },
+    {
+      "path": "release/windows/WebView2Loader.dll",
+      "size_bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "matches_release_manifest": true
+    },
+    {
+      "path": "release/cli/windows-x86_64/kerno.exe",
+      "size_bytes": 6412288,
+      "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+      "matches_release_manifest": true
+    },
+    {
+      "path": "release/SBOM/kerno-0.1.0-sbom.cdx.json",
+      "size_bytes": 163930,
+      "sha256": "d13006becd92b751caacd6affb1ac3be84939191d091b267321bd860d60a366f",
+      "matches_release_manifest": true
+    },
+    {
+      "path": "release/LICENSES/THIRD_PARTY_LICENSES.md",
+      "size_bytes": 37620,
+      "sha256": "bea6aa9583c7d2e374d77ce6356bc2fc54507fb750e5a75b3606e02c6d6f4fc3",
+      "matches_release_manifest": true
+    },
+    {
+      "path": "release/model-installation/MODEL_SETUP_GUIDE.md",
+      "size_bytes": 4759,
+      "sha256": "e97c5cdebcf85e708bdcfeddb939340a13a799dfc816b82d702f2faaed54ea9d",
+      "matches_release_manifest": true
+    },
+    {
+      "path": "release/README.md",
+      "size_bytes": 3819,
+      "sha256": "d9245cebd2c975b6328a6a3d072331e31b01c1a8d87252dbd41034ffa2189adb",
+      "matches_release_manifest": true
+    },
+    {
+      "path": "release/RELEASE_NOTES.md",
+      "size_bytes": 4403,
+      "sha256": "9048c4be620881be7a033c982bd4f83257891024aa0aa71524abe9ba311628b3",
+      "matches_release_manifest": true
+    },
+    {
+      "path": "release/SHA256SUMS.txt",
+      "size_bytes": 286,
+      "sha256": "c4701609a02673e336774892d522fde6821985a883109261e70247c08881aaca",
+      "matches_release_manifest": true
+    }
+  ],
+  "authorization_documents": [
+    {
+      "file": "OWNER_APPROVAL_RECORD.md",
+      "size_bytes": 2497,
+      "sha256": "d28fded3ea22406e5d58f3601e2886b4889ca12f7bbc01a5faad73c2fb2a107e"
+    },
+    {
+      "file": "WAIVER_FINAL_APPROVAL_RECORD.md",
+      "size_bytes": 3906,
+      "sha256": "9f70d34a1bba58ae5d002ce659a1dc2efcc2f42fdb933e4c347ce334d0f327b1"
+    },
+    {
+      "file": "PFP_AUTHORITY_VERIFICATION.md",
+      "size_bytes": 3605,
+      "sha256": "9415be0a6409a46fb46332afb049d390df16282a1f8b675fe371e710de967f44"
+    },
+    {
+      "file": "P79_010_SCOPE_AND_STATUS.md",
+      "size_bytes": 2780,
+      "sha256": "74593862573188b67fdc55c9a3c8ea799fc1bbe2b125035feb835ff3ca75cb90"
+    },
+    {
+      "file": "PUBLIC_RELEASE_DISCLOSURE_VERIFICATION.md",
+      "size_bytes": 3223,
+      "sha256": "4fb86fce7b0e447724cf700d8d79e16e4d900a28b0441c0986ab19a50f6ea879"
+    },
+    {
+      "file": "FINAL_RELEASE_REQUALIFICATION.md",
+      "size_bytes": 5070,
+      "sha256": "47a6cd144fcc0200b17b4319a7c943a10f092584c079b7b0f8815edcbe9108b0"
+    },
+    {
+      "file": "RELEASE_AUTHORIZATION_DECISION.md",
+      "size_bytes": 2580,
+      "sha256": "371c0ef7d090a571c343a17e827b935e4f9c5e87f95f4ffa21de6600f4b525d3"
+    }
+  ]
+}

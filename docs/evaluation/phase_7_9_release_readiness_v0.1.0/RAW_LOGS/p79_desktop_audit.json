@@ -1,0 +1,29 @@
+﻿{
+    "launched":  true,
+    "pid":  2636,
+    "window_found":  true,
+    "window_title":  "Kerno",
+    "webview2_rendered":  true,
+    "core_ready_visible":  true,
+    "optional_ai_not_installed_visible":  true,
+    "persian_switch_ok":  true,
+    "english_restore_ok":  true,
+    "clean_close_ok":  true,
+    "relaunch_ok":  true,
+    "relaunch_clean_close_ok":  true,
+    "remote_tcp_connections":  [
+
+                               ],
+    "child_process_names":  [
+                                "msedgewebview2.exe"
+                            ],
+    "unexpected_shell_children":  [
+
+                                  ],
+    "new_dns_entries":  [
+
+                        ],
+    "profile_db_exists":  true,
+    "profile_db_integrity":  "ok",
+    "dev_profile_untouched":  true
+}

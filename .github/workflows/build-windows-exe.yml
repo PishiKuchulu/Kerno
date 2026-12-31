@@ -1,0 +1,96 @@
+name: Build Windows EXE (Kerno Core)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-windows-exe:
+    name: Build Windows x64 EXE
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: "apps/command-desktop/package-lock.json"
+
+      - name: Build Desktop Frontend Bundle
+        working-directory: apps/command-desktop
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Install Rust stable toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build kerno.exe and kerno-desktop.exe (release, path-remapped)
+        shell: pwsh
+        run: |
+          $cargoHome = if ($env:CARGO_HOME) { $env:CARGO_HOME } else { Join-Path $env:USERPROFILE '.cargo' }
+          $userProfile = $env:USERPROFILE
+          $workspace = $env:GITHUB_WORKSPACE
+          $rustFlags = @(
+            "--remap-path-prefix=$userProfile=/user",
+            "--remap-path-prefix=$($userProfile.Replace('\', '/'))=/user",
+            "--remap-path-prefix=$cargoHome=/cargo",
+            "--remap-path-prefix=$($cargoHome.Replace('\', '/'))=/cargo",
+            "--remap-path-prefix=$cargoHome\registry\src=/cargo-registry",
+            "--remap-path-prefix=$($cargoHome.Replace('\', '/'))/registry/src=/cargo-registry",
+            "--remap-path-prefix=$workspace=/kerno",
+            "--remap-path-prefix=$($workspace.Replace('\', '/'))=/kerno"
+          ) -join ' '
+          $env:RUSTFLAGS = $rustFlags
+          cargo build --release --locked -p command-cli -p command-desktop
+
+      - name: Stage Portable Package, Checksums & ZIP
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $stage = Join-Path $env:RUNNER_TEMP 'Kerno-0.1.0-KERNO_CORE-Windows-x64'
+          New-Item -ItemType Directory -Force -Path "$stage\windows", "$stage\cli\windows-x86_64" | Out-Null
+          Copy-Item -Force "target\release\kerno-desktop.exe" "$stage\windows\kerno-desktop.exe"
+          Copy-Item -Force "target\release\kerno.exe" "$stage\cli\windows-x86_64\kerno.exe"
+          if (Test-Path "target\release\WebView2Loader.dll") {
+            Copy-Item -Force "target\release\WebView2Loader.dll" "$stage\windows\WebView2Loader.dll"
+          }
+          foreach ($doc in @('README.md', 'docs\INSTALLATION.md', 'LICENSE')) {
+            if (Test-Path $doc) { Copy-Item -Force $doc $stage }
+          }
+          $outDir = Join-Path $env:GITHUB_WORKSPACE 'ci-output'
+          New-Item -ItemType Directory -Force -Path $outDir | Out-Null
+          $sumLines = @()
+          Get-ChildItem -Path $stage -Recurse -File | Sort-Object FullName | ForEach-Object {
+            $rel = $_.FullName.Substring($stage.Length + 1).Replace('\', '/')
+            $hash = (Get-FileHash -Path $_.FullName -Algorithm SHA256).Hash.ToLower()
+            $sumLines += "$hash  $rel"
+          }
+          Set-Content -Path "$stage\SHA256SUMS.txt" -Value ($sumLines -join "`n") -Encoding UTF8
+          $zipPath = Join-Path $outDir 'Kerno-0.1.0-KERNO_CORE-Windows-x64.zip'
+          Compress-Archive -Path $stage -DestinationPath $zipPath -CompressionLevel Optimal -Force
+          $zipHash = (Get-FileHash -Path $zipPath -Algorithm SHA256).Hash.ToLower()
+          Set-Content -Path "$outDir\SHA256SUMS.txt" -Value "$zipHash  Kerno-0.1.0-KERNO_CORE-Windows-x64.zip" -Encoding UTF8
+          Copy-Item -Force "$stage\windows\kerno-desktop.exe" "$outDir\kerno-desktop.exe"
+          Copy-Item -Force "$stage\cli\windows-x86_64\kerno.exe" "$outDir\kerno.exe"
+          if (Test-Path "$stage\windows\WebView2Loader.dll") {
+            Copy-Item -Force "$stage\windows\WebView2Loader.dll" "$outDir\WebView2Loader.dll"
+          }
+          Get-ChildItem -Path $outDir | Select-Object Name, Length
+
+      - name: Upload Windows EXE & Portable ZIP Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kerno-windows-x64-exe
+          path: ci-output/
+          retention-days: 30

@@ -1,0 +1,21 @@
+[package]
+name = "command-security"
+description = "Authoritative fail-closed Trusted Action Registry, security policy, path/symlink validation, and single-use authorization engine for FARMAN."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+chrono.workspace = true
+command-core.workspace = true
+hex.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

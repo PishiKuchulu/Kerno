@@ -1,0 +1,1146 @@
+{
+  "schema_version": "3.0.0",
+  "corpus_name": "COMPOUND_PLANNING_50.json",
+  "frozen_before_execution": true,
+  "independent_reviewer_disclosure": "Generated and SHA-256-frozen prior to running kerno.exe; single-agent audit without external human label reviewer.",
+  "total_cases": 50,
+  "counts_by_language": {
+    "en": 24,
+    "fa": 19,
+    "mixed": 7
+  },
+  "counts_by_category": {
+    "multi_step": 50
+  },
+  "cases": [
+    {
+      "id": "CMP-001",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create a folder named Backups and copy report.pdf into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-002",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create a folder named Releases and move build.zip into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-003",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Make a folder named Receipts and copy invoice.pdf into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-004",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Make a folder named ColdStore and move old.tar.gz into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-005",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create a folder named Audits on Desktop and copy ledger.xlsx into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-006",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create a folder named Q4 in Documents and move summary.docx into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "create_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-007",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create a folder named Exports in Downloads and copy data.csv into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-008",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Make a folder named \"Client Reports\" and copy final.pdf into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-009",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create a folder named Logs and copy app.log into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-010",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create an Archive folder and copy report.txt into it.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-011",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یک پوشه به نام پروژه‌ها بساز و فایل report.pdf را داخل آن کپی کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-012",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یک پوشه به نام بایگانی بساز و فایل old.docx را داخل آن منتقل کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-013",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یک پوشه به اسم فاکتورها بساز و فایل invoice.pdf رو داخلش کپی کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-014",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یک پوشه به نام گزارش‌ها در دسکتاپ بساز و فایل summary.pdf را داخل آن کپی کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-015",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یک پوشه با نام آرشیو در اسناد بساز و فایل data.csv را داخل آن منتقل کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "create_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-016",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یه پوشه به اسم «اسناد مالی» بساز و فایل budget.xlsx رو داخلش کپی کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-017",
+      "language": "mixed",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یه folder به نام Staging بساز و فایل config.toml رو داخلش copy کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-018",
+      "language": "mixed",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یک directory به اسم Outbox بساز و فایل letter.docx رو داخلش move کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-019",
+      "language": "mixed",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یک folder به نام Deliveries در Desktop بساز و فایل spec.pdf رو داخلش copy کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "create_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-020",
+      "language": "mixed",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یه فولدر به اسم TempZip بساز و فایل backup.zip رو داخلش move کن.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "create_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-021",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find report.txt and then copy it to ./Archive.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-022",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find budget.xlsx and then move it to ./Finance.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-023",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find notes.md in Documents and copy it to ./Backup.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-024",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Search for invoice.pdf in Downloads and then move it to ./Receipts.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-025",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find Cargo.toml and copy it to ./Snapshots.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-026",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل report.txt را پیدا کن و بعد به پوشه Archive کپی کن.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-027",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل invoice.pdf را پیدا کن و سپس به پوشه Receipts منتقل کن.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-028",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل notes.txt را در پوشه اسناد پیدا کن و بعد به پوشه Backup کپی کن.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-029",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل draft.docx را در پوشه دانلود پیدا کن و سپس به پوشه Final منتقل کن.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-030",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل summary.pdf را پیدا کن و به پوشه Reports کپی کن.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-031",
+      "language": "mixed",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل data.json رو پیدا کن و بعد به ./Archive copy کن.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-032",
+      "language": "mixed",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل plan.docx رو پیدا کن و بعد به ./Done move کن.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-033",
+      "language": "mixed",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل report.pdf رو در Documents پیدا کن و بعد به ./Backup copy کن.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 3,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-034",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find summary.pdf and copy it to \"Project Archives\".",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-035",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل گزارش.pdf را پیدا کن و بعد به پوشه «بایگانی نهایی» کپی کن.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "search_files",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-036",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find all PDF files in Downloads and sort by size.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-037",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Search .log files in Documents and order them by modified date.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-038",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find files larger than 50 MB in Downloads and sort by size.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-039",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find all .md files in Documents and sort by name.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-040",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Sort files in Downloads by size.",
+      "expected_intent": "file.sort",
+      "acceptable_intents": [
+        "file.sort"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-041",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های PDF پوشه دانلود را پیدا کن و بر اساس حجم مرتب کن.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-042",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های بزرگ‌تر از ۱۰۰ مگابایت در پوشه دانلود را پیدا کن و بر اساس حجم مرتب کن.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-043",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "تمام فایل‌های متنی پوشه اسناد را پیدا کن و بر اساس تاریخ مرتب کن.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-044",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های پوشه دسکتاپ را بر اساس حجم مرتب کن.",
+      "expected_intent": "file.sort",
+      "acceptable_intents": [
+        "file.sort"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 4,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results"
+      ]
+    },
+    {
+      "id": "CMP-045",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "پوشه‌ای به نام «کارها» روی دسکتاپ بساز.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "create_directory"
+      ]
+    },
+    {
+      "id": "CMP-046",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Move report.pdf to Downloads.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-047",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Copy invoice.pdf to Documents.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-048",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل report.pdf را به پوشه دانلودها منتقل کن.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "move_path"
+      ]
+    },
+    {
+      "id": "CMP-049",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل notes.txt را به پوشه دسکتاپ کپی کن.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "copy_path"
+      ]
+    },
+    {
+      "id": "CMP-050",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create a folder named Notes on Desktop.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 2,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": [
+        "resolve_known_directory",
+        "create_directory"
+      ]
+    }
+  ]
+}

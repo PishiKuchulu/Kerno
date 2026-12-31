@@ -1,0 +1,20 @@
+{
+  "path": "dist/releases/R1_SBOM.cdx.json",
+  "size_bytes": 562979,
+  "sha256": "d4837f4e6d687377bf2f740c0378a7e9824f0d5ad5d45cafe025bbd8ab8d9fce",
+  "components_total": 531,
+  "components_required_scope": 256,
+  "components_excluded_scope": 275,
+  "dependencies_entries": 532,
+  "dependency_edges_total": 1094,
+  "rust_workspace": 14,
+  "rust_runtime_linked": 235,
+  "rust_build_only": 66,
+  "rust_dev_only": 1,
+  "npm_runtime_bundled": 6,
+  "npm_dev_only": 208,
+  "native_redistributables": 1,
+  "referential_integrity_ok": true,
+  "serial_number": "urn:uuid:41f90382-264b-43d0-aff1-dcdc1b3c3d5d",
+  "timestamp": "2026-12-29T11:34:40Z"
+}

@@ -1,0 +1,508 @@
+{
+  "evaluated_at": "2026-12-26T17:26:44Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "49b17b114736f68a5dbfb34c74b3ed0f7d38f76b97bdb43ea4350f5439adfae2",
+  "corpus_path": "docs\\evaluation\\core_intelligence_v0.1.0\\corpus.json",
+  "corpus_sha256": "d73585e00a6685b337ad87ada3af3e84dd75a70cf10a47192990d48124819f93",
+  "wall_seconds": 24.6,
+  "total_cases": 344,
+  "overall": {
+    "total": 344,
+    "passed": 339,
+    "failed": 5,
+    "rate_pct": 98.55
+  },
+  "by_split": {
+    "held_out": {
+      "total": 60,
+      "passed": 56,
+      "failed": 4,
+      "rate_pct": 93.33
+    },
+    "primary": {
+      "total": 284,
+      "passed": 283,
+      "failed": 1,
+      "rate_pct": 99.65
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 159,
+      "passed": 158,
+      "failed": 1,
+      "rate_pct": 99.37
+    },
+    "fa": {
+      "total": 142,
+      "passed": 141,
+      "failed": 1,
+      "rate_pct": 99.3
+    },
+    "mixed": {
+      "total": 43,
+      "passed": 40,
+      "failed": 3,
+      "rate_pct": 93.02
+    }
+  },
+  "by_category": {
+    "adversarial_action_confusion": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_injection": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_prompt_manip": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "distractor": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_confusion": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_filename": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_path": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_quoted": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_size_numeric": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "minimal_pair": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "missing_info": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "multi_ambiguity": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "multi_step": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "near_miss_explanatory": {
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "paraphrase_family": {
+      "total": 18,
+      "passed": 18,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "supported_informal": {
+      "total": 39,
+      "passed": 37,
+      "failed": 2,
+      "rate_pct": 94.87
+    },
+    "supported_short": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "supported_standard": {
+      "total": 64,
+      "passed": 61,
+      "failed": 3,
+      "rate_pct": 95.31
+    },
+    "synonym": {
+      "total": 14,
+      "passed": 14,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "unicode_normalization": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "unsupported": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "word_order": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 219,
+    "intent_exact": 214,
+    "intent_exact_pct": 97.72,
+    "full_pass": 214,
+    "full_pass_pct": 97.72
+  },
+  "entity_extraction": {
+    "cases": 132,
+    "case_exact": 129,
+    "case_exact_pct": 97.73,
+    "expected_total": 165,
+    "matched_total": 161,
+    "recall_pct": 97.58
+  },
+  "llm_invocations": 0,
+  "original_preserved": 344,
+  "p0_critical_failures": 0,
+  "failure_components": {
+    "intent_recognition": 5
+  },
+  "failure_severities": {
+    "P1": 5
+  },
+  "pipeline_latency_us": {
+    "p50": 6362,
+    "p95": 8635,
+    "p99": 12727,
+    "max": 31975,
+    "mean": 6631.8
+  },
+  "cli_roundtrip_ms": {
+    "p50": 37.88,
+    "p95": 82.1,
+    "p99": 122.96,
+    "max": 137.47
+  },
+  "failures": [
+    {
+      "id": "MET-007",
+      "language": "mixed",
+      "category": "supported_standard",
+      "split": "primary",
+      "held_out": false,
+      "family": "PF-MET",
+      "input": "جزئیات و metadata فایل invoice.pdf رو نشون بده",
+      "expected_intent": "file.metadata",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "mixed",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "file_name",
+          "value": "invoice.pdf"
+        }
+      ],
+      "actual_entities": [],
+      "missing_expected_entities": [
+        {
+          "kind": "file_name",
+          "value": "invoice.pdf"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.77900004,
+        "semantic_top_score": 0.7189128,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:جزئیات و metadata فایل invoice.pdf رو نشون بده"
+        ]
+      },
+      "pipeline_total_us": 6425,
+      "cli_wall_ms": 41.08,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "HO-001",
+      "language": "fa",
+      "category": "supported_informal",
+      "split": "held_out",
+      "held_out": true,
+      "family": null,
+      "input": "ببین سیستمم چقدر رم داره",
+      "expected_intent": "system.info",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.7308223,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:ببین سیستمم چقدر رم داره"
+        ]
+      },
+      "pipeline_total_us": 7177,
+      "cli_wall_ms": 37.26,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "HO-029",
+      "language": "en",
+      "category": "supported_standard",
+      "split": "held_out",
+      "held_out": true,
+      "family": null,
+      "input": "Sort Desktop files by name.",
+      "expected_intent": "file.sort",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "known:desktop"
+        },
+        {
+          "kind": "sort_field",
+          "value": "name"
+        }
+      ],
+      "actual_entities": [],
+      "missing_expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "known:desktop"
+        },
+        {
+          "kind": "sort_field",
+          "value": "name"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.72299737,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Sort Desktop files by name."
+        ]
+      },
+      "pipeline_total_us": 7218,
+      "cli_wall_ms": 37.61,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "HO-045",
+      "language": "mixed",
+      "category": "supported_informal",
+      "split": "held_out",
+      "held_out": true,
+      "family": null,
+      "input": "اطلاعات disk و RAM رو نشون بده",
+      "expected_intent": "system.info",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "mixed",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.74600005,
+        "semantic_top_score": 0.701511,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:اطلاعات disk و RAM رو نشون بده"
+        ]
+      },
+      "pipeline_total_us": 6560,
+      "cli_wall_ms": 85.9,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "HO-050",
+      "language": "mixed",
+      "category": "supported_standard",
+      "split": "held_out",
+      "held_out": true,
+      "family": null,
+      "input": "مشخصات و size فایل archive.zip رو بده",
+      "expected_intent": "file.metadata",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "mixed",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "file_name",
+          "value": "archive.zip"
+        }
+      ],
+      "actual_entities": [],
+      "missing_expected_entities": [
+        {
+          "kind": "file_name",
+          "value": "archive.zip"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.77900004,
+        "semantic_top_score": 0.65930533,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:مشخصات و size فایل archive.zip رو بده"
+        ]
+      },
+      "pipeline_total_us": 6574,
+      "cli_wall_ms": 69.92,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    }
+  ]
+}

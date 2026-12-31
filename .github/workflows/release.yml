@@ -1,0 +1,87 @@
+name: Release Candidate Build (Manual Approval Only)
+
+# Strictly manual trigger — never publishes a public release automatically.
+on:
+  workflow_dispatch:
+    inputs:
+      release_label:
+        description: "Release candidate label (e.g. v0.1.0-rc1)"
+        required: true
+        default: "v0.1.0-rc1"
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-cli-release:
+    name: Build Release CLI (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            artifact_name: kerno-windows-x86_64
+            cli_bin: target/release/kerno.exe
+            desktop_bin: target/release/kerno-desktop.exe
+          - os: ubuntu-latest
+            artifact_name: kerno-linux-x86_64
+            cli_bin: target/release/kerno
+            desktop_bin: target/release/kerno-desktop
+          - os: macos-latest
+            artifact_name: kerno-macos-universal
+            cli_bin: target/release/kerno
+            desktop_bin: target/release/kerno-desktop
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Linux Tauri system dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev patchelf
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build Desktop frontend bundle for Tauri context
+        working-directory: apps/command-desktop
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Install Rust stable toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Run verification gates prior to release build
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --workspace --all-targets --all-features -- -D warnings
+          cargo test --workspace --all-features --locked
+        shell: bash
+
+      - name: Build optimized release binary
+        run: cargo build --workspace --release --locked
+
+      - name: Generate SHA-256 checksum
+        run: |
+          mkdir -p dist-artifact
+          cp "${{ matrix.cli_bin }}" dist-artifact/
+          if [ -f "${{ matrix.desktop_bin }}" ]; then cp "${{ matrix.desktop_bin }}" dist-artifact/; fi
+          sha256sum dist-artifact/* > dist-artifact/SHA256SUMS.txt
+        shell: bash
+
+      - name: Upload Release Candidate Artifact (Not Publicly Published)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact_name }}-${{ inputs.release_label }}
+          path: dist-artifact/
+          retention-days: 14

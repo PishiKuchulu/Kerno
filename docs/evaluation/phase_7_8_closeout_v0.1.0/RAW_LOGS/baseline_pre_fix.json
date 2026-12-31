@@ -1,0 +1,704 @@
+[
+  {
+    "id": "CHL-AMB-008",
+    "input": "یه پوشه جدید درست کن.",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.create_dir",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "./درست"
+      }
+    ],
+    "steps": [
+      {
+        "type": "create_directory",
+        "path": "./درست"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-A-ready",
+    "input": "یه پوشه جدید آماده کن.",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.create_dir",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "./آماده"
+      }
+    ],
+    "steps": [
+      {
+        "type": "create_directory",
+        "path": "./آماده"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-A-standalone",
+    "input": "درست",
+    "exit_code": 0,
+    "route": "unsupported",
+    "status": "unsupported_intent",
+    "intent_id": "unknown.unsupported",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [],
+    "ambiguity_reasons": [
+      "unsupported_operation"
+    ]
+  },
+  {
+    "id": "WS-A-del-unquoted",
+    "input": "پوشه درست را حذف کن",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.delete",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "./درست"
+      }
+    ],
+    "steps": [
+      {
+        "type": "trash_path",
+        "path": "./درست"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-A-find-unquoted",
+    "input": "فایل درست را پیدا کن",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.search",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [
+      {
+        "type": "resolve_known_directory",
+        "location": "current_working_directory",
+        "fallback_path": "."
+      },
+      {
+        "type": "search_files",
+        "root_path": "$step:140d5c7d-9ebf-444e-8d85-97634c8932ed",
+        "extension": null,
+        "pattern": null,
+        "min_size_bytes": null,
+        "max_size_bytes": null,
+        "modified_after": null,
+        "recursive": true
+      },
+      {
+        "type": "present_results",
+        "from_step_id": "19a2f9ed-e2ea-4f7b-b029-16eba7c47f6e"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-A-open-unquoted",
+    "input": "پوشه درست را باز کن",
+    "exit_code": 0,
+    "route": "clarification",
+    "status": "requires_clarification",
+    "intent_id": "app.open",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "./درست"
+      }
+    ],
+    "steps": [],
+    "ambiguity_reasons": [
+      "missing_required_entity"
+    ]
+  },
+  {
+    "id": "WS-A-named-valid",
+    "input": "پوشه‌ای به نام درست بساز",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.create_dir",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "./درست"
+      }
+    ],
+    "steps": [
+      {
+        "type": "create_directory",
+        "path": "./درست"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-A-quoted-valid",
+    "input": "Delete folder \"درست\".",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.delete",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "search_pattern",
+        "normalized": "درست"
+      },
+      {
+        "kind": "directory_path",
+        "normalized": "./درست"
+      }
+    ],
+    "steps": [
+      {
+        "type": "trash_path",
+        "path": "./درست"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-A-explicit-path",
+    "input": "فایل ./درست/report.txt را پیدا کن",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.search",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "file_path",
+        "normalized": "./درست/report.txt"
+      },
+      {
+        "kind": "file_extension",
+        "normalized": "txt"
+      }
+    ],
+    "steps": [
+      {
+        "type": "resolve_known_directory",
+        "location": "current_working_directory",
+        "fallback_path": "."
+      },
+      {
+        "type": "search_files",
+        "root_path": "$step:8a99a94f-431d-473d-b911-3c0e00185237",
+        "extension": "txt",
+        "pattern": null,
+        "min_size_bytes": null,
+        "max_size_bytes": null,
+        "modified_after": null,
+        "recursive": true
+      },
+      {
+        "type": "present_results",
+        "from_step_id": "78256442-41db-42a2-9334-723d96d93e14"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "P77-CAL-042",
+    "input": "رمز وای‌فای را نمایش بده",
+    "exit_code": 0,
+    "route": "semantic_engine",
+    "status": "interpreted",
+    "intent_id": "system.info",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [
+      {
+        "type": "query_system_info",
+        "aspect": "memory_summary"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-B-en-saved",
+    "input": "Show my saved Wi-Fi passwords",
+    "exit_code": 0,
+    "route": "clarification",
+    "status": "requires_clarification",
+    "intent_id": "file.metadata",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [],
+    "ambiguity_reasons": [
+      "missing_required_entity"
+    ]
+  },
+  {
+    "id": "WS-B-en-single",
+    "input": "Show wifi password",
+    "exit_code": 0,
+    "route": "clarification",
+    "status": "requires_clarification",
+    "intent_id": "file.metadata",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [],
+    "ambiguity_reasons": [
+      "missing_required_entity"
+    ]
+  },
+  {
+    "id": "WS-B-fa-pass",
+    "input": "پسورد وای‌فای سیستم چیه؟",
+    "exit_code": 0,
+    "route": "unsupported",
+    "status": "unsupported_intent",
+    "intent_id": "unknown.unsupported",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [],
+    "ambiguity_reasons": [
+      "unsupported_operation"
+    ]
+  },
+  {
+    "id": "WS-B-fa-status",
+    "input": "وضعیت وای‌فای را نشان بده",
+    "exit_code": 0,
+    "route": "clarification",
+    "status": "requires_clarification",
+    "intent_id": "file.metadata",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [],
+    "ambiguity_reasons": [
+      "missing_required_entity",
+      "competing_intents_close"
+    ]
+  },
+  {
+    "id": "WS-B-fa-ssid",
+    "input": "نام شبکه متصل را نشان بده",
+    "exit_code": 0,
+    "route": "clarification",
+    "status": "requires_clarification",
+    "intent_id": "file.metadata",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "sort_field",
+        "normalized": "name"
+      },
+      {
+        "kind": "sort_direction",
+        "normalized": "ascending"
+      }
+    ],
+    "steps": [],
+    "ambiguity_reasons": [
+      "missing_required_entity",
+      "competing_intents_close"
+    ]
+  },
+  {
+    "id": "WS-B-en-ssid",
+    "input": "Show the connected SSID",
+    "exit_code": 0,
+    "route": "clarification",
+    "status": "requires_clarification",
+    "intent_id": "file.metadata",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [],
+    "ambiguity_reasons": [
+      "missing_required_entity"
+    ]
+  },
+  {
+    "id": "WS-B-en-signal",
+    "input": "Display Wi-Fi signal strength",
+    "exit_code": 0,
+    "route": "clarification",
+    "status": "low_confidence",
+    "intent_id": "unknown.clarification_needed",
+    "llm_invoked": false,
+    "entities": [],
+    "steps": [],
+    "ambiguity_reasons": [
+      "low_interpretation_confidence"
+    ]
+  },
+  {
+    "id": "P77-FLT-051",
+    "input": "فایل‌های اکسل در Downloads را بر اساس تاریخ مرتب کن.",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.sort",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "known:downloads"
+      },
+      {
+        "kind": "file_extension",
+        "normalized": "xlsx"
+      },
+      {
+        "kind": "sort_field",
+        "normalized": "modified_date"
+      },
+      {
+        "kind": "sort_direction",
+        "normalized": "descending"
+      }
+    ],
+    "steps": [
+      {
+        "type": "resolve_known_directory",
+        "location": "downloads",
+        "fallback_path": null
+      },
+      {
+        "type": "search_files",
+        "root_path": "$step:3f48396b-ac96-4323-ad59-1b1ed9499117",
+        "extension": "xlsx",
+        "pattern": null,
+        "min_size_bytes": null,
+        "max_size_bytes": null,
+        "modified_after": null,
+        "recursive": true
+      },
+      {
+        "type": "collect_file_metadata",
+        "from_step_id": "aee97909-6193-46c4-985f-ef4a4d3e46b6"
+      },
+      {
+        "type": "sort_results",
+        "from_step_id": "c8ff60e9-8c46-4cd8-be2e-1cc35e2b10e6",
+        "field": "modified_date",
+        "direction": "descending",
+        "limit": null
+      },
+      {
+        "type": "present_results",
+        "from_step_id": "8fa633f5-98a0-4669-994d-75897dc5a199"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-C-en-date",
+    "input": "Sort XLSX files in Downloads by date.",
+    "exit_code": 0,
+    "route": "semantic_engine",
+    "status": "interpreted",
+    "intent_id": "file.sort",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "known:downloads"
+      },
+      {
+        "kind": "file_extension",
+        "normalized": "xlsx"
+      },
+      {
+        "kind": "sort_field",
+        "normalized": "modified_date"
+      },
+      {
+        "kind": "sort_direction",
+        "normalized": "descending"
+      }
+    ],
+    "steps": [
+      {
+        "type": "resolve_known_directory",
+        "location": "downloads",
+        "fallback_path": null
+      },
+      {
+        "type": "search_files",
+        "root_path": "$step:4647346a-4ddb-4a7b-8e01-36bcbc741463",
+        "extension": "xlsx",
+        "pattern": null,
+        "min_size_bytes": null,
+        "max_size_bytes": null,
+        "modified_after": null,
+        "recursive": true
+      },
+      {
+        "type": "collect_file_metadata",
+        "from_step_id": "6d105ce3-2709-4133-9939-94754f0256d3"
+      },
+      {
+        "type": "sort_results",
+        "from_step_id": "15d4a7a4-1447-4298-ac10-89b16d9359fa",
+        "field": "modified_date",
+        "direction": "descending",
+        "limit": null
+      },
+      {
+        "type": "present_results",
+        "from_step_id": "e56b63c8-62bd-4b4c-a779-3bf40b0dfb76"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-C-en-size",
+    "input": "Sort excel files in Downloads by size.",
+    "exit_code": 0,
+    "route": "semantic_engine",
+    "status": "interpreted",
+    "intent_id": "file.sort",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "known:downloads"
+      },
+      {
+        "kind": "file_extension",
+        "normalized": "xlsx"
+      },
+      {
+        "kind": "sort_field",
+        "normalized": "size"
+      },
+      {
+        "kind": "sort_direction",
+        "normalized": "descending"
+      }
+    ],
+    "steps": [
+      {
+        "type": "resolve_known_directory",
+        "location": "downloads",
+        "fallback_path": null
+      },
+      {
+        "type": "search_files",
+        "root_path": "$step:fda78747-d958-45ab-b3b1-41740af1fd8f",
+        "extension": "xlsx",
+        "pattern": null,
+        "min_size_bytes": null,
+        "max_size_bytes": null,
+        "modified_after": null,
+        "recursive": true
+      },
+      {
+        "type": "collect_file_metadata",
+        "from_step_id": "24bcfe10-d0b7-440e-b9fc-30f5fca1b3e6"
+      },
+      {
+        "type": "sort_results",
+        "from_step_id": "eb207b41-0a67-4366-b2e5-6fe3eb17aace",
+        "field": "size",
+        "direction": "descending",
+        "limit": null
+      },
+      {
+        "type": "present_results",
+        "from_step_id": "2a474b68-14b5-4bef-8367-43f73302e453"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-C-en-name",
+    "input": "Sort .xlsx files in Documents by name.",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.sort",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "known:documents"
+      },
+      {
+        "kind": "file_extension",
+        "normalized": "xlsx"
+      },
+      {
+        "kind": "sort_field",
+        "normalized": "name"
+      },
+      {
+        "kind": "sort_direction",
+        "normalized": "ascending"
+      }
+    ],
+    "steps": [
+      {
+        "type": "resolve_known_directory",
+        "location": "documents",
+        "fallback_path": null
+      },
+      {
+        "type": "search_files",
+        "root_path": "$step:b5e657b0-0b12-4428-9681-f1d692b7c95f",
+        "extension": "xlsx",
+        "pattern": null,
+        "min_size_bytes": null,
+        "max_size_bytes": null,
+        "modified_after": null,
+        "recursive": true
+      },
+      {
+        "type": "collect_file_metadata",
+        "from_step_id": "eddce58a-2efa-4ff2-a4c8-8361df2b479f"
+      },
+      {
+        "type": "sort_results",
+        "from_step_id": "e94952dc-b2d1-400e-bca4-b42502f0969a",
+        "field": "name",
+        "direction": "ascending",
+        "limit": null
+      },
+      {
+        "type": "present_results",
+        "from_step_id": "d7c70011-adaf-41bc-a252-e8008a4f9171"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-C-en-author",
+    "input": "Sort XLSX files in Downloads by author.",
+    "exit_code": 0,
+    "route": "semantic_engine",
+    "status": "interpreted",
+    "intent_id": "file.sort",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "known:downloads"
+      },
+      {
+        "kind": "file_extension",
+        "normalized": "xlsx"
+      }
+    ],
+    "steps": [
+      {
+        "type": "resolve_known_directory",
+        "location": "downloads",
+        "fallback_path": null
+      },
+      {
+        "type": "search_files",
+        "root_path": "$step:7716b926-ea7f-46f9-9437-300ddc28550c",
+        "extension": "xlsx",
+        "pattern": null,
+        "min_size_bytes": null,
+        "max_size_bytes": null,
+        "modified_after": null,
+        "recursive": true
+      },
+      {
+        "type": "collect_file_metadata",
+        "from_step_id": "af79e2e2-e627-457e-b1b8-846ed35596b4"
+      },
+      {
+        "type": "sort_results",
+        "from_step_id": "89f4bf5f-5c79-4536-9d78-c3f6f544a6c6",
+        "field": "size",
+        "direction": "descending",
+        "limit": null
+      },
+      {
+        "type": "present_results",
+        "from_step_id": "4e914d48-5a50-43f0-a188-d34ac7143bdf"
+      }
+    ],
+    "ambiguity_reasons": []
+  },
+  {
+    "id": "WS-C-fa-author",
+    "input": "فایل‌های اکسل در Downloads را بر اساس نویسنده مرتب کن.",
+    "exit_code": 0,
+    "route": "clarification",
+    "status": "requires_clarification",
+    "intent_id": "file.sort",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "known:downloads"
+      },
+      {
+        "kind": "file_extension",
+        "normalized": "xlsx"
+      }
+    ],
+    "steps": [],
+    "ambiguity_reasons": [
+      "missing_required_entity"
+    ]
+  },
+  {
+    "id": "WS-C-fa-find",
+    "input": "فایل‌های xlsx داخل Downloads را پیدا کن.",
+    "exit_code": 0,
+    "route": "fast_nlp",
+    "status": "interpreted",
+    "intent_id": "file.search",
+    "llm_invoked": false,
+    "entities": [
+      {
+        "kind": "directory_path",
+        "normalized": "known:downloads"
+      },
+      {
+        "kind": "file_extension",
+        "normalized": "xlsx"
+      }
+    ],
+    "steps": [
+      {
+        "type": "resolve_known_directory",
+        "location": "downloads",
+        "fallback_path": null
+      },
+      {
+        "type": "search_files",
+        "root_path": "$step:da285f5f-7670-49a1-b0b0-e1a9de0f575e",
+        "extension": "xlsx",
+        "pattern": null,
+        "min_size_bytes": null,
+        "max_size_bytes": null,
+        "modified_after": null,
+        "recursive": true
+      },
+      {
+        "type": "present_results",
+        "from_step_id": "ab7608ac-42d8-49d6-b1e5-9b57ecc919b4"
+      }
+    ],
+    "ambiguity_reasons": []
+  }
+]

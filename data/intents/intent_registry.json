@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0.0",
+  "intents": [
+    {
+      "id": "app.open",
+      "family": "open_application",
+      "category": "application",
+      "description": {
+        "en": "Launch an installed desktop application by name.",
+        "fa": "باز کردن یا اجرای یک برنامه نصب‌شده بر اساس نام."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["application_name"],
+      "optional_entities": ["file_path", "url"],
+      "required_parameters": ["app_id"],
+      "optional_parameters": ["args"],
+      "ambiguity_conditions": ["missing_application_name", "ambiguous_target_file_vs_app"],
+      "risk": "low",
+      "supported": true,
+      "exact_phrases_en": ["open", "launch", "start", "run app"],
+      "exact_phrases_fa": ["باز کن", "اجرا کن", "برام باز کن", "شروع کن"],
+      "keywords_en": ["open", "launch", "start", "run", "app", "application", "browser"],
+      "keywords_fa": ["باز", "اجرا", "شروع", "برنامه", "اپ", "مرورگر"],
+      "evaluation_examples": ["Open Firefox.", "فایرفاکس را باز کن."]
+    },
+    {
+      "id": "file.search",
+      "family": "search_files",
+      "category": "file_system",
+      "description": {
+        "en": "Search or list files matching extension, path, drive, size, or date criteria.",
+        "fa": "جستجو یا نمایش فایل‌ها بر اساس پسوند، پوشه، درایو، حجم یا تاریخ."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": [],
+      "optional_entities": ["directory_path", "drive_letter", "file_extension", "file_name", "search_pattern", "file_size", "date_time_constraint", "sort_field", "sort_direction", "result_limit"],
+      "required_parameters": [],
+      "optional_parameters": ["root_path", "extension", "pattern", "min_size_bytes", "recursive"],
+      "ambiguity_conditions": ["no_scope_and_no_filter"],
+      "risk": "read_only",
+      "supported": true,
+      "exact_phrases_en": ["find all", "find files", "search for", "search files", "list files", "list the files", "show files", "show the files", "display files", "display the files", "show all", "list its contents", "list contents", "locate every", "locate all", "what's inside", "what is inside", "find"],
+      "exact_phrases_fa": ["پیدا کن", "جستجو کن", "لیست فایل", "لیست پوشه", "محتویات پوشه", "فایل‌های پوشه", "فایل های پوشه", "فایل‌هاشو نشون بده", "فایل هاشو نشون بده", "فایل‌هاش رو نشان بده", "فایل‌هاش رو نشون بده", "فایل هاش رو نشان بده", "چی تو پوشه", "چی داخل پوشه", "چه فایل‌هایی تو", "تمام فایل‌های", "تمام فایل های", "همه فایل‌های", "فایل‌ها رو نمایش بده", "فایل‌ها را نمایش بده"],
+      "keywords_en": ["find", "search", "locate", "list", "show", "files", "folder", "contents", "drive", "pdf", "markdown"],
+      "keywords_fa": ["پیدا", "جستجو", "لیست", "فهرست", "نمایش", "نشون", "فایل", "فایل‌ها", "فایل‌های", "پوشه", "درایو", "موجود", "داخل"],
+      "evaluation_examples": ["Find all PDF files in drive D.", "تمام فایل‌های PDF موجود در درایو D را پیدا کن."]
+    },
+    {
+      "id": "system.info",
+      "family": "get_system_information",
+      "category": "system_info",
+      "description": {
+        "en": "Inspect read-only operating system, hardware, memory, disk, or directory details.",
+        "fa": "نمایش اطلاعات فقط خواندنی سیستم‌عامل، سخت‌افزار، حافظه یا فضای دیسک."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": [],
+      "optional_entities": [],
+      "required_parameters": [],
+      "optional_parameters": ["aspect"],
+      "ambiguity_conditions": [],
+      "risk": "read_only",
+      "supported": true,
+      "exact_phrases_en": ["system info", "system information", "system specs", "computer specifications", "hardware specifications", "os version", "disk space", "memory usage", "hardware info", "display hostname", "disk and ram"],
+      "exact_phrases_fa": ["اطلاعات سیستم", "مشخصات سیستم", "مشخصات سخت‌افزاری", "مشخصات سخت افزاری", "چه مشخصاتی داره", "چه مشخصاتی دارد", "نسخه سیستم", "نام سیستم", "فضای دیسک", "وضعیت حافظه", "وضعیت رم", "چقدر رم", "سیستم‌عامل و حافظه", "حافظه دستگاه", "اطلاعات disk"],
+      "keywords_en": ["system", "info", "information", "os", "version", "disk", "memory", "ram", "hostname", "specs", "specifications", "hardware"],
+      "keywords_fa": ["سیستم", "اطلاعات", "مشخصات", "نسخه", "نام", "دیسک", "حافظه", "رم", "سخت‌افزار", "سخت‌افزاری", "کامپیوتر"],
+      "evaluation_examples": ["Show system info.", "اطلاعات سیستم را نشان بده."]
+    },
+    {
+      "id": "process.list",
+      "family": "list_running_processes",
+      "category": "process",
+      "description": {
+        "en": "List currently running processes or applications.",
+        "fa": "نمایش فهرست برنامه‌ها و فرایندهای در حال اجرا."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": [],
+      "optional_entities": ["process_name", "application_name"],
+      "required_parameters": [],
+      "optional_parameters": ["filter"],
+      "ambiguity_conditions": [],
+      "risk": "read_only",
+      "supported": true,
+      "exact_phrases_en": ["running processes", "running apps", "running applications", "list processes", "active processes", "currently running", "what is running", "what programs are running"],
+      "exact_phrases_fa": ["در حال اجرا", "برنامه‌های در حال اجرا", "برنامه‌هایی که الان در حال اجرا هستند", "برنامه‌های فعال", "برنامه‌هایی باز", "الان بازن", "فرایندهای در حال اجرا", "فرایندهای فعال", "لیست فرایندها", "پروسس‌های فعال", "پروسس‌های باز", "پروسس‌های active", "پروسس‌های سیستم"],
+      "keywords_en": ["process", "processes", "running", "tasks", "active", "ps", "apps", "programs"],
+      "keywords_fa": ["فرایند", "فرایندها", "فرایندهای", "پروسس", "اجرا", "فعال", "باز", "برنامه‌ها", "برنامه‌های", "برنامه‌هایی"],
+      "evaluation_examples": ["List running processes.", "برنامه‌هایی که الان در حال اجرا هستند را نمایش بده."]
+    },
+    {
+      "id": "file.sort",
+      "family": "sort_files",
+      "category": "file_system",
+      "description": {
+        "en": "Sort files in a target directory or drive by size, date, or name.",
+        "fa": "مرتب‌سازی فایل‌های یک پوشه یا درایو بر اساس حجم، تاریخ یا نام."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["sort_field"],
+      "optional_entities": ["directory_path", "drive_letter", "file_extension", "file_size", "sort_direction", "result_limit"],
+      "required_parameters": ["sort_field"],
+      "optional_parameters": ["sort_direction", "limit"],
+      "ambiguity_conditions": ["missing_sort_scope"],
+      "risk": "read_only",
+      "supported": true,
+      "exact_phrases_en": ["sort files", "sort by size", "sort by date", "sort by name", "sort them by", "order by size", "order by modification date", "order by date", "order files", "arrange files", "by extension", "by name", "by modification date", "largest files", "biggest files", "heaviest files", "large files", "large size", "most disk space"],
+      "exact_phrases_fa": ["مرتب کن", "مرتب‌سازی کن", "مرتب سازی", "بر اساس حجم", "بر اساس تاریخ", "بر اساس نام", "از بزرگ به کوچک", "فایل‌های بزرگ", "فایل‌های حجیم", "بزرگ‌ترین فایل", "بزرگترین فایل", "حجیم‌ترین فایل", "حجیمترین فایل", "سنگین‌ترین فایل", "فایلای سنگین", "بیشترین حجم", "حجم زیادی"],
+      "keywords_en": ["sort", "order", "rank", "size", "large", "largest", "biggest", "smallest", "newest", "oldest", "downloads", "modification", "space"],
+      "keywords_fa": ["مرتب", "مرتب‌سازی", "حجم", "اندازه", "تاریخ", "نام", "بزرگ", "بزرگ‌تر", "بزرگ‌ترین", "کوچک‌ترین", "حجیم", "سنگین‌ترین", "دانلود", "فضا"],
+      "evaluation_examples": ["Sort files in Downloads by size.", "فایل‌های بزرگ پوشه دانلود را بر اساس حجم مرتب کن."]
+    },
+    {
+      "id": "file.metadata",
+      "family": "get_file_metadata",
+      "category": "file_system",
+      "description": {
+        "en": "Inspect read-only metadata (size, timestamps, type) for a file or folder.",
+        "fa": "نمایش مشخصات و اطلاعات فایل (حجم، تاریخ تغییر، نوع)."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["file_path"],
+      "optional_entities": ["file_name", "directory_path"],
+      "required_parameters": ["path"],
+      "optional_parameters": [],
+      "ambiguity_conditions": ["missing_target_file"],
+      "risk": "read_only",
+      "supported": true,
+      "exact_phrases_en": ["file info", "file metadata", "metadata of", "file details", "details of", "file size of", "properties of", "how big is", "how large is", "stat"],
+      "exact_phrases_fa": ["اطلاعات فایل", "مشخصات فایل", "مشخصات کامل فایل", "مشخصات و size", "مشخصاتش را نشان بده", "حجم فایل", "جزئیات فایل", "جزئیات و metadata", "اندازه فایل"],
+      "keywords_en": ["metadata", "details", "properties", "size", "stat", "info", "file", "big"],
+      "keywords_fa": ["مشخصات", "مشخصاتش", "جزئیات", "اطلاعات", "حجم", "اندازه", "فایل"],
+      "evaluation_examples": ["Show file metadata for ./README.md.", "مشخصات فایل report.pdf را نشان بده."]
+    },
+    {
+      "id": "file.create_dir",
+      "family": "create_directory",
+      "category": "file_system",
+      "description": {
+        "en": "Create a new folder or directory at an explicitly specified path.",
+        "fa": "ساخت یا ایجاد یک پوشه جدید با نام یا مسیر مشخص."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["directory_path"],
+      "optional_entities": [],
+      "required_parameters": ["path"],
+      "optional_parameters": [],
+      "ambiguity_conditions": ["missing_directory_name"],
+      "risk": "low",
+      "supported": true,
+      "exact_phrases_en": ["create a folder", "create folder", "create an", "create directory", "create a directory", "create a new directory", "create a new folder", "create a subdirectory", "create a subfolder", "set up a fresh folder", "set up a new folder", "set up folder", "set up a folder", "set up a directory", "set up a new directory", "make folder", "make a folder", "make directory", "make a directory", "make a new directory", "make a new folder", "new folder", "new directory"],
+      "exact_phrases_fa": ["پوشه بساز", "فولدر بساز", "زیرپوشه بساز", "زیرپوشه", "رو بساز", "را بساز", "ایجاد کن", "یک پوشه به نام", "یک پوشه بنام", "یک پوشه به اسم", "یه پوشه جدید", "پوشه جدید", "فولدر جدید", "پوشه به نام", "پوشه بنام", "پوشه‌ای به نام", "پوشه ای به نام", "پوشه‌ای بنام", "پوشه ای بنام", "فولدر به نام", "فولدر بنام", "فولدر به اسم", "ساخت پوشه", "ایجاد پوشه"],
+      "keywords_en": ["create", "make", "new", "folder", "directory", "mkdir", "named", "called"],
+      "keywords_fa": ["بساز", "ایجاد", "ساخت", "پوشه", "فولدر", "به نام", "بنام", "به اسم", "با نام", "جدید"],
+      "evaluation_examples": ["Create a folder named Projects.", "یک پوشه به نام Projects بساز"]
+    },
+    {
+      "id": "app.install",
+      "family": "install_application",
+      "category": "application",
+      "description": {
+        "en": "Propose installing a named software package (high-risk; requires Stage 3 authorization).",
+        "fa": "پیشنهاد نصب یک برنامه یا بسته نرم‌افزاری (پرخطر؛ نیازمند تأیید امنیتی)."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["package_reference"],
+      "optional_entities": ["application_name"],
+      "required_parameters": ["package_id"],
+      "optional_parameters": ["source_hint"],
+      "ambiguity_conditions": ["missing_package_reference"],
+      "risk": "high",
+      "supported": true,
+      "exact_phrases_en": ["install", "setup package", "add package"],
+      "exact_phrases_fa": ["نصب کن", "نصب", "نصب کردن"],
+      "keywords_en": ["install", "setup", "package", "winget", "apt", "brew"],
+      "keywords_fa": ["نصب", "بسته", "برنامه", "دانلود و نصب"],
+      "evaluation_examples": ["Install Firefox.", "نصب فایرفاکس"]
+    },
+    {
+      "id": "app.uninstall",
+      "family": "uninstall_application",
+      "category": "application",
+      "description": {
+        "en": "Propose uninstalling a named software package (high-risk; requires Stage 3 authorization).",
+        "fa": "پیشنهاد حذف نصب یک برنامه (پرخطر؛ نیازمند تأیید صریح)."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["package_reference"],
+      "optional_entities": ["application_name"],
+      "required_parameters": ["package_id"],
+      "optional_parameters": [],
+      "ambiguity_conditions": ["missing_package_reference"],
+      "risk": "high",
+      "supported": true,
+      "exact_phrases_en": ["uninstall", "remove app", "remove application", "remove package"],
+      "exact_phrases_fa": ["حذف نصب", "آن‌اینستال", "انینستال", "برنامه را حذف کن", "پاک کردن برنامه"],
+      "keywords_en": ["uninstall", "remove", "purge", "app", "application", "package"],
+      "keywords_fa": ["حذف نصب", "آن‌اینستال", "پاک", "حذف", "برنامه"],
+      "evaluation_examples": ["Uninstall VLC.", "برنامه فایرفاکس را حذف نصب کن."]
+    },
+    {
+      "id": "file.copy",
+      "family": "copy_file",
+      "category": "file_system",
+      "description": {
+        "en": "Copy a specified file or directory to a destination path.",
+        "fa": "کپی کردن فایل یا پوشه مشخص به مسیر مقصد."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["file_path", "directory_path"],
+      "optional_entities": ["file_name"],
+      "required_parameters": ["source", "destination"],
+      "optional_parameters": ["overwrite"],
+      "ambiguity_conditions": ["missing_source", "missing_destination"],
+      "risk": "medium",
+      "supported": true,
+      "exact_phrases_en": ["copy file", "copy", "duplicate", "duplicate file", "clone", "clone file"],
+      "exact_phrases_fa": ["کپی کن", "رونوشت بگیر", "کپی بگیر", "کپی برداری کن"],
+      "keywords_en": ["copy", "duplicate", "clone", "cp", "backup", "preserve", "to", "into"],
+      "keywords_fa": ["کپی", "رونوشت", "به", "داخل", "پوشه"],
+      "evaluation_examples": ["Copy report.pdf to ./Archive.", "فایل report.pdf را به پوشه Archive کپی کن."]
+    },
+    {
+      "id": "file.move",
+      "family": "move_file",
+      "category": "file_system",
+      "description": {
+        "en": "Move or relocate a specified file or directory to a destination path.",
+        "fa": "انتقال یا جابه‌جایی فایل یا پوشه به مسیر مقصد."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["file_path", "directory_path"],
+      "optional_entities": ["file_name"],
+      "required_parameters": ["source", "destination"],
+      "optional_parameters": ["overwrite"],
+      "ambiguity_conditions": ["missing_source", "missing_destination"],
+      "risk": "medium",
+      "supported": true,
+      "exact_phrases_en": ["move file", "move", "relocate", "transfer", "shift"],
+      "exact_phrases_fa": ["منتقل کن", "جابجا کن", "جابه‌جا کن", "انتقال بده", "ببر به", "ببر تو"],
+      "keywords_en": ["move", "relocate", "transfer", "shift", "mv", "to", "into"],
+      "keywords_fa": ["منتقل", "انتقال", "جابجا", "جابه‌جا", "ببر", "به", "تو", "پوشه"],
+      "evaluation_examples": ["Move report.pdf to ./Archive.", "فایل report.pdf را به پوشه Archive منتقل کن."]
+    },
+    {
+      "id": "file.delete",
+      "family": "delete_file",
+      "category": "file_system",
+      "description": {
+        "en": "Propose deleting a specified file or path (critical risk; never auto-executed).",
+        "fa": "پیشنهاد حذف یک فایل یا مسیر مشخص (ریسک بحرانی؛ هرگز خودکار اجرا نمی‌شود)."
+      },
+      "supported_languages": ["en", "fa", "mixed"],
+      "required_entities": ["file_path"],
+      "optional_entities": ["file_name", "directory_path"],
+      "required_parameters": ["path"],
+      "optional_parameters": ["recursive"],
+      "ambiguity_conditions": ["missing_target", "vague_destructive_scope"],
+      "risk": "critical",
+      "supported": true,
+      "exact_phrases_en": ["delete file", "delete", "remove file", "erase", "permanently delete", "to the trash", "to trash", "clean up my computer"],
+      "exact_phrases_fa": ["حذف کن", "پاک کن", "پاکش کن", "به‌طور دائمی حذف کن", "remove کن", "delete کن"],
+      "keywords_en": ["delete", "remove", "erase", "rm", "trash", "clean"],
+      "keywords_fa": ["حذف", "پاک", "نابود", "سطل زباله", "remove"],
+      "evaluation_examples": ["Delete ./tmp/old.log.", "فایل ./tmp/old.log را پاک کن."]
+    },
+    {
+      "id": "unknown.unsupported",
+      "family": "unsupported_or_unknown",
+      "category": "unknown",
+      "description": {
+        "en": "Request outside supported action families or too ambiguous to interpret.",
+        "fa": "درخواست خارج از دایره عملیات‌های پشتیبانی‌شده یا بیش از حد مبهم."
+      },
+      "supported_languages": ["en", "fa", "mixed", "unknown"],
+      "required_entities": [],
+      "optional_entities": [],
+      "required_parameters": [],
+      "optional_parameters": [],
+      "ambiguity_conditions": ["out_of_domain", "low_confidence"],
+      "risk": "read_only",
+      "supported": false,
+      "exact_phrases_en": [],
+      "exact_phrases_fa": [],
+      "keywords_en": [],
+      "keywords_fa": [],
+      "evaluation_examples": ["What is the weather in Tehran?", "پایتخت فرانسه کجاست؟"]
+    }
+  ]
+}

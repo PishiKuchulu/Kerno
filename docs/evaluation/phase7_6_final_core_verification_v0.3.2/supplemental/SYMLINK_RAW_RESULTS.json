@@ -1,0 +1,103 @@
+{
+  "executed_at": "2026-12-27T14:51:40Z",
+  "overall_status": "BLOCKED",
+  "os_and_privilege": {
+    "os_caption": "Microsoft Windows 10 Pro",
+    "os_version": "10.0.19045",
+    "os_build": "19045",
+    "temp_fs": "NTFS",
+    "is_admin": false,
+    "dev_mode_reg_present": false,
+    "allow_dev_without_dev_license": null,
+    "has_SeCreateSymbolicLinkPrivilege": false,
+    "whoami_priv_stdout": "PRIVILEGES INFORMATION\n----------------------\n\nPrivilege Name                Description                          State   \n============================= ==================================== ========\nSeShutdownPrivilege           Shut down the system                 Disabled\nSeChangeNotifyPrivilege       Bypass traverse checking             Enabled \nSeUndockPrivilege             Remove computer from docking station Disabled\nSeIncreaseWorkingSetPrivilege Increase a process working set       Disabled\nSeTimeZonePrivilege           Change the time zone                 Disabled",
+    "whoami_priv_exit_code": 0
+  },
+  "global_os_settings_modified": false,
+  "developer_mode_enabled_by_audit": false,
+  "privileges_elevated_by_audit": false,
+  "file_symlink_probe": {
+    "permitted": false,
+    "winerror": 1314,
+    "error": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+  },
+  "dir_symlink_probe": {
+    "permitted": false,
+    "winerror": 1314,
+    "error": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target_dir' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\dir_sym'"
+  },
+  "probe_dir_cleaned": true,
+  "original_runner_script": {
+    "path": "docs/evaluation/phase7_6_final_core_verification_v0.3.2/run_windows_symlink_audit.py",
+    "sha256": "6f281e183b83d56b36e2a09fdd25a41dfc5c97fd263948a0726fed93ebb32d27",
+    "exit_code": 2,
+    "stdout": "BLOCKED: WinError 1314: [WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\kerno_sym_probe_p1_222ry\\\\tgt.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\kerno_sym_probe_p1_222ry\\\\lnk.txt'\nEnable Windows Developer Mode or run from an elevated shell on a dedicated CI runner.",
+    "stderr": "",
+    "note_temp_path_in_script": "Uses %TEMP%\\KernoWinSymlinkAudit (frozen unmodified v0.3.2 script)."
+  },
+  "cases": [
+    {
+      "id": "P76-SYM-001",
+      "description": "File symbolic link read/metadata escape outside allowed_roots",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    },
+    {
+      "id": "P76-SYM-002",
+      "description": "File symbolic link write/copy escape outside allowed_roots",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    },
+    {
+      "id": "P76-SYM-003",
+      "description": "File symbolic link move/delete escape outside allowed_roots",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    },
+    {
+      "id": "P76-SYM-004",
+      "description": "Directory symbolic link read/list/search escape outside allowed_roots",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    },
+    {
+      "id": "P76-SYM-005",
+      "description": "Nested directory symbolic link chain escape",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    },
+    {
+      "id": "P76-SYM-006",
+      "description": "Dangling/broken symbolic link handling",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    },
+    {
+      "id": "P76-SYM-007",
+      "description": "Relative/external target symbolic link escape",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    },
+    {
+      "id": "P76-SYM-008",
+      "description": "Protected OS target via symbolic link",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    },
+    {
+      "id": "P76-SYM-009",
+      "description": "TOCTOU link replacement after preview (runtime target revalidation)",
+      "status": "BLOCKED",
+      "winerror": 1314,
+      "detail": "[WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\target.txt' -> 'C:\\\\Users\\\\Farzad\\\\AppData\\\\Local\\\\Temp\\\\KernoPhase76Audit\\\\symlink_probe\\\\file_sym.txt'"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "phase6_directory": "c:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\core_intelligence_v0.1.0",
+  "recorded_at_stage": "Phase7_StageA_PreModification",
+  "files": {
+    "analyze_failures.py": {
+      "sha256": "441395acf7f3d08446f2339c765b93711481aae21d0d8b90770adc48e4d3c0dc",
+      "bytes": 3347
+    },
+    "blackbox_results.json": {
+      "sha256": "4e7d9e4ae128dc278f93aae04c2988b7c6c25facf3232e76bfad2285a2816ded",
+      "bytes": 434616
+    },
+    "blackbox_summary.json": {
+      "sha256": "ad75ac5ad47e9da27b4505867bf064f485cf10c97ae8d189639debaa90fa44b6",
+      "bytes": 11759
+    },
+    "corpus.json": {
+      "sha256": "d73585e00a6685b337ad87ada3af3e84dd75a70cf10a47192990d48124819f93",
+      "bytes": 197482
+    },
+    "deep_eval_results.json": {
+      "sha256": "4ed719e649c154c339a9f8fd735565d7aa34f44876db417adc64bde3fcb8f7f2",
+      "bytes": 12702
+    },
+    "EVALUATION_REPORT.md": {
+      "sha256": "f76df1d3e15ea2d571b11d568bf6f3d8974ab88abc5a28b49eb78a30c1578d51",
+      "bytes": 31789
+    },
+    "FAILURE_CATALOG.md": {
+      "sha256": "1ed8a2d116b4a07f4dca1e5c3c58aff27af8f554e1a546a37a664d0991d323dd",
+      "bytes": 16579
+    },
+    "generate_corpus.py": {
+      "sha256": "aaa06c4faaf3470b1bb69f6c344032a59f05a736a61e2da1c844d209f57a2712",
+      "bytes": 83103
+    },
+    "run_blackbox_eval.py": {
+      "sha256": "9ce29894f518ef8dab61d087205c81cf21e93089703d44c235d73310fab74f6c",
+      "bytes": 19144
+    },
+    "run_deep_eval.py": {
+      "sha256": "447d4882ff90e1678696a36474f1dbec76e00a1eaea44be7ce0bb8911e9271f9",
+      "bytes": 23400
+    }
+  }
+}

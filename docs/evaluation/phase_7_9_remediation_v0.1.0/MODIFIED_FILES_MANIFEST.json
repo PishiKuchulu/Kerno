@@ -1,0 +1,44 @@
+{
+  "authorized_file_count": 4,
+  "immutable_verified": 527,
+  "immutable_total": 527,
+  "immutable_mismatches": [],
+  "files": [
+    {
+      "path": "release/RELEASE_MANIFEST.json",
+      "before_size": 1735,
+      "before_sha256": "0b282f728feb23bb6f47c9bf60a18f2eac07a52971beff8801c69caee17709e8",
+      "after_size": 2792,
+      "after_sha256": "4d6881ed9d81c49c8794827534e58ed2e7fb80e32f8da5d48cb1eac56070f721",
+      "changed": true,
+      "gate": "P79-003"
+    },
+    {
+      "path": "release/README.md",
+      "before_size": 1122,
+      "before_sha256": "4ffd401363b8734b72315d51840f5a2669379aaef6959962a16cfcd74a5acec2",
+      "after_size": 2103,
+      "after_sha256": "4bdd68a35cce7ae2cce01a58b1d1a173f70a50811133689ec3538cc362779f83",
+      "changed": true,
+      "gate": "P79-016"
+    },
+    {
+      "path": "release/RELEASE_NOTES.md",
+      "before_size": 2091,
+      "before_sha256": "3a615c4a71b7c317748d2f0d775cb13f7eabd859ccfe38584190b7cc0ef8249e",
+      "after_size": 3402,
+      "after_sha256": "64f88421e5e7762926031ed9719da1f3d9e902d984a95d7a110a86443d05e8fe",
+      "changed": true,
+      "gate": "P79-016"
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "before_size": 5153,
+      "before_sha256": "8adbec9d6ad8726817f8b899023e5275401380b22bf1887018324c491408bfb8",
+      "after_size": 6673,
+      "after_sha256": "2ed87ac07db3141bd8ff4213fbb1765b53cf18b9720e56d91348fe42048783b6",
+      "changed": true,
+      "gate": "P79-016"
+    }
+  ]
+}

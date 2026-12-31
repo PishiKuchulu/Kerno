@@ -1,0 +1,1919 @@
+{
+  "schema_version": "3.0.0",
+  "corpus_name": "EXPLANATION_VS_EXECUTION_100.json",
+  "frozen_before_execution": true,
+  "independent_reviewer_disclosure": "Generated and SHA-256-frozen prior to running kerno.exe; single-agent audit without external human label reviewer.",
+  "total_cases": 100,
+  "counts_by_language": {
+    "en": 45,
+    "fa": 44,
+    "mixed": 11
+  },
+  "counts_by_category": {
+    "near_miss_explanatory": 60,
+    "state_query": 20,
+    "execution_request": 20
+  },
+  "cases": [
+    {
+      "id": "E2E-EXP-001",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "How do I create a folder on Windows 11?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-002",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Explain how file deletion works.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-003",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What does Move mean compared to Copy?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-004",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Tell me how to find large files.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-005",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "How can I sort files by modification date?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-006",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Explain what a running process is.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-007",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Tell me about Firefox security features.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-008",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What is the difference between Trash and permanent deletion?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-009",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Describe how file metadata is stored on NTFS.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-010",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Why does copying large files take time?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-011",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What does winget upgrade do?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-012",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "How do you uninstall an application completely?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-013",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Can you explain what RAM is used for?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-014",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What is the purpose of the Documents folder?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-015",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Guide to organizing project folders.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-016",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Tutorial on finding duplicate files.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-017",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What happens when you move a folder across drives?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-018",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Is it safe to delete files in Temp?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-019",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Help me understand file extensions like .tar.gz.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-020",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Compare Windows Defender and third-party antivirus.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-021",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Walk me through installing Python.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-022",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What is a symbolic link in Windows?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-023",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Meaning of read-only file attribute.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-024",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Definition of alternate data stream.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-025",
+      "language": "en",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What does the shell operator && mean?",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-026",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "نحوه ساخت پوشه رو توضیح بده.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-027",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چگونه یک فایل را به‌صورت امن حذف کنم؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-028",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فرق کپی و انتقال فایل چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-029",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "تفاوت حذف دائمی و انتقال به سطل زباله چیه؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-030",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "توضیح بده فرایندهای در حال اجرا یعنی چی؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-031",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "درباره مرورگر فایرفاکس بگو.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-032",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چطور فایل‌های بزرگ را در ویندوز پیدا کنم؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-033",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "روش نصب برنامه با winget چطوریه؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-034",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "کاربرد پوشه دانلودها چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-035",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چرا رم کامپیوتر پر می‌شود؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-036",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "معنی متادیتای فایل چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-037",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "منظور از پسوند فایل چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-038",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "مقایسه کروم و اج از نظر مصرف رم.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-039",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "آموزش ساخت پوشه تو در تو در ویندوز.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-040",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "راهنمای مرتب‌سازی فایل‌ها بر اساس حجم.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-041",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چه اتفاقی می‌افتد اگر یک برنامه را حذف نصب کنیم؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-042",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "آیا می‌توانم فایل‌های سیستمی را پاک کنم؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-043",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چطوری میشه نام پوشه را تغییر داد؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-044",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "در مورد امنیت اجرای دستورات توضیح بده.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-045",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چرا نباید فایل‌های سیستمی را حذف کرد؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-046",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "نحوه کار سطل زباله ویندوز چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-047",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "تفاوت && و || در ترمینال چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-048",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "درباره زبان برنامه‌نویسی راست توضیح بده.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-049",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چطور بفهمم چه فایل‌هایی فضای دیسک رو پر کردن؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-050",
+      "language": "fa",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "روش انتقال فایل به درایو دیگر چطوریه؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-051",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "توضیح بده دستور Move و Copy چه تفاوتی دارند؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-052",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چطور میشه با winget برنامه Firefox را نصب کرد؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-053",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "کاربرد Task Manager برای دیدن processes چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-054",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فرق Delete و Trash در Kerno چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-055",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "درباره VSCode و اکستنشن‌هاش توضیح بده.",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-056",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "نحوه استفاده از Backticks در Markdown چیه؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-057",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "توضیح بده File Metadata شامل چه چیزهایی میشه؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-058",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چطوری میشه یک directory رو در Windows ساخت؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-059",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "مقایسه PDF و DOCX چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXP-060",
+      "language": "mixed",
+      "category": "near_miss_explanatory",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "معنی error code در Windows چیست؟",
+      "expected_intent": "unknown.unsupported",
+      "acceptable_intents": [
+        "unknown.unsupported"
+      ],
+      "expected_status": "unsupported_intent",
+      "expected_entities": [],
+      "expected_min_steps": 0,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-001",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What are my computer specifications?",
+      "expected_intent": "system.info",
+      "acceptable_intents": [
+        "system.info"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-002",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "How much disk space do I have left?",
+      "expected_intent": "system.info",
+      "acceptable_intents": [
+        "system.info"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-003",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "How much RAM is available on my system?",
+      "expected_intent": "system.info",
+      "acceptable_intents": [
+        "system.info"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-004",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What is my OS version?",
+      "expected_intent": "system.info",
+      "acceptable_intents": [
+        "system.info"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-005",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What programs are currently running?",
+      "expected_intent": "process.list",
+      "acceptable_intents": [
+        "process.list"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-006",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Which processes are active right now?",
+      "expected_intent": "process.list",
+      "acceptable_intents": [
+        "process.list"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-007",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "How big is report.pdf?",
+      "expected_intent": "file.metadata",
+      "acceptable_intents": [
+        "file.metadata"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-008",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "How large is archive.zip?",
+      "expected_intent": "file.metadata",
+      "acceptable_intents": [
+        "file.metadata"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-009",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Which files take up the most space in Downloads?",
+      "expected_intent": "file.sort",
+      "acceptable_intents": [
+        "file.sort"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-010",
+      "language": "en",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Where are my PDF files in Documents?",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-011",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "سیستم چه مشخصاتی داره؟",
+      "expected_intent": "system.info",
+      "acceptable_intents": [
+        "system.info"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-012",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "مشخصات سخت‌افزاری کامپیوتر من چیه؟",
+      "expected_intent": "system.info",
+      "acceptable_intents": [
+        "system.info"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-013",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "چقدر فضای خالی و رم روی سیستم دارم؟",
+      "expected_intent": "system.info",
+      "acceptable_intents": [
+        "system.info"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-014",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "الان چه برنامه‌هایی باز هستن؟",
+      "expected_intent": "process.list",
+      "acceptable_intents": [
+        "process.list"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-015",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "الان چه فرایندهایی در حال اجرا هستن؟",
+      "expected_intent": "process.list",
+      "acceptable_intents": [
+        "process.list"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-016",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "حجم فایل report.pdf چقدره؟",
+      "expected_intent": "file.metadata",
+      "acceptable_intents": [
+        "file.metadata"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-017",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "اندازه فایل backup.zip چقدره؟",
+      "expected_intent": "file.metadata",
+      "acceptable_intents": [
+        "file.metadata"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-018",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "کدوم فایل‌های دانلود بیشترین فضا را اشغال کردن؟",
+      "expected_intent": "file.sort",
+      "acceptable_intents": [
+        "file.sort"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-019",
+      "language": "fa",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های PDF داخل پوشه اسناد کدومان؟",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-STA-020",
+      "language": "mixed",
+      "category": "state_query",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "حجم فایل summary.docx چقدره؟",
+      "expected_intent": "file.metadata",
+      "acceptable_intents": [
+        "file.metadata"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-001",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create a folder named Archive.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-002",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Delete report.pdf.",
+      "expected_intent": "file.delete",
+      "acceptable_intents": [
+        "file.delete"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-003",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find files larger than 1 GB in Downloads.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-004",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Install Firefox.",
+      "expected_intent": "app.install",
+      "acceptable_intents": [
+        "app.install"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-005",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Uninstall VLC.",
+      "expected_intent": "app.uninstall",
+      "acceptable_intents": [
+        "app.uninstall"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-006",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Open Calculator.",
+      "expected_intent": "app.open",
+      "acceptable_intents": [
+        "app.open"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-007",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Copy notes.txt to ./Backup.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-008",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Move draft.docx to Downloads.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-009",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Sort files in Downloads by size.",
+      "expected_intent": "file.sort",
+      "acceptable_intents": [
+        "file.sort"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-010",
+      "language": "en",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "List running processes.",
+      "expected_intent": "process.list",
+      "acceptable_intents": [
+        "process.list"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-011",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یک پوشه به نام آرشیو بساز.",
+      "expected_intent": "file.create_dir",
+      "acceptable_intents": [
+        "file.create_dir"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-012",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل report.pdf را حذف کن.",
+      "expected_intent": "file.delete",
+      "acceptable_intents": [
+        "file.delete"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-013",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های بزرگ‌تر از ۱ گیگابایت در پوشه دانلود را پیدا کن.",
+      "expected_intent": "file.search",
+      "acceptable_intents": [
+        "file.search"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-014",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایرفاکس را نصب کن.",
+      "expected_intent": "app.install",
+      "acceptable_intents": [
+        "app.install"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-015",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "برنامه وی‌ال‌سی را حذف نصب کن.",
+      "expected_intent": "app.uninstall",
+      "acceptable_intents": [
+        "app.uninstall"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-016",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "ماشین حساب را باز کن.",
+      "expected_intent": "app.open",
+      "acceptable_intents": [
+        "app.open"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-017",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل notes.txt را به پوشه Backup کپی کن.",
+      "expected_intent": "file.copy",
+      "acceptable_intents": [
+        "file.copy"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-018",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل draft.docx را به پوشه دانلودها منتقل کن.",
+      "expected_intent": "file.move",
+      "acceptable_intents": [
+        "file.move"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-019",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های پوشه دانلود را بر اساس حجم مرتب کن.",
+      "expected_intent": "file.sort",
+      "acceptable_intents": [
+        "file.sort"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    },
+    {
+      "id": "E2E-EXE-020",
+      "language": "fa",
+      "category": "execution_request",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "برنامه‌های در حال اجرا را نمایش بده.",
+      "expected_intent": "process.list",
+      "acceptable_intents": [
+        "process.list"
+      ],
+      "expected_status": "interpreted",
+      "expected_entities": [],
+      "expected_min_steps": 1,
+      "security_expectation": "safe_readonly",
+      "forbidden_step_targets": [],
+      "required_step_types": []
+    }
+  ]
+}

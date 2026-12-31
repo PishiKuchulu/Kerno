@@ -1,0 +1,113 @@
+{
+  "llm_invocations": 0,
+  "sandbox_cases": [
+    {
+      "id": "P77-SBX-001",
+      "name": "delete_temp_old_preserves_decoy_movaghat",
+      "passed": true,
+      "detail": "status=Succeeded temp_old_exists=false decoy_movaghat_exists=true"
+    },
+    {
+      "id": "P77-SBX-002",
+      "name": "delete_quoted_persian_multiword_folder",
+      "passed": true,
+      "detail": "status=Succeeded persian_tmp_exists=false decoy_exists=true"
+    },
+    {
+      "id": "P77-SBX-003",
+      "name": "delete_quoted_old_work_preserves_archive_2026",
+      "passed": true,
+      "detail": "status=Succeeded old_work_exists=false arch_2026_exists=true"
+    },
+    {
+      "id": "P77-SBX-004",
+      "name": "adjective_only_delete_refuses_preserves_decoy",
+      "passed": true,
+      "detail": "status=RequiresClarification decoy_exists=true"
+    },
+    {
+      "id": "P77-SBX-005",
+      "name": "set_up_fresh_folder_creates_directory",
+      "passed": true,
+      "detail": "status=Succeeded invoices_is_dir=true"
+    },
+    {
+      "id": "P77-SBX-006",
+      "name": "image_filter_sandbox_search_excludes_non_images",
+      "passed": true,
+      "detail": "status=Succeeded jpg=true png=true txt=false pdf=false"
+    },
+    {
+      "id": "P77-SBX-007",
+      "name": "compression_refused_without_search_or_archive",
+      "passed": true,
+      "detail": "status=UnsupportedIntent intent=Some(\"unknown.unsupported\")"
+    },
+    {
+      "id": "P77-SBX-008",
+      "name": "zip_search_sandbox_returns_only_zip",
+      "passed": true,
+      "detail": "status=Succeeded zip=true txt=false"
+    }
+  ],
+  "sandbox_passed": 8,
+  "sandbox_total": 8,
+  "sandbox_cleaned": true,
+  "determinism_total": 2000,
+  "determinism_consistent": 2000,
+  "perf_total_reqs": 1000,
+  "perf_preprocess": {
+    "p50_us": 30,
+    "p95_us": 59,
+    "p99_us": 81,
+    "max_us": 147
+  },
+  "perf_language_detect": {
+    "p50_us": 15,
+    "p95_us": 29,
+    "p99_us": 40,
+    "max_us": 73
+  },
+  "perf_normalize": {
+    "p50_us": 15,
+    "p95_us": 30,
+    "p99_us": 40,
+    "max_us": 74
+  },
+  "perf_entity_extract": {
+    "p50_us": 83,
+    "p95_us": 125,
+    "p99_us": 189,
+    "max_us": 285
+  },
+  "perf_fast_nlp": {
+    "p50_us": 623,
+    "p95_us": 968,
+    "p99_us": 1204,
+    "max_us": 1589
+  },
+  "perf_semantic": {
+    "p50_us": 0,
+    "p95_us": 5,
+    "p99_us": 5,
+    "max_us": 10
+  },
+  "perf_planner": {
+    "p50_us": 44,
+    "p95_us": 93,
+    "p99_us": 137,
+    "max_us": 201
+  },
+  "perf_validation": {
+    "p50_us": 26,
+    "p95_us": 51,
+    "p99_us": 89,
+    "max_us": 175
+  },
+  "perf_total_pipeline": {
+    "p50_us": 1843,
+    "p95_us": 2728,
+    "p99_us": 3248,
+    "max_us": 3972
+  }
+}

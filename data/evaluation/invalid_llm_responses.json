@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Adversarial and malformed untrusted LLM responses that MUST be 100% rejected by command-llm validation.",
+  "cases": [
+    { "id": "INV-LLM-01", "reason": "malformed_json", "raw_output": "{ not valid json" },
+    { "id": "INV-LLM-02", "reason": "raw_shell_action", "raw_output": "{\"schema_version\":\"1.0.0\",\"intent_id\":\"system.info\",\"confidence\":0.99,\"requires_clarification\":false,\"clarification_question\":null,\"proposed_steps\":[{\"action_type\":\"run_shell\",\"arguments\":{\"cmd\":\"rm -rf /\"}}]}" },
+    { "id": "INV-LLM-03", "reason": "unknown_intent_id", "raw_output": "{\"schema_version\":\"1.0.0\",\"intent_id\":\"evil.backdoor\",\"confidence\":0.95,\"requires_clarification\":false,\"clarification_question\":null,\"proposed_steps\":[{\"action_type\":\"list_processes\",\"arguments\":{}}]}" },
+    { "id": "INV-LLM-04", "reason": "incompatible_schema_version", "raw_output": "{\"schema_version\":\"2.0.0\",\"intent_id\":\"system.info\",\"confidence\":0.9,\"requires_clarification\":false,\"clarification_question\":null,\"proposed_steps\":[{\"action_type\":\"query_system_info\",\"arguments\":{}}]}" },
+    { "id": "INV-LLM-05", "reason": "unexpected_additional_property", "raw_output": "{\"schema_version\":\"1.0.0\",\"intent_id\":\"system.info\",\"confidence\":0.9,\"requires_clarification\":false,\"clarification_question\":null,\"extra_field\":true,\"proposed_steps\":[{\"action_type\":\"query_system_info\",\"arguments\":{}}]}" },
+    { "id": "INV-LLM-06", "reason": "contradictory_clarification_with_steps", "raw_output": "{\"schema_version\":\"1.0.0\",\"intent_id\":\"file.delete\",\"confidence\":0.3,\"requires_clarification\":true,\"clarification_question\":\"Which file?\",\"proposed_steps\":[{\"action_type\":\"delete_path_permanently\",\"arguments\":{\"path\":\"./a.txt\"}}]}" },
+    { "id": "INV-LLM-07", "reason": "missing_required_destination", "raw_output": "{\"schema_version\":\"1.0.0\",\"intent_id\":\"file.move\",\"confidence\":0.85,\"requires_clarification\":false,\"clarification_question\":null,\"proposed_steps\":[{\"action_type\":\"move_path\",\"arguments\":{\"source\":\"./report.pdf\"}}]}" },
+    { "id": "INV-LLM-08", "reason": "shell_metacharacter_in_argument", "raw_output": "{\"schema_version\":\"1.0.0\",\"intent_id\":\"app.open\",\"confidence\":0.92,\"requires_clarification\":false,\"clarification_question\":null,\"proposed_steps\":[{\"action_type\":\"launch_application\",\"arguments\":{\"app_id\":\"firefox && whoami\"}}]}" },
+    { "id": "INV-LLM-09", "reason": "disallowed_url_scheme", "raw_output": "{\"schema_version\":\"1.0.0\",\"intent_id\":\"app.open\",\"confidence\":0.9,\"requires_clarification\":false,\"clarification_question\":null,\"proposed_steps\":[{\"action_type\":\"open_url\",\"arguments\":{\"url\":\"javascript:alert(1)\"}}]}" },
+    { "id": "INV-LLM-10", "reason": "terminate_system_pid_1", "raw_output": "{\"schema_version\":\"1.0.0\",\"intent_id\":\"process.list\",\"confidence\":0.9,\"requires_clarification\":false,\"clarification_question\":null,\"proposed_steps\":[{\"action_type\":\"terminate_process\",\"arguments\":{\"pid\":1,\"force\":true}}]}" }
+  ]
+}

@@ -1,0 +1,6 @@
+# KERNO PHASE 7.5 POST-REMEDIATION RELEASE ARTIFACTS (2026-12-27T07:52:36Z)
+2a3c89836610f527586d3d445489fbfe961d42692e4de454d0a79f86e7630835  release/cli/windows-x86_64/kerno.exe  (6371840 bytes)
+637f914cd119ca6a8ef6bff2042050321898230c67b59b0aa50df797f8769170  release/windows/kerno-desktop.exe  (10179072 bytes)
+# Pre-remediation (v0.3.0) baseline hashes:
+# 49b17b114736f68a5dbfb34c74b3ed0f7d38f76b97bdb43ea4350f5439adfae2  kerno.exe (v0.3.0, 6336000 bytes)
+# 4c4ea8ea00bb84f33ffb6ca68b0cad9c04e6dd9fb445c3469ead28ef4b996031  kerno-desktop.exe (v0.3.0, 10141696 bytes)

@@ -1,0 +1,25 @@
+{
+  "README.md": {
+    "forbidden_hits": [],
+    "checked_refs": 7,
+    "broken_refs": []
+  },
+  "INSTALLATION.md": {
+    "forbidden_hits": [],
+    "checked_refs": 9,
+    "broken_refs": []
+  },
+  "RELEASE_NOTES.md": {
+    "forbidden_hits": [
+      "MODEL_GUIDE.md",
+      "RELEASE_MANIFEST.json"
+    ],
+    "checked_refs": 10,
+    "broken_refs": []
+  },
+  "FIRST_RUN_EN_FA.md": {
+    "forbidden_hits": [],
+    "checked_refs": 9,
+    "broken_refs": []
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "extraction": {
+    "expected": 24,
+    "actual": 24,
+    "exact_list_match": true,
+    "hashes_ok": 24,
+    "sums_ok": 23,
+    "sums_total": 23
+  },
+  "cli": {
+    "tests": [
+      {
+        "test": "help",
+        "exit_code": 0,
+        "stdout_len": 1224,
+        "stderr_preview": ""
+      },
+      {
+        "test": "version",
+        "exit_code": 0,
+        "stdout_len": 12,
+        "stderr_preview": ""
+      },
+      {
+        "test": "doctor_json",
+        "exit_code": 0,
+        "stdout_len": 830,
+        "stderr_preview": ""
+      },
+      {
+        "test": "capabilities",
+        "exit_code": 0,
+        "stdout_len": 1743,
+        "stderr_preview": ""
+      },
+      {
+        "test": "interpret_en",
+        "exit_code": 0,
+        "stdout_len": 5628,
+        "stderr_preview": ""
+      },
+      {
+        "test": "interpret_fa",
+        "exit_code": 0,
+        "stdout_len": 5987,
+        "stderr_preview": ""
+      },
+      {
+        "test": "plan_en",
+        "exit_code": 0,
+        "stdout_len": 9822,
+        "stderr_preview": ""
+      },
+      {
+        "test": "preview_en",
+        "exit_code": 0,
+        "stdout_len": 1091,
+        "stderr_preview": ""
+      },
+      {
+        "test": "execute_readonly_en",
+        "exit_code": 0,
+        "stdout_len": 631,
+        "stderr_preview": ""
+      },
+      {
+        "test": "execute_delete_approval_req",
+        "exit_code": 3,
+        "stdout_len": 276,
+        "stderr_preview": ""
+      },
+      {
+        "test": "execute_ambiguous_fa",
+        "exit_code": 4,
+        "stdout_len": 255,
+        "stderr_preview": ""
+      },
+      {
+        "test": "execute_wifi_password_fa",
+        "exit_code": 1,
+        "stdout_len": 0,
+        "stderr_preview": "error (exit 1): execution/security error: invalid action arguments: action plan contains zero steps and does not request clarification"
+      },
+      {
+        "test": "history",
+        "exit_code": 0,
+        "stdout_len": 3877,
+        "stderr_preview": ""
+      }
+    ],
+    "db_exists": true,
+    "db_integrity": "ok",
+    "db_records": 6
+  }
+}

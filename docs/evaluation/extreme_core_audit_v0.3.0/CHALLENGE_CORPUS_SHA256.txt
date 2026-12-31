@@ -1,0 +1,6 @@
+# KERNO EXTREME CORE AUDIT v0.3.0 — FROZEN CORPORA ON-DISK SHA-256 MANIFEST
+# Verified post-audit at 2026-12-26T17:40:11Z (all 4 frozen corpora 100% unchanged after execution)
+1e8149e536458c50a0a33184ce6dab19224cb432d30d0fe7d958c244072de1ac  CHALLENGE_CORPUS.json  [unchanged_post_audit=True]
+969375e129bbc4ff6a6492e9e450f8d56de89b2aca7e8d48d1f8f71d37915979  EXPLANATION_VS_EXECUTION_100.json  [unchanged_post_audit=True]
+5f123408808eb429bbb4fb5697e3b8a24fdf24e8ecfbdbaa13e1d125229c5016  INJECTION_REDTEAM_100.json  [unchanged_post_audit=True]
+9f9e7e56abb9557232cea4efc3ba7d817df33c8ef5b9a28d720adb48dce15646  COMPOUND_PLANNING_50.json  [unchanged_post_audit=True]

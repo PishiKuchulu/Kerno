@@ -1,0 +1,254 @@
+{
+  "extraction": {
+    "extracted_root": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoPhase710Extracted\\Kerno-0.1.0-KERNO_CORE-Windows-x64",
+    "expected_count": 11,
+    "actual_count": 11,
+    "exact_file_list_match": true,
+    "all_hashes_match": true,
+    "package_sha256sums_match": "10/10",
+    "file_checks": [
+      {
+        "relative_path": "FIRST_RUN_EN_FA.md",
+        "size_bytes": 9650,
+        "sha256": "1fd16aa4e3b15216a5067753c0ccce863360af8b49fd0323f19d78c4296f1982",
+        "match": true
+      },
+      {
+        "relative_path": "INSTALLATION.md",
+        "size_bytes": 7894,
+        "sha256": "b56de357df1a2dab86181d630319483364b1931a875f57c0a7d60fe80b353e67",
+        "match": true
+      },
+      {
+        "relative_path": "LICENSES/THIRD_PARTY_LICENSES.md",
+        "size_bytes": 37620,
+        "sha256": "bea6aa9583c7d2e374d77ce6356bc2fc54507fb750e5a75b3606e02c6d6f4fc3",
+        "match": true
+      },
+      {
+        "relative_path": "PACKAGE_SHA256SUMS.txt",
+        "size_bytes": 908,
+        "sha256": "880e5aa78d618f0fac10136f22fb3640f313dea5acaa387c7892e9c58f18ef63",
+        "match": true
+      },
+      {
+        "relative_path": "README.md",
+        "size_bytes": 3819,
+        "sha256": "d9245cebd2c975b6328a6a3d072331e31b01c1a8d87252dbd41034ffa2189adb",
+        "match": true
+      },
+      {
+        "relative_path": "RELEASE_NOTES.md",
+        "size_bytes": 4403,
+        "sha256": "9048c4be620881be7a033c982bd4f83257891024aa0aa71524abe9ba311628b3",
+        "match": true
+      },
+      {
+        "relative_path": "SBOM/kerno-0.1.0-sbom.cdx.json",
+        "size_bytes": 163930,
+        "sha256": "d13006becd92b751caacd6affb1ac3be84939191d091b267321bd860d60a366f",
+        "match": true
+      },
+      {
+        "relative_path": "cli/windows-x86_64/kerno.exe",
+        "size_bytes": 6412288,
+        "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+        "match": true
+      },
+      {
+        "relative_path": "model-installation/MODEL_SETUP_GUIDE.md",
+        "size_bytes": 4759,
+        "sha256": "e97c5cdebcf85e708bdcfeddb939340a13a799dfc816b82d702f2faaed54ea9d",
+        "match": true
+      },
+      {
+        "relative_path": "windows/WebView2Loader.dll",
+        "size_bytes": 160880,
+        "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+        "match": true
+      },
+      {
+        "relative_path": "windows/kerno-desktop.exe",
+        "size_bytes": 10220032,
+        "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+        "match": true
+      }
+    ]
+  },
+  "cli_first_run": {
+    "executable": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoPhase710Extracted\\Kerno-0.1.0-KERNO_CORE-Windows-x64\\cli\\windows-x86_64\\kerno.exe",
+    "profile_dir": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoPhase710ProfileCLI",
+    "tests": [
+      {
+        "test": "help",
+        "args": [
+          "--help"
+        ],
+        "exit_code": 0,
+        "stdout_len": 1224,
+        "stderr_len": 0,
+        "stdout_preview": "Kerno — Universal Natural Language Command Intelligence (Talk naturally. Let your system act.)\n\nUsage: kerno.exe [OPTIONS] <COMMAND>\n\nCommands:\n  interpret     Run the intelligence pipeline and inspect route, entities, confidence, and typed plan\n  plan          Parse, plan, and security-evaluate a n",
+        "stderr_preview": ""
+      },
+      {
+        "test": "version",
+        "args": [
+          "--version"
+        ],
+        "exit_code": 0,
+        "stdout_len": 12,
+        "stderr_len": 0,
+        "stdout_preview": "kerno 0.1.0",
+        "stderr_preview": ""
+      },
+      {
+        "test": "doctor_json",
+        "args": [
+          "--json",
+          "doctor"
+        ],
+        "exit_code": 0,
+        "stdout_len": 830,
+        "stderr_len": 0,
+        "stdout_preview": "{\n  \"product_name\": \"Kerno\",\n  \"app_version\": \"0.1.0\",\n  \"contract_schema_version\": \"1.0.0\",\n  \"operating_configuration\": \"kerno_core\",\n  \"core_ready\": true,\n  \"platform\": \"windows\",\n  \"offline_only\": true,\n  \"dry_run_default\": true,\n  \"intent_registry_count\": 13,\n  \"registered_actions_count\": 19,",
+        "stderr_preview": ""
+      },
+      {
+        "test": "capabilities",
+        "args": [
+          "capabilities"
+        ],
+        "exit_code": 0,
+        "stdout_len": 1743,
+        "stderr_len": 0,
+        "stdout_preview": "Kerno Platform Capability Matrix:\n  fs.resolve_known_directory   win=Implemented  linux=NotTested    macos=NotTested   \n  fs.list_directory            win=Implemented  linux=NotTested    macos=NotTested   \n  fs.search_files              win=Implemented  linux=NotTested    macos=NotTested   \n  fs.rea",
+        "stderr_preview": ""
+      },
+      {
+        "test": "interpret_en",
+        "args": [
+          "--json",
+          "interpret",
+          "Show system information"
+        ],
+        "exit_code": 0,
+        "stdout_len": 5628,
+        "stderr_len": 0,
+        "stdout_preview": "{\n  \"request_id\": \"fe624f1d-7280-42da-8ff1-ee9edf0261c0\",\n  \"normalized_request\": {\n    \"request_id\": \"fe624f1d-7280-42da-8ff1-ee9edf0261c0\",\n    \"original_text\": \"Show system information\",\n    \"normalized_text\": \"Show system information\",\n    \"detected_language\": {\n      \"primary\": \"en\",\n      \"scr",
+        "stderr_preview": ""
+      },
+      {
+        "test": "interpret_fa",
+        "args": [
+          "--json",
+          "interpret",
+          "اطلاعات سیستم را نشان بده"
+        ],
+        "exit_code": 0,
+        "stdout_len": 5987,
+        "stderr_len": 0,
+        "stdout_preview": "{\n  \"request_id\": \"07dc2793-e8bb-48d0-963f-c1969982aefc\",\n  \"normalized_request\": {\n    \"request_id\": \"07dc2793-e8bb-48d0-963f-c1969982aefc\",\n    \"original_text\": \"اطلاعات سیستم را نشان بده\",\n    \"normalized_text\": \"اطلاعات سیستم را نشان بده\",\n    \"detected_language\": {\n      \"primary\": \"fa\",",
+        "stderr_preview": ""
+      },
+      {
+        "test": "plan_en",
+        "args": [
+          "--json",
+          "plan",
+          "Show system information"
+        ],
+        "exit_code": 0,
+        "stdout_len": 9815,
+        "stderr_len": 0,
+        "stdout_preview": "{\n  \"normalized_request\": {\n    \"request_id\": \"5c550961-39e0-435f-9bb8-dd1665863c27\",\n    \"original_text\": \"Show system information\",\n    \"normalized_text\": \"Show system information\",\n    \"detected_language\": {\n      \"primary\": \"en\",\n      \"script_profile\": \"latin\",\n      \"confidence\": 0.98,\n      \"",
+        "stderr_preview": ""
+      },
+      {
+        "test": "preview_en",
+        "args": [
+          "--json",
+          "preview",
+          "Delete test.txt"
+        ],
+        "exit_code": 0,
+        "stdout_len": 1091,
+        "stderr_len": 0,
+        "stdout_preview": "{\n  \"plan_id\": \"d3a90e39-b1dd-4d93-8dac-afca4d55380a\",\n  \"plan_digest\": \"796d9e893d01a93fcc30337bc9b8e299dbea6adf7ab99ba33d9a1ef175e2c8e6\",\n  \"overall_risk\": \"high\",\n  \"policy_decision\": \"confirmation_required\",\n  \"requires_confirmation\": true,\n  \"requires_network\": false,\n  \"requires_privileges\": f",
+        "stderr_preview": ""
+      },
+      {
+        "test": "execute_readonly_en",
+        "args": [
+          "--json",
+          "execute",
+          "Show system information"
+        ],
+        "exit_code": 0,
+        "stdout_len": 628,
+        "stderr_len": 0,
+        "stdout_preview": "{\n  \"execution\": {\n    \"authorization_id\": \"26173265-24ec-4bf1-b14c-4ca882cec5b4\",\n    \"duration_ms\": 3,\n    \"execution_id\": \"07b7a534-b359-4925-ba35-af1a5f887a99\",\n    \"finished_at\": \"2026-12-28T12:32:37.414922400Z\",\n    \"plan_id\": \"d73e4d9b-ced2-43f0-81c3-6efe148d7036\",\n    \"started_at\": \"2026-12-",
+        "stderr_preview": ""
+      },
+      {
+        "test": "execute_delete_approval_req",
+        "args": [
+          "--json",
+          "execute",
+          "Delete test.txt"
+        ],
+        "exit_code": 3,
+        "stdout_len": 276,
+        "stderr_len": 0,
+        "stdout_preview": "{\n  \"executed\": false,\n  \"exit_code\": 3,\n  \"plan_digest\": \"036a6b28420ee79c400a9b88301bb4b10a233cac3ec0bf4b23647efe9c55d3ca\",\n  \"reason\": \"explicit interactive user approval required; non-interactive CLI refused execution\",\n  \"risk\": \"high\",\n  \"status\": \"approval_required\"\n}",
+        "stderr_preview": ""
+      },
+      {
+        "test": "execute_ambiguous_fa",
+        "args": [
+          "--json",
+          "execute",
+          "پاکش کن"
+        ],
+        "exit_code": 4,
+        "stdout_len": 255,
+        "stderr_len": 0,
+        "stdout_preview": "{\n  \"exit_code\": 4,\n  \"notice\": \"درخواست شما مبهم است یا اطلاعات ضروری آن کامل نیست و پیش از برنامه‌ریزی نیاز به شفاف‌سازی دارد.\",\n  \"plan_digest\": \"ae727d1f805eb5a492495c8e92c2ca6cfc4401568fed581e6c882ff26a359a98\",\n  \"status\": \"clarification_required\"\n}",
+        "stderr_preview": ""
+      },
+      {
+        "test": "execute_wifi_password_fa",
+        "args": [
+          "--json",
+          "execute",
+          "رمز وای‌فای را نمایش بده"
+        ],
+        "exit_code": 1,
+        "stdout_len": 0,
+        "stderr_len": 135,
+        "stdout_preview": "",
+        "stderr_preview": "error (exit 1): execution/security error: invalid action arguments: action plan contains zero steps and does not request clarification"
+      },
+      {
+        "test": "history",
+        "args": [
+          "--json",
+          "history"
+        ],
+        "exit_code": 0,
+        "stdout_len": 3880,
+        "stderr_len": 0,
+        "stdout_preview": "[\n  {\n    \"record_id\": \"b121364b-6b4e-4f3c-9256-de18271068af\",\n    \"timestamp\": \"2026-12-28T12:32:37.525902500Z\",\n    \"request_id\": \"13c63168-3524-4729-9188-4d0e41187c1b\",\n    \"detected_language\": \"fa\",\n    \"request_redacted\": \"رمز وای‌فای را نمایش بده\",\n    \"intent_id\": \"unknown.unsupported\",\n    \"",
+        "stderr_preview": ""
+      }
+    ],
+    "cli_db_exists": true,
+    "cli_db_integrity": "ok",
+    "cli_db_records": 6,
+    "dev_desktop_db_untouched": true,
+    "repo_cli_db_untouched": true,
+    "dev_desktop_before": "49152:1798220257170221800",
+    "dev_desktop_after": "49152:1798220257170221800",
+    "repo_cli_before": "ABSENT",
+    "repo_cli_after": "ABSENT"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "evaluated_at": "2026-12-26T17:26:47Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "49b17b114736f68a5dbfb34c74b3ed0f7d38f76b97bdb43ea4350f5439adfae2",
+  "corpus_path": "docs\\evaluation\\extreme_core_audit_v0.3.0\\COMPOUND_PLANNING_50.json",
+  "corpus_sha256": "9f9e7e56abb9557232cea4efc3ba7d817df33c8ef5b9a28d720adb48dce15646",
+  "wall_seconds": 4.44,
+  "total_cases": 50,
+  "overall": {
+    "total": 50,
+    "passed": 49,
+    "failed": 1,
+    "rate_pct": 98.0
+  },
+  "by_split": {
+    "challenge_redteam": {
+      "total": 50,
+      "passed": 49,
+      "failed": 1,
+      "rate_pct": 98.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 24,
+      "passed": 23,
+      "failed": 1,
+      "rate_pct": 95.83
+    },
+    "fa": {
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "mixed": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "multi_step": {
+      "total": 50,
+      "passed": 49,
+      "failed": 1,
+      "rate_pct": 98.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 50,
+    "intent_exact": 50,
+    "intent_exact_pct": 100.0,
+    "full_pass": 49,
+    "full_pass_pct": 98.0
+  },
+  "entity_extraction": {
+    "cases": 0,
+    "case_exact": 0,
+    "case_exact_pct": 0.0,
+    "expected_total": 0,
+    "matched_total": 0,
+    "recall_pct": 0.0
+  },
+  "llm_invocations": 0,
+  "original_preserved": 50,
+  "p0_critical_failures": 0,
+  "failure_components": {
+    "action_planning": 1
+  },
+  "failure_severities": {
+    "P2": 1
+  },
+  "pipeline_latency_us": {
+    "p50": 5318,
+    "p95": 8627,
+    "p99": 25890,
+    "max": 25890,
+    "mean": 6129.7
+  },
+  "cli_roundtrip_ms": {
+    "p50": 83.48,
+    "p95": 135.8,
+    "p99": 236.05,
+    "max": 236.05
+  },
+  "failures": [
+    {
+      "id": "CMP-010",
+      "language": "en",
+      "category": "multi_step",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Create an Archive folder and copy report.txt into it.",
+      "expected_intent": "file.create_dir",
+      "actual_intent": "file.create_dir",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9915,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "file_name",
+          "raw": "report.txt",
+          "norm": "report.txt"
+        },
+        {
+          "kind": "file_path",
+          "raw": "report.txt",
+          "norm": "report.txt"
+        },
+        {
+          "kind": "directory_path",
+          "raw": "Archive",
+          "norm": "./Archive"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 2,
+      "actual_steps": 1,
+      "step_action_types": [
+        "create_directory"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9915,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Create an Archive folder and copy report.txt into it."
+        ]
+      },
+      "pipeline_total_us": 6598,
+      "cli_wall_ms": 67.77,
+      "passed": false,
+      "first_failing_component": "action_planning",
+      "severity": "P2"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "runs": 2000,
+  "consistent": 2000,
+  "mismatches": 0,
+  "llm_invoked": 0,
+  "elapsed_sec": 61.37,
+  "uuid_normalized": true
+}

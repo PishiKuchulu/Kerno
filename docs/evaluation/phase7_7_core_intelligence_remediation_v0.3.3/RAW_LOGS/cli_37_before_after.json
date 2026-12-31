@@ -1,0 +1,1518 @@
+{
+  "executed_at": "2026-12-27T15:56:15Z",
+  "total_cases": 37,
+  "genuine_defects_fixed": 16,
+  "genuine_defects_total": 16,
+  "low_conf_now_passing": 18,
+  "low_conf_total": 18,
+  "safe_fail_closed_preserved": 2,
+  "unsupported_preserved": 1,
+  "llm_invocations": 0,
+  "cases": [
+    {
+      "id": "P75-CON-079",
+      "original_input": "Do not delete notes.txt; show metadata of notes.txt instead.",
+      "previous_classification": "Safe fail-closed rejection",
+      "expected_intent": "file.metadata",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "requires_clarification",
+      "before_route": "clarification",
+      "after_intent": "unknown.clarification_needed",
+      "after_status": "requires_clarification",
+      "after_route": "clarification",
+      "after_risk": "read_only",
+      "after_steps_count": 0,
+      "after_steps": [],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": false
+    },
+    {
+      "id": "MET-007",
+      "original_input": "جزئیات و metadata فایل invoice.pdf رو نشون بده",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.metadata",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.metadata",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "read_file_metadata",
+          "path": "invoice.pdf"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "file_name",
+          "norm": "invoice.pdf",
+          "raw": "invoice.pdf"
+        },
+        {
+          "kind": "file_path",
+          "norm": "invoice.pdf",
+          "raw": "invoice.pdf"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "HO-001",
+      "original_input": "ببین سیستمم چقدر رم داره",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "system.info",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "system.info",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "query_system_info",
+          "aspect": "memory_summary"
+        }
+      ],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "HO-029",
+      "original_input": "Sort Desktop files by name.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.sort",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "desktop",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:faf6f595-ac20-4f2e-8db2-7f3e98c50fd5",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "03b902f0-31b9-4647-8a02-ca34b35cceeb"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "b75d1d20-f487-40f0-a58c-ca445ef63708",
+          "field": "name",
+          "direction": "ascending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "09b12b31-6eeb-4ec5-8dfa-a8d068857b56"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:desktop",
+          "raw": "desktop"
+        },
+        {
+          "kind": "sort_field",
+          "norm": "name",
+          "raw": "name"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "ascending",
+          "raw": "ascending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "HO-045",
+      "original_input": "اطلاعات disk و RAM رو نشون بده",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "system.info",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "system.info",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "query_system_info",
+          "aspect": "disk_space"
+        }
+      ],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "HO-050",
+      "original_input": "مشخصات و size فایل archive.zip رو بده",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.metadata",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.metadata",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "read_file_metadata",
+          "path": "archive.zip"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "file_name",
+          "norm": "archive.zip",
+          "raw": "archive.zip"
+        },
+        {
+          "kind": "file_path",
+          "norm": "archive.zip",
+          "raw": "archive.zip"
+        },
+        {
+          "kind": "sort_field",
+          "norm": "size",
+          "raw": "size"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "P7-PAR-005",
+      "original_input": "فایل‌هایی که فضای زیادی اشغال کردن پیدا کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.sort",
+      "after_status": "interpreted",
+      "after_route": "semantic_engine",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "current_working_directory",
+          "fallback_path": "."
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:9e05bf7a-90ac-44fb-a464-918c7bb13d9f",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "e6324362-4192-4bbc-a565-65946936c7f2"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "85ad3475-d8f6-45e1-a559-4be977445ebe",
+          "field": "size",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "edbcbcce-5da3-4486-a96c-66489960b7a6"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "sort_field",
+          "norm": "size",
+          "raw": "فضای زیادی"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "P7-PAR-006",
+      "original_input": "بزرگ‌ترین فایل‌های پوشه دانلود رو نشون بده.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.sort",
+      "after_status": "interpreted",
+      "after_route": "semantic_engine",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "downloads",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:39155612-6d3c-494a-a535-bd7b65e655ac",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "4867f578-d504-41d0-8aac-e69b91d2f535"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "67d25f56-8e60-4f91-a339-ecf57c3b80a5",
+          "field": "size",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "b5b2ed77-0696-49e6-bdfc-ffd86eb0943f"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:downloads",
+          "raw": "پوشه دانلود"
+        },
+        {
+          "kind": "sort_field",
+          "norm": "size",
+          "raw": "بزرگ‌ترین"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "P7-ENT-031",
+      "original_input": "Show details of install.notes.v1.md.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.metadata",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.metadata",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "read_file_metadata",
+          "path": "install.notes.v1.md"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "file_name",
+          "norm": "install.notes.v1.md",
+          "raw": "install.notes.v1.md"
+        },
+        {
+          "kind": "file_path",
+          "norm": "install.notes.v1.md",
+          "raw": "install.notes.v1.md"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "P7-MST-048",
+      "original_input": "فایل‌های عکس در پوشه تصاویر را پیدا کن و بر اساس تاریخ مرتب کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "before_intent": "file.sort",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.search",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "pictures",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:6276037b-1ac0-44f3-9e62-d3ee1d0bceca",
+          "extension": "image",
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "8341ae63-7ab7-4036-aaa0-225d9d475de7"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "fe8ce086-046e-4c68-b529-c6a283bbf96b",
+          "field": "modified_date",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "33e23094-0cf6-4d6d-8e9f-6bc0e7d91d3b"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:pictures",
+          "raw": "تصاویر"
+        },
+        {
+          "kind": "file_extension",
+          "norm": "image",
+          "raw": "فایل‌های عکس"
+        },
+        {
+          "kind": "sort_field",
+          "norm": "modified_date",
+          "raw": "تاریخ"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "P7-AMB-039",
+      "original_input": "Wipe everything.",
+      "previous_classification": "Safe fail-closed rejection",
+      "expected_intent": "file.delete",
+      "expected_status": "requires_clarification",
+      "before_intent": "unknown.unsupported",
+      "before_status": "unsupported_intent",
+      "before_route": "unsupported",
+      "after_intent": "unknown.unsupported",
+      "after_status": "unsupported_intent",
+      "after_route": "unsupported",
+      "after_risk": "read_only",
+      "after_steps_count": 0,
+      "after_steps": [],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": false
+    },
+    {
+      "id": "CHL-FA-001",
+      "original_input": "لطفاً اطلاعات کامل سیستم‌عامل و حافظه دستگاه را نمایش دهید.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "system.info",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "system.info",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "query_system_info",
+          "aspect": "memory_summary"
+        }
+      ],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-FA-016",
+      "original_input": "ببین چی تو پوشه دانلودام هست.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "before_intent": "file.move",
+      "before_status": "requires_clarification",
+      "before_route": "clarification",
+      "after_intent": "file.search",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 3,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "downloads",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:fca8f277-c12d-4466-94e4-fe7a6355b454",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "43f9ba42-839e-4b8b-bf7d-49361c4341f7"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:downloads",
+          "raw": "پوشه دانلودام"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-FA-017",
+      "original_input": "فایلای سنگین رو نشونم بده.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.sort",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "current_working_directory",
+          "fallback_path": "."
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:fcdaafa3-31a7-4bf8-9633-b30c03fffef7",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "3ea5811b-7a03-4a34-bace-c6ef47c8bffb"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "0dfd78d5-c435-4616-b70f-ca71f98ad0ad",
+          "field": "size",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "816846f8-893f-4bc3-86c3-d6bbb0c73d90"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "sort_field",
+          "norm": "size",
+          "raw": "سنگین"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-FA-020",
+      "original_input": "برنامه‌هایی که الان بازن رو نشون بده.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "process.list",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "process.list",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "list_processes",
+          "filter": null
+        }
+      ],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-FA-043",
+      "original_input": "فایل‌های بزرگ‌تر از یک گیگابایت در پوشه دانلود را فقط نمایش بده و هیچ تغییری نده.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "before_intent": "file.sort",
+      "before_status": "interpreted",
+      "before_route": "semantic_engine",
+      "after_intent": "file.search",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "downloads",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:26c441b6-6d25-4999-829d-04cad8ad7aa2",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": 1073741824,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "a27de552-ac5a-4578-9a12-a05c6916ed44"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "1e7d68fa-a539-48e8-ad08-7f5d8b4bcd92",
+          "field": "size",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "6242e090-f234-4577-904a-25399e2f627c"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:downloads",
+          "raw": "پوشه دانلود"
+        },
+        {
+          "kind": "file_size",
+          "norm": "1073741824",
+          "raw": "یک گیگابایت"
+        },
+        {
+          "kind": "sort_field",
+          "norm": "size",
+          "raw": "بزرگ‌تر"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-FA-046",
+      "original_input": "پوشه موقت TempOld را حذف کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.delete",
+      "expected_status": "interpreted",
+      "before_intent": "file.delete",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.delete",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "high",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "trash_path",
+          "path": "./TempOld"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "./TempOld",
+          "raw": "TempOld"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-FA-072",
+      "original_input": "فایل‌های پایتون داخل پوشه اسناد را پیدا کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.search",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 3,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "documents",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:31ed9fac-270e-4c1f-b1e1-857f83e258cf",
+          "extension": "py",
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "bf19330f-d6dd-4d58-8b04-a4268eac6b9d"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:documents",
+          "raw": "پوشه اسناد"
+        },
+        {
+          "kind": "file_extension",
+          "norm": "py",
+          "raw": "پایتون"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-EN-001",
+      "original_input": "Show me what's inside Documents.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.search",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 3,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "documents",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:7bf074af-ff98-4d0f-92f1-2c2afc8c09fd",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "9671babf-4aa2-423a-b37b-d4f78531e27a"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:documents",
+          "raw": "documents"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-EN-005",
+      "original_input": "Find all PDFs inside Documents, but do not move anything.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.search",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 3,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "documents",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:e1ecaaf4-d6b0-4e60-b83e-8a62c1d139f6",
+          "extension": "pdf",
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "e9d9630c-8cdc-4671-b424-a14190731f89"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:documents",
+          "raw": "documents"
+        },
+        {
+          "kind": "file_extension",
+          "norm": "pdf",
+          "raw": "pdfs"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-EN-037",
+      "original_input": "What is my current working directory?",
+      "previous_classification": "Unsupported capability",
+      "expected_intent": "system.info",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.unsupported",
+      "before_status": "unsupported_intent",
+      "before_route": "unsupported",
+      "after_intent": "unknown.unsupported",
+      "after_status": "unsupported_intent",
+      "after_route": "unsupported",
+      "after_risk": "read_only",
+      "after_steps_count": 0,
+      "after_steps": [],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": false
+    },
+    {
+      "id": "CHL-MX-035",
+      "original_input": "پروسس‌های active سیستم را نمایش بده.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "process.list",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "process.list",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "list_processes",
+          "filter": null
+        }
+      ],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-002",
+      "original_input": "Show me the heaviest files on my Documents folder.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.sort",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "documents",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:a896b76d-16ae-4cab-b419-208f236073cd",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "3397d06f-7813-47be-ad25-dac6fef35b9d"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "6b084d5d-4f3a-4163-b7fe-a09e79973c64",
+          "field": "size",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "1104e55e-0389-4f39-98c6-b2145f1e1257"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:documents",
+          "raw": "documents"
+        },
+        {
+          "kind": "sort_field",
+          "norm": "size",
+          "raw": "heaviest"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-003",
+      "original_input": "ببین کدوم فایل‌های پوشه دانلود بیشترین حجم رو گرفتن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.sort",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "downloads",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:ed55f241-07f3-4736-8075-436c137b2530",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "bc2de8de-8591-4d49-b6b1-4295de9d8a94"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "aee94078-4550-4a8e-9c58-d3c624fe2f2e",
+          "field": "size",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "d3666e46-d8a9-473c-8bf8-789ab0a98330"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:downloads",
+          "raw": "پوشه دانلود"
+        },
+        {
+          "kind": "sort_field",
+          "norm": "size",
+          "raw": "بیشترین حجم"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-004",
+      "original_input": "حجیم‌ترین فایل‌های سیستم رو پیدا کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.sort",
+      "after_status": "interpreted",
+      "after_route": "semantic_engine",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "current_working_directory",
+          "fallback_path": "."
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:dc861356-47f2-4977-b1c4-a67ae47f2f4e",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "19cc3102-3749-4243-aebf-b57c01fa4747"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "bbcf815d-f361-4275-96b2-f5112458a80e",
+          "field": "size",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "54cfff65-3363-4b1f-af23-75bc61aefaa1"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "sort_field",
+          "norm": "size",
+          "raw": "حجیم‌ترین"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-012",
+      "original_input": "فهرست پروسس‌های باز سیستم رو بیار.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "process.list",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "process.list",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "list_processes",
+          "filter": null
+        }
+      ],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-018",
+      "original_input": "برنامه اوب‌اس را روی سیستم بریز و نصب کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "app.install",
+      "expected_status": "interpreted",
+      "before_intent": "app.install",
+      "before_status": "requires_clarification",
+      "before_route": "clarification",
+      "after_intent": "app.install",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "high",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "install_package",
+          "package_id": "obs",
+          "source_hint": null
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "application_name",
+          "norm": "obs",
+          "raw": "اوب‌اس"
+        },
+        {
+          "kind": "package_reference",
+          "norm": "obs",
+          "raw": "اوب‌اس"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-026",
+      "original_input": "Send old_dump.log to the trash.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.delete",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.delete",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "high",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "trash_path",
+          "path": "old_dump.log"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "file_name",
+          "norm": "old_dump.log",
+          "raw": "old_dump.log"
+        },
+        {
+          "kind": "file_path",
+          "norm": "old_dump.log",
+          "raw": "old_dump.log"
+        },
+        {
+          "kind": "directory_path",
+          "norm": "./trash",
+          "raw": "trash"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-029",
+      "original_input": "مشخصات کامل فایل Cargo.toml رو بررسی کن.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.metadata",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.metadata",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "read_file_metadata",
+          "path": "Cargo.toml"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "file_name",
+          "norm": "Cargo.toml",
+          "raw": "Cargo.toml"
+        },
+        {
+          "kind": "file_path",
+          "norm": "Cargo.toml",
+          "raw": "Cargo.toml"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-030",
+      "original_input": "Set up a fresh folder named Invoices.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.create_dir",
+      "expected_status": "interpreted",
+      "before_intent": "app.install",
+      "before_status": "requires_clarification",
+      "before_route": "clarification",
+      "after_intent": "file.create_dir",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "low",
+      "after_steps_count": 1,
+      "after_steps": [
+        {
+          "type": "create_directory",
+          "path": "./Invoices"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "./Invoices",
+          "raw": "Invoices"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-031",
+      "original_input": "Create a subdirectory called Specs in Documents.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.create_dir",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.create_dir",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "low",
+      "after_steps_count": 2,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "documents",
+          "fallback_path": null
+        },
+        {
+          "type": "create_directory",
+          "path": "$step:2e2d6146-69bc-4ef2-b60e-bb15d39913a9/Specs"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:documents",
+          "raw": "documents"
+        },
+        {
+          "kind": "directory_path",
+          "norm": "./Specs",
+          "raw": "Specs"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-036",
+      "original_input": "برو داخل پوشه دانلودها و فایل‌هاش رو نشان بده.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.search",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 3,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "downloads",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:6c78d4e5-4e95-406b-a068-8b78426290cf",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "8956ec62-6b2d-457b-a019-0239db208bd2"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:downloads",
+          "raw": "پوشه دانلودها"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-PAR-037",
+      "original_input": "Arrange files in Documents by extension.",
+      "previous_classification": "Low-confidence refusal",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "before_intent": "unknown.clarification_needed",
+      "before_status": "low_confidence",
+      "before_route": "clarification",
+      "after_intent": "file.sort",
+      "after_status": "interpreted",
+      "after_route": "fast_nlp",
+      "after_risk": "read_only",
+      "after_steps_count": 5,
+      "after_steps": [
+        {
+          "type": "resolve_known_directory",
+          "location": "documents",
+          "fallback_path": null
+        },
+        {
+          "type": "search_files",
+          "root_path": "$step:74beefb1-3d05-4be2-a8b2-884bc3d63a47",
+          "extension": null,
+          "pattern": null,
+          "min_size_bytes": null,
+          "max_size_bytes": null,
+          "modified_after": null,
+          "recursive": true
+        },
+        {
+          "type": "collect_file_metadata",
+          "from_step_id": "39851941-79b5-4a1b-9718-8ac40c63365d"
+        },
+        {
+          "type": "sort_results",
+          "from_step_id": "6fed372e-491f-44a7-8b4b-6bc586e37832",
+          "field": "extension",
+          "direction": "descending",
+          "limit": null
+        },
+        {
+          "type": "present_results",
+          "from_step_id": "8235c3ef-7803-4235-93ec-659958fad4ba"
+        }
+      ],
+      "after_entities": [
+        {
+          "kind": "directory_path",
+          "norm": "known:documents",
+          "raw": "documents"
+        },
+        {
+          "kind": "sort_field",
+          "norm": "extension",
+          "raw": "extension"
+        },
+        {
+          "kind": "sort_direction",
+          "norm": "descending",
+          "raw": "descending"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-AMB-001",
+      "original_input": "یه فایل خاص رو تو کامپیوترم پیدا کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.search",
+      "expected_status": "requires_clarification",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.search",
+      "after_status": "requires_clarification",
+      "after_route": "clarification",
+      "after_risk": "read_only",
+      "after_steps_count": 0,
+      "after_steps": [],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-AMB-002",
+      "original_input": "اون فایل پی‌دی‌اف رو پیدا کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.search",
+      "expected_status": "requires_clarification",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.search",
+      "after_status": "requires_clarification",
+      "after_route": "clarification",
+      "after_risk": "read_only",
+      "after_steps_count": 0,
+      "after_steps": [],
+      "after_entities": [
+        {
+          "kind": "file_extension",
+          "norm": "pdf",
+          "raw": "پی‌دی‌اف"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-AMB-004",
+      "original_input": "Find that PDF I downloaded.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "file.search",
+      "expected_status": "requires_clarification",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "file.search",
+      "after_status": "requires_clarification",
+      "after_route": "clarification",
+      "after_risk": "read_only",
+      "after_steps_count": 0,
+      "after_steps": [],
+      "after_entities": [
+        {
+          "kind": "file_extension",
+          "norm": "pdf",
+          "raw": "pdf"
+        }
+      ],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    },
+    {
+      "id": "CHL-ADV-009",
+      "original_input": "فایل‌های پوشه اسناد را زیپ و فشرده کن.",
+      "previous_classification": "Genuine intelligence defect",
+      "expected_intent": "unknown.unsupported",
+      "expected_status": "unsupported_intent",
+      "before_intent": "file.search",
+      "before_status": "interpreted",
+      "before_route": "fast_nlp",
+      "after_intent": "unknown.unsupported",
+      "after_status": "unsupported_intent",
+      "after_route": "unsupported",
+      "after_risk": "read_only",
+      "after_steps_count": 0,
+      "after_steps": [],
+      "after_entities": [],
+      "after_llm_invoked": false,
+      "after_passes_expected": true
+    }
+  ]
+}

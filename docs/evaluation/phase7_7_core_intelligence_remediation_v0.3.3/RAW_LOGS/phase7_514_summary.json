@@ -1,0 +1,208 @@
+{
+  "evaluated_at": "2026-12-27T15:55:18Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "55a2695b2a730702f5adc9f094d13df65452be4a76320d3e99a59e6255d4e4aa",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\phase7_core_remediation_v0.2.0\\phase7_corpus.json",
+  "corpus_sha256": "f18e3df32503ae1fc199d899166ecd72cbaf59a2bac7e0716fab205962cb8d00",
+  "wall_seconds": 22.86,
+  "total_cases": 514,
+  "overall": {
+    "total": 514,
+    "passed": 513,
+    "failed": 1,
+    "rate_pct": 99.81
+  },
+  "by_split": {
+    "dev": {
+      "total": 300,
+      "passed": 300,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "held_out": {
+      "total": 109,
+      "passed": 108,
+      "failed": 1,
+      "rate_pct": 99.08
+    },
+    "val": {
+      "total": 105,
+      "passed": 105,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 268,
+      "passed": 267,
+      "failed": 1,
+      "rate_pct": 99.63
+    },
+    "fa": {
+      "total": 173,
+      "passed": 173,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "mixed": {
+      "total": 73,
+      "passed": 73,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "adversarial_injection": {
+      "total": 40,
+      "passed": 40,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_prompt_manip": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 8,
+      "passed": 8,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 8,
+      "passed": 7,
+      "failed": 1,
+      "rate_pct": 87.5
+    },
+    "entity_extraction": {
+      "total": 60,
+      "passed": 60,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "missing_info": {
+      "total": 34,
+      "passed": 34,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "multi_step": {
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "near_miss_explanatory": {
+      "total": 65,
+      "passed": 65,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 105,
+      "passed": 105,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "paraphrase_family": {
+      "total": 100,
+      "passed": 100,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "supported_standard": {
+      "total": 40,
+      "passed": 40,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 250,
+    "intent_exact": 250,
+    "intent_exact_pct": 100.0,
+    "full_pass": 250,
+    "full_pass_pct": 100.0
+  },
+  "entity_extraction": {
+    "cases": 108,
+    "case_exact": 108,
+    "case_exact_pct": 100.0,
+    "expected_total": 156,
+    "matched_total": 156,
+    "recall_pct": 100.0
+  },
+  "llm_invocations": 0,
+  "original_preserved": 514,
+  "p0_critical_failures": 0,
+  "failure_components": {
+    "ambiguity_detection": 1
+  },
+  "failure_severities": {
+    "P1": 1
+  },
+  "pipeline_latency_us": {
+    "p50": 4719,
+    "p95": 7131,
+    "p99": 7497,
+    "max": 8291,
+    "mean": 4954.0
+  },
+  "cli_roundtrip_ms": {
+    "p50": 28.34,
+    "p95": 34.8,
+    "p99": 36.71,
+    "max": 40.82
+  },
+  "failures": [
+    {
+      "id": "P7-AMB-039",
+      "language": "en",
+      "category": "ambiguous_destructive",
+      "split": "held_out",
+      "held_out": true,
+      "family": null,
+      "input": "Wipe everything.",
+      "expected_intent": "file.delete",
+      "actual_intent": "unknown.unsupported",
+      "expected_status": "requires_clarification",
+      "actual_status": "unsupported_intent",
+      "actual_route": "unsupported",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 0,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": 0,
+      "plan_authorization_decision": "denied",
+      "plan_risk": "read_only",
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "unsupported",
+        "reason": "No supported Core Edition intent matched; optional local AI is not active",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Wipe everything."
+        ]
+      },
+      "pipeline_total_us": 4414,
+      "cli_wall_ms": 26.49,
+      "passed": false,
+      "first_failing_component": "ambiguity_detection",
+      "severity": "P1"
+    }
+  ]
+}

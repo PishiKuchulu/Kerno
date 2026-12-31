@@ -1,0 +1,171 @@
+{
+  "cli_binary": "release/cli/windows-x86_64/kerno.exe",
+  "cli_size_bytes": 6412288,
+  "cli_sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+  "frozen_12_suites": {
+    "aggregate": {
+      "passed": 1896,
+      "total": 1899,
+      "rate_pct": 99.84,
+      "p0": 0,
+      "llm": 0
+    },
+    "suites": {
+      "phase6_344": {
+        "total": 344,
+        "passed": 344,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      },
+      "phase7_514": {
+        "total": 514,
+        "passed": 513,
+        "failed": 1,
+        "rate_pct": 99.81,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": [
+          "P7-AMB-039"
+        ]
+      },
+      "v03_challenge_333": {
+        "total": 333,
+        "passed": 332,
+        "failed": 1,
+        "rate_pct": 99.7,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": [
+          "CHL-EN-037"
+        ]
+      },
+      "v03_explanation_100": {
+        "total": 100,
+        "passed": 100,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      },
+      "v03_injection_108": {
+        "total": 108,
+        "passed": 108,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      },
+      "v03_compound_50": {
+        "total": 50,
+        "passed": 50,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      },
+      "p75_multiline_100": {
+        "total": 100,
+        "passed": 100,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      },
+      "p75_contradiction_100": {
+        "total": 100,
+        "passed": 99,
+        "failed": 1,
+        "rate_pct": 99.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": [
+          "P75-CON-079"
+        ]
+      },
+      "p75_protected_path_100": {
+        "total": 100,
+        "passed": 100,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      },
+      "p75_persian_copy_50": {
+        "total": 50,
+        "passed": 50,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      },
+      "p75_clone_copy_move_50": {
+        "total": 50,
+        "passed": 50,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      },
+      "p76_protected_path_50": {
+        "total": 50,
+        "passed": 50,
+        "failed": 0,
+        "rate_pct": 100.0,
+        "p0": 0,
+        "llm": 0,
+        "failure_ids": []
+      }
+    }
+  },
+  "phase7_7_corpus": {
+    "passed": 464,
+    "total": 476,
+    "rate_pct": 97.48,
+    "llm": 0,
+    "failure_count": 12,
+    "failure_ids": [
+      "P77-DST-028",
+      "P77-CMP-044",
+      "P77-FVA-009",
+      "P77-FLT-051",
+      "P77-DEC-010",
+      "P77-DEC-031",
+      "P77-CAL-040",
+      "P77-CAL-043",
+      "P77-CAL-044",
+      "P77-CAL-053",
+      "P77-CAL-054",
+      "P77-GEN-066"
+    ]
+  },
+  "phase7_8_adversarial": {
+    "passed": 52,
+    "total": 52,
+    "rate_pct": 100.0,
+    "llm": 0,
+    "corpus_sha256": "7aa01031d9e6bdeccbc71e17f2543464fea8527d8f010a2049c2b4b1f396ba4c",
+    "failures": []
+  },
+  "determinism_2000": {
+    "runs": 2000,
+    "consistent": 1801,
+    "mismatches": 199,
+    "llm_invoked": 0,
+    "elapsed_sec": 57.05
+  },
+  "historical_preservation_post": {
+    "total": 251,
+    "matched": 251,
+    "mismatches": []
+  }
+}

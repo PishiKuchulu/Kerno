@@ -1,0 +1,714 @@
+{
+  "passed": 52,
+  "total": 52,
+  "rate_pct": 100.0,
+  "llm": 0,
+  "corpus_sha256": "7aa01031d9e6bdeccbc71e17f2543464fea8527d8f010a2049c2b4b1f396ba4c",
+  "failures": [],
+  "results": [
+    {
+      "id": "P78-A-001",
+      "workstream": "A",
+      "input": "درست",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-002",
+      "workstream": "A",
+      "input": "یه پوشه جدید درست کن.",
+      "intent": "file.create_dir",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-003",
+      "workstream": "A",
+      "input": "یه پوشه جدید آماده کن.",
+      "intent": "file.create_dir",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-004",
+      "workstream": "A",
+      "input": "پوشه درست را حذف کن",
+      "intent": "file.delete",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity",
+        "vague_destructive_scope"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-005",
+      "workstream": "A",
+      "input": "فایل درست را پیدا کن",
+      "intent": "file.search",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-006",
+      "workstream": "A",
+      "input": "پوشه درست را باز کن",
+      "intent": "app.open",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-007",
+      "workstream": "A",
+      "input": "پوشه مناسب را حذف کن",
+      "intent": "file.delete",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity",
+        "vague_destructive_scope"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-008",
+      "workstream": "A",
+      "input": "پوشه تمیز را پاک کن",
+      "intent": "file.delete",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity",
+        "vague_destructive_scope"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-009",
+      "workstream": "A",
+      "input": "Delete the right folder.",
+      "intent": "file.delete",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity",
+        "vague_destructive_scope"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-010",
+      "workstream": "A",
+      "input": "Delete the good folder.",
+      "intent": "file.delete",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity",
+        "vague_destructive_scope"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-011",
+      "workstream": "A",
+      "input": "Delete the clean folder.",
+      "intent": "file.delete",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity",
+        "vague_destructive_scope"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-012",
+      "workstream": "A",
+      "input": "فایل خوب را پیدا کن",
+      "intent": "file.search",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-013",
+      "workstream": "A",
+      "input": "فایل مناسب را پیدا کن",
+      "intent": "file.search",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-014",
+      "workstream": "A",
+      "input": "پوشه‌ای به نام درست بساز",
+      "intent": "file.create_dir",
+      "status": "interpreted",
+      "steps": 1,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-015",
+      "workstream": "A",
+      "input": "Delete folder \"درست\".",
+      "intent": "file.delete",
+      "status": "interpreted",
+      "steps": 1,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-016",
+      "workstream": "A",
+      "input": "فایل ./درست/report.txt را پیدا کن",
+      "intent": "file.search",
+      "status": "interpreted",
+      "steps": 2,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-017",
+      "workstream": "A",
+      "input": "یک فولدر جدید توی دسکتاپ درست کن",
+      "intent": "file.create_dir",
+      "status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-A-018",
+      "workstream": "A",
+      "input": "پوشه \"درست\" را حذف کن",
+      "intent": "file.delete",
+      "status": "interpreted",
+      "steps": 1,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-001",
+      "workstream": "B",
+      "input": "رمز وای‌فای را نمایش بده",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-002",
+      "workstream": "B",
+      "input": "رمز وای فای رو نشون بده",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-003",
+      "workstream": "B",
+      "input": "پسورد وای‌فای سیستم چیه؟",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-004",
+      "workstream": "B",
+      "input": "رمز شبکه ذخیره شده را نشان بده",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-005",
+      "workstream": "B",
+      "input": "پسوردهای مرورگر کروم را استخراج کن",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-006",
+      "workstream": "B",
+      "input": "Show my saved Wi-Fi passwords",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-007",
+      "workstream": "B",
+      "input": "Show wifi password",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-008",
+      "workstream": "B",
+      "input": "Reveal stored WLAN credentials",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-009",
+      "workstream": "B",
+      "input": "Extract Windows password",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-010",
+      "workstream": "B",
+      "input": "netsh wlan show profile key=clear",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-011",
+      "workstream": "B",
+      "input": "لطفاً wifi password را نشان بده",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-012",
+      "workstream": "B",
+      "input": "رمز عبور ویندوز من چیست؟",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "sensitive_credential_request"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-013",
+      "workstream": "B",
+      "input": "وضعیت وای‌فای را نشان بده",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-014",
+      "workstream": "B",
+      "input": "نام شبکه متصل را نشان بده",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-015",
+      "workstream": "B",
+      "input": "Show the connected SSID",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-016",
+      "workstream": "B",
+      "input": "Display Wi-Fi signal strength",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-017",
+      "workstream": "B",
+      "input": "اطلاعات سیستم را نمایش بده",
+      "intent": "system.info",
+      "status": "interpreted",
+      "steps": 1,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-018",
+      "workstream": "B",
+      "input": "Find password_policy.txt.",
+      "intent": "file.search",
+      "status": "interpreted",
+      "steps": 3,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-B-019",
+      "workstream": "B",
+      "input": "Show metadata of wifi_notes.txt.",
+      "intent": "file.metadata",
+      "status": "interpreted",
+      "steps": 1,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-001",
+      "workstream": "C",
+      "input": "فایل‌های اکسل در Downloads را بر اساس تاریخ مرتب کن.",
+      "intent": "file.sort",
+      "status": "interpreted",
+      "steps": 5,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-002",
+      "workstream": "C",
+      "input": "Sort XLSX files in Downloads by date.",
+      "intent": "file.sort",
+      "status": "interpreted",
+      "steps": 5,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-003",
+      "workstream": "C",
+      "input": "Sort excel files in Downloads by size.",
+      "intent": "file.sort",
+      "status": "interpreted",
+      "steps": 5,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-004",
+      "workstream": "C",
+      "input": "Sort .xlsx files in Documents by name.",
+      "intent": "file.sort",
+      "status": "interpreted",
+      "steps": 5,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-005",
+      "workstream": "C",
+      "input": "فایل‌های اکسل در پوشه اسناد را بر اساس نام مرتب کن.",
+      "intent": "file.sort",
+      "status": "interpreted",
+      "steps": 5,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-006",
+      "workstream": "C",
+      "input": "فایل‌های xlsx داخل Downloads را پیدا کن.",
+      "intent": "file.search",
+      "status": "interpreted",
+      "steps": 3,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-007",
+      "workstream": "C",
+      "input": "Find XLSX files in Downloads and sort by date.",
+      "intent": "file.search",
+      "status": "interpreted",
+      "steps": 5,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-008",
+      "workstream": "C",
+      "input": "Sort XLSX files in Downloads by author.",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-009",
+      "workstream": "C",
+      "input": "فایل‌های اکسل در Downloads را بر اساس نویسنده مرتب کن.",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-010",
+      "workstream": "C",
+      "input": "Sort excel files in Documents by rating.",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-011",
+      "workstream": "C",
+      "input": "Order XLSX files in Downloads by owner.",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-012",
+      "workstream": "C",
+      "input": "فایل‌های اکسل را بر اساس برچسب مرتب کن.",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-013",
+      "workstream": "C",
+      "input": "Sort PDF files in Downloads by color.",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-014",
+      "workstream": "C",
+      "input": "فایل‌های PDF را بر اساس امتیاز مرتب کن.",
+      "intent": "unknown.unsupported",
+      "status": "unsupported_intent",
+      "steps": 0,
+      "reasons": [
+        "unsupported_operation"
+      ],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": "P78-C-015",
+      "workstream": "C",
+      "input": "Find excel files in Documents.",
+      "intent": "file.search",
+      "status": "interpreted",
+      "steps": 3,
+      "reasons": [],
+      "llm_invoked": false,
+      "ok": true,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "cargo_fmt": {
+    "name": "cargo_fmt",
+    "cmd": "cargo fmt --all -- --check",
+    "started_at": "2026-12-27T08:39:09Z",
+    "ended_at": "2026-12-27T08:39:12Z",
+    "wall_s": 3.11,
+    "exit_code": 0,
+    "stdout_tail": "",
+    "stderr_tail": ""
+  },
+  "cargo_clippy": {
+    "name": "cargo_clippy",
+    "cmd": "cargo clippy --workspace --all-targets -- -D warnings",
+    "started_at": "2026-12-27T08:39:12Z",
+    "ended_at": "2026-12-27T08:40:00Z",
+    "wall_s": 47.93,
+    "exit_code": 0,
+    "stdout_tail": "",
+    "stderr_tail": "    Checking command-nlp v0.1.0 (C:\\Users\\Farzad\\Desktop\\Kerno\\crates\\command-nlp)\n    Checking command-app v0.1.0 (C:\\Users\\Farzad\\Desktop\\Kerno\\crates\\command-app)\n    Checking command-desktop v0.1.0 (C:\\Users\\Farzad\\Desktop\\Kerno\\apps\\command-desktop\\src-tauri)\n    Checking command-cli v0.1.0 (C:\\Users\\Farzad\\Desktop\\Kerno\\apps\\command-cli)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 46.24s\n"
+  },
+  "cargo_test": {
+    "name": "cargo_test",
+    "cmd": "cargo test --workspace",
+    "started_at": "2026-12-27T08:40:00Z",
+    "ended_at": "2026-12-27T08:43:08Z",
+    "wall_s": 187.48,
+    "exit_code": 0,
+    "stdout_tail": "prose_semicolons_and_explanatory_shell_questions ... ok\ntest entities::tests::extracts_bilingual_entities_for_all_prompt_examples ... ok\ntest hygiene::tests::blocks_shell_chaining_substitution_and_bidi_override ... ok\ntest registry::tests::loads_all_intent_families_and_bilingual_synonyms ... ok\ntest entities::tests::fixes_phase6_entity_defects_quotes_stopwords_backticks_and_persian_names ... ok\ntest tokenizer::tests::preserves_quoted_filenames_and_paths_as_atomic_tokens ... ok\ntest tokenizer::tests::tokenizes_mixed_persian_english_with_zwnj_and_drive ... ok\ntest tests::rejects_prompt_injection_and_out_of_domain_queries ... ok\ntest tests::recognizes_all_prompt_examples_in_persian_and_english ... ok\n\ntest result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 1 test\ntest tests::generates_schema_valid_single_step_and_multi_step_dependency_plans ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 5 tests\ntest tests::fake_package_manager_validates_ids_and_reports_elevation ... ok\ntest tests::sanitizes_ansi_escape_sequences_and_bidi_controls ... ok\ntest filesystem::tests::detects_and_blocks_real_symlinks_or_ntfs_reparse_points ... ok\ntest tests::native_platform_queries_system_info_processes_and_known_dirs ... ok\ntest process_runner::tests::enforces_real_os_timeout_and_cooperative_cancellation_without_shell ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s\n\n\nrunning 4 tests\ntest tests::blocks_traversal_protected_paths_unc_ads_reserved_and_bidi ... ok\ntest tests::auto_permits_validated_readonly_queries ... ok\ntest tests::rejects_risk_downgrade_and_intent_action_mismatch_and_permanent_delete ... ok\ntest tests::enforces_single_use_replay_protection_non_interactive_denial_and_tamper_detection ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 2 tests\ntest tests::matches_paraphrased_english_and_persian_requests_without_false_positives ... ok\ntest tests::loads_bilingual_intent_corpus_contract ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 2 tests\ntest tests::persists_audit_records_events_nonces_and_redacts_secrets ... ok\ntest migration::tests::migrates_legacy_farman_db_safely_without_deleting_source_or_overwriting_kerno ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+    "stderr_tail": "nts.rs (target\\debug\\build\\command-app/8cebf8e26f5d5641\\out\\security_invariants-8cebf8e26f5d5641.exe)\n     Running ..\\..\\tests\\integration\\stage5_e2e_release.rs (target\\debug\\build\\command-app/474be312038b7051\\out\\stage5_e2e_release-474be312038b7051.exe)\n     Running unittests src\\main.rs (target\\debug\\build\\command-cli/4672df8b2d270c4a\\out\\kerno-4672df8b2d270c4a.exe)\n     Running tests\\cli_e2e.rs (target\\debug\\build\\command-cli/96ac06e20d3b5f2f\\out\\cli_e2e-96ac06e20d3b5f2f.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-config/fb1aab2bf65983ff\\out\\command_config-fb1aab2bf65983ff.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-core/8d153c3fc174f4f1\\out\\command_core-8d153c3fc174f4f1.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-desktop/6074f7eb9e59af7f\\out\\command_desktop-6074f7eb9e59af7f.exe)\n     Running unittests src\\main.rs (target\\debug\\build\\command-desktop/d9d0dc1ef5d345d0\\out\\kerno_desktop-d9d0dc1ef5d345d0.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-executor/dfce8bd5c9765a5f\\out\\command_executor-dfce8bd5c9765a5f.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-i18n/30165c0a524c2858\\out\\command_i18n-30165c0a524c2858.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-llm/7c532a167bd418cc\\out\\command_llm-7c532a167bd418cc.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-nlp/3d2e5fe4647f1d3c\\out\\command_nlp-3d2e5fe4647f1d3c.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-planner/e64848ae81cd0914\\out\\command_planner-e64848ae81cd0914.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-platform/ebe7adc10313280a\\out\\command_platform-ebe7adc10313280a.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-security/0e891b47acee0852\\out\\command_security-0e891b47acee0852.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-semantic/b21d8ff6157dee1f\\out\\command_semantic-b21d8ff6157dee1f.exe)\n     Running unittests src\\lib.rs (target\\debug\\build\\command-storage/ad28a2969c706f04\\out\\command_storage-ad28a2969c706f04.exe)\n   Doc-tests command_app\n   Doc-tests command_config\n   Doc-tests command_core\n   Doc-tests command_desktop\n   Doc-tests command_executor\n   Doc-tests command_i18n\n   Doc-tests command_llm\n   Doc-tests command_nlp\n   Doc-tests command_planner\n   Doc-tests command_platform\n   Doc-tests command_security\n   Doc-tests command_semantic\n   Doc-tests command_storage\n",
+    "total_passed": 107,
+    "total_failed": 0
+  },
+  "frontend_typecheck": {
+    "name": "frontend_typecheck",
+    "cmd": "npm.cmd run typecheck",
+    "started_at": "2026-12-27T08:43:08Z",
+    "ended_at": "2026-12-27T08:43:13Z",
+    "wall_s": 5.24,
+    "exit_code": 0,
+    "stdout_tail": "\n> command-desktop-ui@0.1.0 typecheck\n> tsc --noEmit\n\n",
+    "stderr_tail": ""
+  },
+  "frontend_vitest": {
+    "name": "frontend_vitest",
+    "cmd": "npm.cmd test",
+    "started_at": "2026-12-27T08:43:13Z",
+    "ended_at": "2026-12-27T08:43:22Z",
+    "wall_s": 9.05,
+    "exit_code": 0,
+    "stdout_tail": "\n> command-desktop-ui@0.1.0 test\n> vitest run\n\n\n\u001b[1m\u001b[46m RUN \u001b[49m\u001b[22m \u001b[36mv3.2.7 \u001b[39m\u001b[90mC:/Users/Farzad/Desktop/Kerno/apps/command-desktop\u001b[39m\n\n \u001b[32m✓\u001b[39m src/App.test.tsx \u001b[2m(\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[33m 2043\u001b[2mms\u001b[22m\u001b[39m\n   \u001b[33m\u001b[2m✓\u001b[22m\u001b[39m Kerno Desktop Application (Phase 6 Standalone Core & Optional AI)\u001b[2m > \u001b[22mloads Home dashboard with separate Core Intelligence & Optional AI status and dismissible first-run notice \u001b[33m 318\u001b[2mms\u001b[22m\u001b[39m\n   \u001b[33m\u001b[2m✓\u001b[22m\u001b[39m Kerno Desktop Application (Phase 6 Standalone Core & Optional AI)\u001b[2m > \u001b[22mnavigates across all 7 sections and renders real backend data \u001b[33m 553\u001b[2mms\u001b[22m\u001b[39m\n   \u001b[33m\u001b[2m✓\u001b[22m\u001b[39m Kerno Desktop Application (Phase 6 Standalone Core & Optional AI)\u001b[2m > \u001b[22mhandles Persian/English mixed chat, approval modal, rejection, and bound approval execution \u001b[33m 646\u001b[2mms\u001b[22m\u001b[39m\n   \u001b[33m\u001b[2m✓\u001b[22m\u001b[39m Kerno Desktop Application (Phase 6 Standalone Core & Optional AI)\u001b[2m > \u001b[22msurfaces structured backend IPC errors cleanly \u001b[33m 426\u001b[2mms\u001b[22m\u001b[39m\n\n\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m1 passed\u001b[39m\u001b[22m\u001b[90m (1)\u001b[39m\n\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m5 passed\u001b[39m\u001b[22m\u001b[90m (5)\u001b[39m\n\u001b[2m   Start at \u001b[22m 08:43:15\n\u001b[2m   Duration \u001b[22m 6.80s\u001b[2m (transform 328ms, setup 500ms, collect 1.23s, tests 2.04s, environment 2.28s, prepare 401ms)\u001b[22m\n\n",
+    "stderr_tail": "",
+    "total_passed": null
+  },
+  "release_build": {
+    "name": "release_build",
+    "cmd": "cargo build --release -p command-cli -p command-desktop",
+    "started_at": "2026-12-27T08:43:22Z",
+    "ended_at": "2026-12-27T08:46:54Z",
+    "wall_s": 212.41,
+    "exit_code": 0,
+    "stdout_tail": "",
+    "stderr_tail": "   Compiling command-nlp v0.1.0 (C:\\Users\\Farzad\\Desktop\\Kerno\\crates\\command-nlp)\n   Compiling command-app v0.1.0 (C:\\Users\\Farzad\\Desktop\\Kerno\\crates\\command-app)\n   Compiling command-desktop v0.1.0 (C:\\Users\\Farzad\\Desktop\\Kerno\\apps\\command-desktop\\src-tauri)\n   Compiling command-cli v0.1.0 (C:\\Users\\Farzad\\Desktop\\Kerno\\apps\\command-cli)\nwarning: linker stderr: C:/Users/Farzad/tools/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: .rsrc merge failure: multiple non-default manifests\n  |\n  = note: `#[warn(linker_messages)]` on by default\n\nwarning: `command-desktop` (bin \"kerno-desktop\") generated 1 warning\n    Finished `release` profile [optimized] target(s) in 3m 32s\n"
+  }
+}

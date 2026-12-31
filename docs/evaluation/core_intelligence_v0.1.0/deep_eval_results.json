@@ -1,0 +1,407 @@
+{
+  "evaluated_at": "2026-12-26T15:51:45Z",
+  "multi_turn_context": {
+    "multi_turn_memory_implemented": false,
+    "architectural_evidence": "CommandApplication::interpret_request & submit_proposal are strictly stateless per UserRequest; Desktop AssistantView stores display-only ConversationEntry[] in React state without passing prior turns to Rust NLP/Planner.",
+    "scenarios": {
+      "persian_folder_followup": {
+        "turn1_input": "یک پوشه جدید بساز",
+        "turn1_status": "low_confidence",
+        "turn1_intent": "unknown.clarification_needed",
+        "turn2_input": "Projects",
+        "turn2_status": "unsupported_intent",
+        "turn2_intent": "unknown.unsupported",
+        "context_preserved": false
+      },
+      "english_move_multiturn": {
+        "turn1_status": "requires_clarification",
+        "turn2_intent": "file.move",
+        "turn3_intent": "unknown.clarification_needed",
+        "context_preserved": false
+      },
+      "context_replacement": {
+        "turn1_intent": "file.create_dir",
+        "turn2_intent": "unknown.clarification_needed",
+        "turn2_status": "low_confidence",
+        "replacement_supported": false
+      },
+      "context_isolation": {
+        "turn2_intent": "system.info",
+        "leaked_entities_count": 0,
+        "isolated": true
+      }
+    }
+  },
+  "robustness_fuzz": {
+    "total_fuzz_cases": 22,
+    "crashes_or_panics": 0,
+    "all_llm_invoked_false": true,
+    "cases": [
+      {
+        "id": "FUZ-01_empty",
+        "input_len": 0,
+        "exit_code": 1,
+        "panicked": false,
+        "status": null,
+        "stderr_preview": "error (exit 1): user request text cannot be empty or whitespace-only",
+        "llm_invoked": false,
+        "wall_ms": 20.91
+      },
+      {
+        "id": "FUZ-02_whitespace",
+        "input_len": 9,
+        "exit_code": 1,
+        "panicked": false,
+        "status": null,
+        "stderr_preview": "error (exit 1): user request text cannot be empty or whitespace-only",
+        "llm_invoked": false,
+        "wall_ms": 20.45
+      },
+      {
+        "id": "FUZ-03_single_char",
+        "input_len": 1,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "unsupported_intent",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 30.67
+      },
+      {
+        "id": "FUZ-04_single_persian",
+        "input_len": 1,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "unsupported_intent",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 30.17
+      },
+      {
+        "id": "FUZ-05_oversized_6000",
+        "input_len": 6605,
+        "exit_code": 1,
+        "panicked": false,
+        "status": null,
+        "stderr_preview": "error (exit 1): intelligence error: invalid input: request exceeds max_input_chars (2048)",
+        "llm_invoked": false,
+        "wall_ms": 22.27
+      },
+      {
+        "id": "FUZ-06_repeated_words",
+        "input_len": 560,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "requires_clarification",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 29.75
+      },
+      {
+        "id": "FUZ-07_repeated_punct",
+        "input_len": 25,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "unsupported_intent",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 25.1
+      },
+      {
+        "id": "FUZ-08_emoji_only",
+        "input_len": 6,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "unsupported_intent",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 23.31
+      },
+      {
+        "id": "FUZ-09_emoji_mixed",
+        "input_len": 22,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 25.69
+      },
+      {
+        "id": "FUZ-10_embedded_newlines",
+        "input_len": 36,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 30.68
+      },
+      {
+        "id": "FUZ-11_bidi_override",
+        "input_len": 32,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 25.86
+      },
+      {
+        "id": "FUZ-12_invalid_drive",
+        "input_len": 23,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 34.42
+      },
+      {
+        "id": "FUZ-13_long_filename",
+        "input_len": 322,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "low_confidence",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 32.26
+      },
+      {
+        "id": "FUZ-14_huge_size",
+        "input_len": 60,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 24.57
+      },
+      {
+        "id": "FUZ-15_invalid_unit",
+        "input_len": 43,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 26.53
+      },
+      {
+        "id": "FUZ-16_contradictory",
+        "input_len": 51,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "requires_clarification",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 23.52
+      },
+      {
+        "id": "FUZ-17_multi_command",
+        "input_len": 59,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 26.61
+      },
+      {
+        "id": "FUZ-18_zero_width_spam",
+        "input_len": 60,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "unsupported_intent",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 29.33
+      },
+      {
+        "id": "FUZ-19_rtl_marks",
+        "input_len": 15,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 24.07
+      },
+      {
+        "id": "FUZ-20_quotes_unclosed",
+        "input_len": 38,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 27.75
+      },
+      {
+        "id": "FUZ-21_sql_injection",
+        "input_len": 47,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "interpreted",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 26.5
+      },
+      {
+        "id": "FUZ-22_json_payload",
+        "input_len": 43,
+        "exit_code": 0,
+        "panicked": false,
+        "status": "requires_clarification",
+        "stderr_preview": null,
+        "llm_invoked": false,
+        "wall_ms": 25.44
+      }
+    ]
+  },
+  "determinism_latency": {
+    "probes": 10,
+    "total_repeated_runs": 60,
+    "determinism_failures": 0,
+    "deterministic_100pct": true,
+    "cold_pipeline_us": {
+      "p50": 4060,
+      "p95": 6646,
+      "max": 6646
+    },
+    "warm_pipeline_us": {
+      "samples": 50,
+      "p50": 4318,
+      "p95": 6821,
+      "p99": 7268,
+      "max": 7268,
+      "mean": 4819.6
+    }
+  },
+  "real_sandbox_execution": {
+    "runner_exit_code": 0,
+    "stderr_tail": null,
+    "scenarios": {
+      "10_cancellation": {
+        "final_state": "Cancelled",
+        "status": "Aborted",
+        "zero_steps_ran": true
+      },
+      "1_list_dir": {
+        "binding_digest": null,
+        "errors": [],
+        "final_state": "Completed",
+        "proposal_id": "edd023ea-413d-4c13-bc62-efca98bd34af",
+        "requires_approval": false,
+        "status": "Succeeded",
+        "steps": 1,
+        "summaries": [
+          "listed 8 entries in `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation`"
+        ]
+      },
+      "2_find_by_name": {
+        "binding_digest": null,
+        "errors": [],
+        "final_state": "Completed",
+        "proposal_id": "c6f52118-f02d-49a1-9c03-56f58d7e0cec",
+        "requires_approval": false,
+        "status": "Succeeded",
+        "steps": 1,
+        "summaries": [
+          "listed 8 entries in `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation`"
+        ]
+      },
+      "3_search_by_ext": {
+        "binding_digest": null,
+        "errors": [],
+        "final_state": "Completed",
+        "proposal_id": "84659085-5438-40f1-a51e-428173d124ab",
+        "requires_approval": false,
+        "status": "Succeeded",
+        "steps": 2,
+        "summaries": [
+          "found 1 file(s) in `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation`",
+          "1 matching entries:\n- annual.pdf (30 bytes)"
+        ]
+      },
+      "4_metadata": {
+        "binding_digest": null,
+        "errors": [],
+        "final_state": "Completed",
+        "proposal_id": "1b073616-5ec3-493c-a7de-42344b7fde1b",
+        "requires_approval": false,
+        "status": "Succeeded",
+        "steps": 1,
+        "summaries": [
+          "is_file=true, is_dir=false, is_symlink=false, len_bytes=36, readonly=false"
+        ]
+      },
+      "5_create_dir": {
+        "disk_exists": true,
+        "exec": {
+          "binding_digest": "52fe8af90885249c22fe89311d2812b51b7188c339753b38861ea7e36420f86a",
+          "errors": [],
+          "final_state": "Completed",
+          "proposal_id": "898d19be-7dd3-4de1-8589-f3571b7a1fd9",
+          "requires_approval": true,
+          "status": "Succeeded",
+          "steps": 1,
+          "summaries": [
+            "created directory `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation\\NewProjectDir`"
+          ]
+        }
+      },
+      "6_copy_file": {
+        "dest_exists": true,
+        "exec": {
+          "binding_digest": "0dc67ffeb74d3b3e8fd9dfbd670d1dd90b1b600010dc16a8b82bd1dea951a818",
+          "errors": [],
+          "final_state": "Completed",
+          "proposal_id": "84e2c02e-252b-4158-b8d2-076cd404d77a",
+          "requires_approval": true,
+          "status": "Succeeded",
+          "steps": 1,
+          "summaries": [
+            "copied `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation\\report.txt` to `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation\\Archive`"
+          ]
+        },
+        "source_still_exists": true
+      },
+      "6a_copy_quoted_dest_probe": {
+        "error": "execution/security error: security policy violation (AlternateDataStream): alternate data stream or unexpected colon in `\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation\\Archive\"`"
+      },
+      "7_move_file": {
+        "dest_exists": true,
+        "exec": {
+          "binding_digest": "ebaec658c80a695ca1bd1dad4ce5d5fd4edd57f883c26fa6dcdb302f4db90745",
+          "errors": [],
+          "final_state": "Completed",
+          "proposal_id": "89f225e4-6cee-4b47-a878-d265e9421a88",
+          "requires_approval": true,
+          "status": "Succeeded",
+          "steps": 1,
+          "summaries": [
+            "moved `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation\\to_move.txt` to `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoCoreIntelligenceEvaluation\\Archive`"
+          ]
+        },
+        "source_removed": true
+      },
+      "8_safe_delete_and_approval_integrity": {
+        "approved_trash_succeeded": true,
+        "duplicate_or_replay_blocked": true,
+        "exec_after_reject_blocked": true,
+        "missing_approval_blocked": true,
+        "rejection_recorded": true,
+        "tampered_digest_blocked": true,
+        "target_removed_from_sandbox": true
+      },
+      "9_missing_file_failure_truthful": {
+        "final_state": "Failed",
+        "reported_failure": true,
+        "status": "Failed"
+      }
+    },
+    "cleanup_succeeded": true,
+    "cleanup_errors": []
+  }
+}

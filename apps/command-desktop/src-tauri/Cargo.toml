@@ -1,0 +1,41 @@
+[package]
+name = "command-desktop"
+description = "Tauri 2 Desktop Application & IPC Bridge for Kerno (Windows, Linux, macOS)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+name = "command_desktop"
+path = "src/lib.rs"
+
+[[bin]]
+name = "kerno-desktop"
+path = "src/main.rs"
+
+[features]
+# Embed the compiled React production bundle (`../dist`) by default so standalone
+# `kerno-desktop.exe` runs 100% offline without requiring the Vite dev server on localhost:1420.
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[lints]
+workspace = true
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+command-app.workspace = true
+command-config.workspace = true
+command-core.workspace = true
+command-storage.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "policy_version": "1.0.0",
+  "default_policy": "deny",
+  "notes": "Authoritative machine-readable risk and authorization policy matrix for Kerno's Trusted Action Registry. Unknown or unregistered actions are denied by default.",
+  "actions": [
+    {
+      "action_id": "fs.resolve_known_directory",
+      "supported_intents": ["file.search", "file.sort", "file.list", "file.create_dir", "file.copy", "file.move"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["resolve_via_os_known_folder_api_only"],
+      "denial_conditions": ["invalid_fallback_path"]
+    },
+    {
+      "action_id": "fs.list_directory",
+      "supported_intents": ["file.search", "file.list"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["block_traversal", "block_protected_system_dirs", "enforce_allowed_roots"],
+      "denial_conditions": ["path_traversal", "protected_system_path", "symlink_escape"]
+    },
+    {
+      "action_id": "fs.search_files",
+      "supported_intents": ["file.search", "file.sort", "file.copy", "file.move"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["bounded_depth_and_results", "no_symlink_follow_by_default", "no_unbounded_system_root_scan"],
+      "denial_conditions": ["protected_system_path", "path_traversal", "injection_in_filter"]
+    },
+    {
+      "action_id": "fs.read_metadata",
+      "supported_intents": ["file.metadata"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["metadata_only_no_content_read", "block_protected_system_dirs"],
+      "denial_conditions": ["path_traversal", "protected_system_path"]
+    },
+    {
+      "action_id": "fs.collect_metadata",
+      "supported_intents": ["file.search", "file.sort"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["operates_only_on_prior_validated_step"],
+      "denial_conditions": ["missing_dependency_step"]
+    },
+    {
+      "action_id": "fs.sort_results",
+      "supported_intents": ["file.search", "file.sort"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["read_only_in_memory_sort_never_mutates_files"],
+      "denial_conditions": ["missing_dependency_step"]
+    },
+    {
+      "action_id": "fs.present_results",
+      "supported_intents": ["file.search", "file.sort"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["bounded_sanitized_output"],
+      "denial_conditions": ["missing_dependency_step"]
+    },
+    {
+      "action_id": "sys.query_info",
+      "supported_intents": ["system.info"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["no_credentials_or_secrets_exposed"],
+      "denial_conditions": []
+    },
+    {
+      "action_id": "proc.list",
+      "supported_intents": ["process.list"],
+      "baseline_risk": "read_only",
+      "authorization": "auto_permitted",
+      "requires_confirmation": false,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["no_env_vars_or_cmdline_secrets"],
+      "denial_conditions": ["injection_in_filter"]
+    },
+    {
+      "action_id": "fs.create_directory",
+      "supported_intents": ["file.create_dir"],
+      "baseline_risk": "low",
+      "authorization": "explicit_confirmation",
+      "requires_confirmation": true,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["block_protected_system_dirs", "enforce_allowed_roots"],
+      "denial_conditions": ["protected_system_path", "path_traversal", "missing_approval"]
+    },
+    {
+      "action_id": "app.launch",
+      "supported_intents": ["app.open", "app.launch"],
+      "baseline_risk": "medium",
+      "authorization": "explicit_confirmation",
+      "requires_confirmation": true,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["explicit_app_allowlist_and_trusted_discovery", "separated_argv_only"],
+      "denial_conditions": ["unallowlisted_app", "shell_metacharacter", "privilege_escalation_binary", "missing_approval"]
+    },
+    {
+      "action_id": "net.open_url",
+      "supported_intents": ["app.open"],
+      "baseline_risk": "low",
+      "authorization": "explicit_confirmation",
+      "requires_confirmation": true,
+      "requires_network": true,
+      "requires_privileges": false,
+      "protected_resource_rules": ["http_https_schemes_only"],
+      "denial_conditions": ["disallowed_url_scheme", "missing_approval"]
+    },
+    {
+      "action_id": "fs.copy_path",
+      "supported_intents": ["file.copy", "file.create_dir"],
+      "baseline_risk": "medium",
+      "authorization": "explicit_confirmation",
+      "requires_confirmation": true,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["no_silent_overwrite", "reject_special_files", "block_symlink_escape", "escalate_to_high_on_overwrite"],
+      "denial_conditions": ["destination_conflict_without_overwrite", "protected_system_path", "symlink_escape", "missing_approval"]
+    },
+    {
+      "action_id": "fs.move_path",
+      "supported_intents": ["file.move", "file.create_dir"],
+      "baseline_risk": "medium",
+      "authorization": "explicit_confirmation",
+      "requires_confirmation": true,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["no_silent_overwrite", "atomic_or_verified_copy_before_delete", "reject_special_files", "escalate_to_high_on_overwrite"],
+      "denial_conditions": ["destination_conflict_without_overwrite", "protected_system_path", "symlink_escape", "missing_approval"]
+    },
+    {
+      "action_id": "fs.trash_path",
+      "supported_intents": ["file.delete"],
+      "baseline_risk": "high",
+      "authorization": "explicit_confirmation",
+      "requires_confirmation": true,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["reversible_trash_only_no_permanent_fallback", "reject_broad_or_ambiguous_scope", "block_protected_system_dirs"],
+      "denial_conditions": ["protected_system_path", "ambiguous_scope", "symlink_escape", "missing_approval"]
+    },
+    {
+      "action_id": "pkg.install",
+      "supported_intents": ["app.install"],
+      "baseline_risk": "high",
+      "authorization": "explicit_confirmation",
+      "requires_confirmation": true,
+      "requires_network": true,
+      "requires_privileges": true,
+      "protected_resource_rules": ["validated_package_id_only", "vetted_package_manager_adapter", "no_auto_elevation"],
+      "denial_conditions": ["invalid_package_id", "option_injection", "elevation_required", "missing_approval"]
+    },
+    {
+      "action_id": "pkg.uninstall",
+      "supported_intents": ["app.uninstall"],
+      "baseline_risk": "high",
+      "authorization": "explicit_confirmation",
+      "requires_confirmation": true,
+      "requires_network": false,
+      "requires_privileges": true,
+      "protected_resource_rules": ["validated_package_id_only", "no_silent_user_data_deletion", "no_auto_elevation"],
+      "denial_conditions": ["invalid_package_id", "option_injection", "elevation_required", "missing_approval"]
+    },
+    {
+      "action_id": "fs.delete_permanently",
+      "supported_intents": [],
+      "baseline_risk": "critical",
+      "authorization": "denied_by_default",
+      "requires_confirmation": true,
+      "requires_network": false,
+      "requires_privileges": false,
+      "protected_resource_rules": ["outside_default_supported_behavior_never_used_as_trash_fallback"],
+      "denial_conditions": ["denied_by_default_policy"]
+    },
+    {
+      "action_id": "proc.terminate",
+      "supported_intents": [],
+      "baseline_risk": "critical",
+      "authorization": "denied_by_default",
+      "requires_confirmation": true,
+      "requires_network": false,
+      "requires_privileges": true,
+      "protected_resource_rules": ["not_in_stage2_approved_intent_contract"],
+      "denial_conditions": ["denied_by_default_policy"]
+    }
+  ]
+}

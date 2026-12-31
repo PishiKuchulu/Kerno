@@ -1,0 +1,268 @@
+{
+  "timestamp": "2026-12-27T17:28:22.281457+00:00",
+  "baseline_bytes": 33745848755,
+  "post_cleanup_bytes_excl_cleanup_dir": 432472999,
+  "total_bytes_recovered": 33313375756,
+  "total_gib_recovered": 31.0255,
+  "total_files_removed": 47250,
+  "batches": [
+    {
+      "batch": 1,
+      "target": "target/debug",
+      "original_bytes": 28037157530,
+      "remaining_locked_bytes": 266058409,
+      "bytes_recovered": 27771099121,
+      "files_removed": 35022,
+      "locked_files_left": 22,
+      "protected_verified": "485/485",
+      "note": "22 proc-macro DLLs held open by active IDE rust-analyzer process; not force-killed."
+    },
+    {
+      "batch": 2,
+      "target": "target/release",
+      "original_bytes": 5541813293,
+      "remaining_locked_bytes": 0,
+      "bytes_recovered": 5541813293,
+      "files_removed": 12223,
+      "protected_verified": "485/485"
+    },
+    {
+      "batch": 3,
+      "target": "target_meta_and_vite_cache",
+      "bytes_recovered": 463342,
+      "files_removed": 5,
+      "protected_verified": "485/485"
+    }
+  ],
+  "entries": [
+    {
+      "path": "target/debug",
+      "type": "directory (partial — 22 IDE-locked proc-macro DLLs remain)",
+      "classification": "SAFE_REGENERABLE",
+      "original_size_bytes": 28037157530,
+      "bytes_recovered": 27771099121,
+      "bytes_remaining_locked": 266058409,
+      "files_removed": 35022,
+      "locked_files_remaining": [
+        {
+          "path": "target/debug/build/clap_derive/b9741f73635ade0d/out/clap_derive-b9741f73635ade0d.dll",
+          "size_bytes": 10729622
+        },
+        {
+          "path": "target/debug/build/cssparser-macros/7466107a12f4173d/out/cssparser_macros-7466107a12f4173d.dll",
+          "size_bytes": 9749541
+        },
+        {
+          "path": "target/debug/build/darling_macro/29d4646e5a2bc157/out/darling_macro-29d4646e5a2bc157.dll",
+          "size_bytes": 12431508
+        },
+        {
+          "path": "target/debug/build/derive_more-impl/5dfba08e34237232/out/derive_more_impl-5dfba08e34237232.dll",
+          "size_bytes": 10161721
+        },
+        {
+          "path": "target/debug/build/displaydoc/7e7d87a37737cb32/out/displaydoc-7e7d87a37737cb32.dll",
+          "size_bytes": 10098617
+        },
+        {
+          "path": "target/debug/build/phf_macros/1ab515ae160cd036/out/phf_macros-1ab515ae160cd036.dll",
+          "size_bytes": 10148300
+        },
+        {
+          "path": "target/debug/build/ref-cast-impl/1e146b92df55df48/out/ref_cast_impl-1e146b92df55df48.dll",
+          "size_bytes": 9789479
+        },
+        {
+          "path": "target/debug/build/schemars_derive/4f0ca76677682129/out/schemars_derive-4f0ca76677682129.dll",
+          "size_bytes": 10997282
+        },
+        {
+          "path": "target/debug/build/serde_derive/d995048f7d48e3e3/out/serde_derive-d995048f7d48e3e3.dll",
+          "size_bytes": 11331852
+        },
+        {
+          "path": "target/debug/build/serde_repr/f19e2efbda08d86d/out/serde_repr-f19e2efbda08d86d.dll",
+          "size_bytes": 9796151
+        },
+        {
+          "path": "target/debug/build/serde_with_macros/caecab0b83e80c94/out/serde_with_macros-caecab0b83e80c94.dll",
+          "size_bytes": 13006219
+        },
+        {
+          "path": "target/debug/build/serialize-to-javascript-impl/9f83bbd0f4a1d788/out/serialize_to_javascript_impl-9f83bbd0f4a1d788.dll",
+          "size_bytes": 9727438
+        },
+        {
+          "path": "target/debug/build/strum_macros/d5c6efc4cee7757b/out/strum_macros-d5c6efc4cee7757b.dll",
+          "size_bytes": 11042898
+        },
+        {
+          "path": "target/debug/build/tauri-macros/56b2105f7fe23aaa/out/tauri_macros-56b2105f7fe23aaa.dll",
+          "size_bytes": 47135344
+        },
+        {
+          "path": "target/debug/build/thiserror-impl/0fb8e3cfd1309cad/out/thiserror_impl-0fb8e3cfd1309cad.dll",
+          "size_bytes": 10454490
+        },
+        {
+          "path": "target/debug/build/time-macros/9c62665407abd9b8/out/time_macros-9c62665407abd9b8.dll",
+          "size_bytes": 7311681
+        },
+        {
+          "path": "target/debug/build/webview2-com-macros/c249c791f0f8ab42/out/webview2_com_macros-c249c791f0f8ab42.dll",
+          "size_bytes": 9764058
+        },
+        {
+          "path": "target/debug/build/windows-implement/3971b859b81c68a5/out/windows_implement-3971b859b81c68a5.dll",
+          "size_bytes": 9877678
+        },
+        {
+          "path": "target/debug/build/windows-interface/e35d10659b098e14/out/windows_interface-e35d10659b098e14.dll",
+          "size_bytes": 9968525
+        },
+        {
+          "path": "target/debug/build/yoke-derive/a6a37ed2007e32af/out/yoke_derive-a6a37ed2007e32af.dll",
+          "size_bytes": 11000715
+        },
+        {
+          "path": "target/debug/build/zerofrom-derive/0976984891d11a74/out/zerofrom_derive-0976984891d11a74.dll",
+          "size_bytes": 11391570
+        },
+        {
+          "path": "target/debug/build/zerovec-derive/cdda21b2b1b1153c/out/zerovec_derive-cdda21b2b1b1153c.dll",
+          "size_bytes": 10143720
+        }
+      ],
+      "reason": "Regenerable Rust debug build artifacts, incremental cache, stale test binaries, and obsolete command.exe/farman.exe/farman-desktop.exe"
+    },
+    {
+      "path": "target/release",
+      "type": "directory",
+      "classification": "SAFE_REGENERABLE",
+      "original_size_bytes": 5541813293,
+      "bytes_recovered": 5541813293,
+      "bytes_remaining_locked": 0,
+      "files_removed": 12223,
+      "canonical_copies_preserved_in": "release/",
+      "hashed_top_executables": [
+        {
+          "path": "target/release/farman.exe",
+          "size_bytes": 20891508,
+          "sha256": "859c5bb39e6f13d1ebf37d328a20d89c9000fe8ef4f30461d12f417f16282ec8"
+        },
+        {
+          "path": "target/release/kerno-desktop.exe",
+          "size_bytes": 10220032,
+          "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64"
+        },
+        {
+          "path": "target/release/kerno-extreme-audit-harness.exe",
+          "size_bytes": 20582154,
+          "sha256": "f2e58681eb7bcfb58831e4616905825c47f1ef7fc4fa05e09abc595b5f29c530"
+        },
+        {
+          "path": "target/release/kerno-p7-deep-harness.exe",
+          "size_bytes": 20271704,
+          "sha256": "a2871a76c454394bd3e5f4e49259d67a47d12de0448cfb44418ce395132ef1ad"
+        },
+        {
+          "path": "target/release/kerno-p75-hardening-harness.exe",
+          "size_bytes": 20517201,
+          "sha256": "fec025d1032723ae388e2a5861769ae9a314a11adfc4e1a073024fcde3f42983"
+        },
+        {
+          "path": "target/release/kerno-p76-residual-harness.exe",
+          "size_bytes": 20465243,
+          "sha256": "408a860f6166e94ada20c40cb0e6f28dc413f209a5d50b04ca045773101adfa4"
+        },
+        {
+          "path": "target/release/kerno-p76-soak-worker.exe",
+          "size_bytes": 20269506,
+          "sha256": "7835b22a38fce13e2af85dbf91b2db1d6880a6f24aa5faba78e7d5c1c788a0b9"
+        },
+        {
+          "path": "target/release/kerno-p77-sandbox-perf.exe",
+          "size_bytes": 20338498,
+          "sha256": "87b15f0a210e42867decb8c4b5fee863d3da7f856c3901bc4b8a047877f959c4"
+        },
+        {
+          "path": "target/release/kerno-p78-ext-symlink-audit.exe",
+          "size_bytes": 20363197,
+          "sha256": "55baabc14f55c68eda0543b077fac201c34f55f7f9869bd5d2dfa3666df596c6"
+        },
+        {
+          "path": "target/release/kerno-win-symlink-audit.exe",
+          "size_bytes": 20289445,
+          "sha256": "82418e08fefb45ffca6db6c0eb3f9e843a8921149e523e9bebc1a8ad2d84695e"
+        },
+        {
+          "path": "target/release/kerno.exe",
+          "size_bytes": 6412288,
+          "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66"
+        },
+        {
+          "path": "target/release/WebView2Loader.dll",
+          "size_bytes": 160880,
+          "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5"
+        }
+      ],
+      "reason": "Regenerable Rust release intermediates (build/), obsolete farman.exe, 8 disposable Phase 7-7.8 harness EXEs, and duplicate copies already staged canonically in release/",
+      "removed": true
+    },
+    {
+      "path": "target/flycheck0",
+      "type": "directory",
+      "classification": "SAFE_TEMPORARY",
+      "original_size_bytes": 461687,
+      "bytes_recovered": 461687,
+      "bytes_remaining_locked": 0,
+      "files_removed": 2,
+      "reason": "Disposable rust-analyzer flycheck cache",
+      "removed": true
+    },
+    {
+      "path": "target/tmp",
+      "type": "directory",
+      "classification": "SAFE_TEMPORARY",
+      "original_size_bytes": 0,
+      "bytes_recovered": 0,
+      "bytes_remaining_locked": 0,
+      "files_removed": 0,
+      "reason": "Empty Cargo temporary directory",
+      "removed": true
+    },
+    {
+      "path": "target/.rustc_info.json",
+      "type": "file",
+      "classification": "SAFE_TEMPORARY",
+      "original_size_bytes": 1387,
+      "bytes_recovered": 1387,
+      "bytes_remaining_locked": 0,
+      "files_removed": 1,
+      "reason": "Regenerable Cargo rustc probe cache",
+      "removed": true
+    },
+    {
+      "path": "target/CACHEDIR.TAG",
+      "type": "file",
+      "classification": "SAFE_TEMPORARY",
+      "original_size_bytes": 177,
+      "bytes_recovered": 177,
+      "bytes_remaining_locked": 0,
+      "files_removed": 1,
+      "reason": "Regenerable Cargo cache marker",
+      "removed": true
+    },
+    {
+      "path": "apps/command-desktop/node_modules/.vite",
+      "type": "directory",
+      "classification": "SAFE_TEMPORARY",
+      "original_size_bytes": 91,
+      "bytes_recovered": 91,
+      "bytes_remaining_locked": 0,
+      "files_removed": 1,
+      "reason": "Regenerable Vite dependency pre-bundle cache",
+      "removed": true
+    }
+  ]
+}

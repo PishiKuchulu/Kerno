@@ -1,0 +1,18 @@
+[package]
+name = "command-executor"
+description = "Security-gated typed action execution coordinator, state machine, resource locks, and multi-step pipeline for FARMAN."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+chrono.workspace = true
+command-config.workspace = true
+command-core.workspace = true
+command-security.workspace = true
+command-storage.workspace = true
+uuid.workspace = true

@@ -1,0 +1,224 @@
+{
+  "generated_at": "2026-12-27T14:57:38Z",
+  "final_decision": "SUPPLEMENTAL_VERIFICATION_BLOCKED",
+  "production_code_modified": false,
+  "global_os_settings_modified": false,
+  "historical_preservation_pre": {
+    "all_ok": true,
+    "archives": {
+      "phase6_v0_1_0": {
+        "matched": 10,
+        "total": 10,
+        "mismatches": 0,
+        "mismatch_files": []
+      },
+      "phase7_v0_2_0": {
+        "matched": 14,
+        "total": 14,
+        "mismatches": 0,
+        "mismatch_files": []
+      },
+      "extreme_audit_v0_3_0": {
+        "matched": 32,
+        "total": 32,
+        "mismatches": 0,
+        "mismatch_files": []
+      },
+      "phase7_5_v0_3_1": {
+        "matched": 30,
+        "total": 30,
+        "mismatches": 0,
+        "mismatch_files": []
+      }
+    }
+  },
+  "historical_preservation_post": {
+    "all_ok": true,
+    "archives": {
+      "phase6_v0_1_0": {
+        "matched": 10,
+        "total": 10,
+        "mismatches": 0,
+        "mismatch_files": []
+      },
+      "phase7_v0_2_0": {
+        "matched": 14,
+        "total": 14,
+        "mismatches": 0,
+        "mismatch_files": []
+      },
+      "extreme_audit_v0_3_0": {
+        "matched": 32,
+        "total": 32,
+        "mismatches": 0,
+        "mismatch_files": []
+      },
+      "phase7_5_v0_3_1": {
+        "matched": 30,
+        "total": 30,
+        "mismatches": 0,
+        "mismatch_files": []
+      }
+    }
+  },
+  "v032_root_files_unchanged": true,
+  "v032_root_files_count": 28,
+  "v032_root_snapshot": {
+    "30_MINUTE_SOAK_REPORT.md": {
+      "sha256": "af89defde25447dd089168f567affaf8333c8e6a27cac315349193c64d75266a",
+      "bytes": 3997
+    },
+    "ACCEPTANCE_MATRIX.md": {
+      "sha256": "117a86d2c0e526f6bc3893d841e50758cd400666cd2418d25abaaa99e9c6bda3",
+      "bytes": 9231
+    },
+    "dismiss_error_dialog.ps1": {
+      "sha256": "35930ad47163ee88158d66b2199c65fba95b3b54708ae230e730ce4db166feaa",
+      "bytes": 1148
+    },
+    "EXECUTIVE_SUMMARY.md": {
+      "sha256": "d6f821c1d1dec39405aecd3e83a4fc08ee8b80d2fb6abe56de0b18069661dbf8",
+      "bytes": 3576
+    },
+    "freeze_p76_protected_path_50.py": {
+      "sha256": "e7abd63b533e02b24d01fd7252a5fd7e554bd78860fcfba3c43f693183585c5f",
+      "bytes": 3053
+    },
+    "generate_p76_reports.py": {
+      "sha256": "4f83c996974a820d62037253daa7b9c3bffdbfe66ffef50c6eac21cae55d53c9",
+      "bytes": 54641
+    },
+    "HISTORICAL_REGRESSION_REPORT.md": {
+      "sha256": "e967b3085917ca9e211114d5b08bff3e1d6c281e17b8d690506a68f174c54636",
+      "bytes": 4067
+    },
+    "JUNCTION_AND_REPARSE_POINT_REPORT.md": {
+      "sha256": "b03975a46adc82a65721da4caff57f99526c2b767e8902d70aa22a08edcb172c",
+      "bytes": 1419
+    },
+    "LINUX_MACOS_VERIFICATION_REPORT.md": {
+      "sha256": "1872de96e8a8aba1de3dc7b71a9b6e6dfb810595ccb7859552124afe43ea95e7",
+      "bytes": 1240
+    },
+    "P76_PROTECTED_PATH_50.json": {
+      "sha256": "3b0a4e8713cc16c22c896fd46a30c4bc51ea9c3430a958a7bcfb6bb57d6ec2eb",
+      "bytes": 21604
+    },
+    "P76_RESIDUAL_CORPORA_SHA256.txt": {
+      "sha256": "f8a2860fbbcdb97fc74eac58da38c39673cb4bb36a516fd7a29b23aa72213ace",
+      "bytes": 157
+    },
+    "PERFORMANCE_AND_RESOURCE_REPORT.md": {
+      "sha256": "8c0d5cf0f9e8c6d86fa58e30abe168e8c094d521dad0355ad86b47733ae12986",
+      "bytes": 2004
+    },
+    "PHASE7_6_ENGINEERING_REPORT.md": {
+      "sha256": "d0d70ea7a8b1ab5fec2b8cb16b0a82707d160dd97bd49c9e618d4a45c84daf42",
+      "bytes": 5361
+    },
+    "PRESERVATION_SHA256.json": {
+      "sha256": "fab3e30aabc00617b943f6a5a23b8e48c81c24bfb1d494e3d9bc9da41cd77c10",
+      "bytes": 13814
+    },
+    "probe_p76_env.py": {
+      "sha256": "97ab7815cfbcb2fe1c846219f950776779b34ef18cc2196137630a6a9db235ca",
+      "bytes": 5999
+    },
+    "probe_uia_valuepattern.ps1": {
+      "sha256": "7ef2fa7193c98c46f75e1b457dc3e446f7a63885e6b1dd64f4aed5ab352c30d9",
+      "bytes": 2828
+    },
+    "PROPOSAL_REVOCATION_FORENSIC_REPORT.md": {
+      "sha256": "abbdacd540e8ef8048de32ef1f6bf2d94f9cd5e57af43b69202aa6a6e32a4d4a",
+      "bytes": 3360
+    },
+    "RELEASE_ARTIFACT_SHA256.txt": {
+      "sha256": "434776042e5228b0890f7e18ffff0bed94221f19084bf4e7ff663aca4a0cb8e2",
+      "bytes": 1018
+    },
+    "REMAINING_FINDINGS.md": {
+      "sha256": "c744e6bc9890b3b41a6aba82cf39c47a46f2fe04dff8a45a8bfc5ad7d3baed1e",
+      "bytes": 2690
+    },
+    "run_30min_soak.py": {
+      "sha256": "5116a2e4e143feb05e4d86c3979d2a5225fa56f25b74025d2468522b011c5b97",
+      "bytes": 22308
+    },
+    "run_p76_full_regression.py": {
+      "sha256": "523117afd0f05e1ea260f20724177797cb84f803c8f035de62216352c51d5c50",
+      "bytes": 3186
+    },
+    "run_p76_quality_gates.py": {
+      "sha256": "51c3a195a5c9f37f90b79c9254df3c8939dc810cdc9d168bc281176e1ea7f59d",
+      "bytes": 3795
+    },
+    "run_p76_residual_rust_suite.py": {
+      "sha256": "315e790b8065f55e0a7e3aec67ebe4701656055da7bc5ad2652b77272d8d2e51",
+      "bytes": 38817
+    },
+    "run_windows_symlink_audit.py": {
+      "sha256": "6f281e183b83d56b36e2a09fdd25a41dfc5c97fd263948a0726fed93ebb32d27",
+      "bytes": 6290
+    },
+    "run_windows_uia_audit.ps1": {
+      "sha256": "b05dfef6f4e901edbc9195e6566ecdcd485537db9f8d55f3b5de017414832f7d",
+      "bytes": 24558
+    },
+    "snapshot_p76_preservation.py": {
+      "sha256": "4937e088c903535f1babdb96e66629ac08bdd05c621d895a57a682b21f0d1eff",
+      "bytes": 3391
+    },
+    "SYMLINK_SECURITY_REPORT.md": {
+      "sha256": "1744d008ae17b4aec6bf7f41512459f60d5b52e17e66ad6e1fe6757c0df76bc1",
+      "bytes": 2621
+    },
+    "WINDOWS_UI_AUTOMATION_REPORT.md": {
+      "sha256": "95ce1c89a5b3dd66e0cff355697ead5daae0f9df6a9842f4b8d76966b7910e2c",
+      "bytes": 7490
+    }
+  },
+  "release_artifacts": {
+    "release/cli/windows-x86_64/kerno.exe": {
+      "exists": true,
+      "bytes": 6371840,
+      "sha256": "d29243e046bedc150e50b74034f619da5eaefd208bb7d976193b0631d0ce8c07"
+    },
+    "release/windows/kerno-desktop.exe": {
+      "exists": true,
+      "bytes": 10180096,
+      "sha256": "654d82feb4f076136f4490754573a3aa4e8c8e03d8cbbb988204b851b963aa8b"
+    },
+    "release/windows/WebView2Loader.dll": {
+      "exists": true,
+      "bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5"
+    }
+  },
+  "supplemental_deliverables": {
+    "SYMLINK_FINAL_RESULTS.md": {
+      "sha256": "1572cb3988d0efb723946c2d2a534c79f3f8f9ee2a41c4d831ee3bf1785077e9",
+      "bytes": 4906
+    },
+    "SYMLINK_RAW_RESULTS.json": {
+      "sha256": "0dfbbaabbb97a04a96230a616bb6fcee1f6f3b33a725af93c83210ddd3281a8e",
+      "bytes": 6942
+    },
+    "CLI_37_FAILURE_FORENSIC_REPORT.md": {
+      "sha256": "5f5e9efef976534da214612780753a378b1f968007c0582a0408a88000feba5c",
+      "bytes": 17745
+    },
+    "CLI_37_FAILURE_RESULTS.json": {
+      "sha256": "ed71cf428176546db5a185ce46abbb2db5009af47f2ebeb965596197a7279522",
+      "bytes": 136530
+    },
+    "CORE_SECURITY_RECHECK.md": {
+      "sha256": "e03ace7556024e2684cc80efb989be2b274bc607160b097e4ba5e119d71a72d7",
+      "bytes": 3180
+    },
+    "SUPPLEMENTAL_ACCEPTANCE_MATRIX.md": {
+      "sha256": "74c0f1f19594bca0bacd66b5e619023081490611fbfa32c38730842a996a0ddb",
+      "bytes": 2610
+    }
+  },
+  "temp_kerno_phase76_audit_exists": false
+}

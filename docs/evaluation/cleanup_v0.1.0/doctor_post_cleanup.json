@@ -1,0 +1,24 @@
+﻿{
+  "product_name": "Kerno",
+  "app_version": "0.1.0",
+  "contract_schema_version": "1.0.0",
+  "operating_configuration": "kerno_core",
+  "core_ready": true,
+  "platform": "windows",
+  "offline_only": true,
+  "dry_run_default": true,
+  "intent_registry_count": 13,
+  "registered_actions_count": 19,
+  "semantic_exemplar_count": 117,
+  "package_managers_detected": 1,
+  "model_status": {
+    "state": "not_installed",
+    "active_model": null,
+    "backend": "unconfigured",
+    "model_path": null,
+    "gguf_metadata": null,
+    "last_verified_at": null,
+    "diagnostic_message": "no default or active model selected; install and verify a local GGUF model to activate Tier-3 inference"
+  },
+  "audit_records_count": 0
+}

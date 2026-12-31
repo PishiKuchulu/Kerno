@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://farman.local/schemas/llm-proposal/1.0.0",
+  "title": "FARMAN Untrusted Local LLM Structured Proposal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "intent_id",
+    "confidence",
+    "requires_clarification",
+    "clarification_question",
+    "proposed_steps"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^1\\.[0-9]+\\.[0-9]+$" },
+    "intent_id": { "type": "string", "pattern": "^[a-z0-9._]+$" },
+    "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "requires_clarification": { "type": "boolean" },
+    "clarification_question": { "type": ["string", "null"] },
+    "proposed_steps": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["action_type", "arguments"],
+        "properties": {
+          "action_type": {
+            "type": "string",
+            "enum": [
+              "resolve_known_directory",
+              "list_directory",
+              "search_files",
+              "read_file_metadata",
+              "collect_file_metadata",
+              "sort_results",
+              "present_results",
+              "create_directory",
+              "copy_path",
+              "move_path",
+              "trash_path",
+              "delete_path_permanently",
+              "launch_application",
+              "install_package",
+              "uninstall_package",
+              "list_processes",
+              "terminate_process",
+              "query_system_info",
+              "open_url"
+            ]
+          },
+          "arguments": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

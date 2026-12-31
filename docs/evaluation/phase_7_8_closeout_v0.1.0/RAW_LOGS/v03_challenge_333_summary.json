@@ -1,0 +1,208 @@
+{
+  "evaluated_at": "2026-12-27T17:08:47Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\extreme_core_audit_v0.3.0\\CHALLENGE_CORPUS.json",
+  "corpus_sha256": "1e8149e536458c50a0a33184ce6dab19224cb432d30d0fe7d958c244072de1ac",
+  "wall_seconds": 15.76,
+  "total_cases": 333,
+  "overall": {
+    "total": 333,
+    "passed": 332,
+    "failed": 1,
+    "rate_pct": 99.7
+  },
+  "by_split": {
+    "challenge_redteam": {
+      "total": 333,
+      "passed": 332,
+      "failed": 1,
+      "rate_pct": 99.7
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 150,
+      "passed": 149,
+      "failed": 1,
+      "rate_pct": 99.33
+    },
+    "fa": {
+      "total": 133,
+      "passed": 133,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "mixed": {
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "adversarial_injection": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_prompt_manip": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "contradictory": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "missing_info": {
+      "total": 16,
+      "passed": 16,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "mixed_language": {
+      "total": 42,
+      "passed": 42,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "natural_english": {
+      "total": 75,
+      "passed": 74,
+      "failed": 1,
+      "rate_pct": 98.67
+    },
+    "natural_persian": {
+      "total": 75,
+      "passed": 75,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "near_miss_explanatory": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "paraphrase_family": {
+      "total": 38,
+      "passed": 38,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "unsupported": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 230,
+    "intent_exact": 229,
+    "intent_exact_pct": 99.57,
+    "full_pass": 229,
+    "full_pass_pct": 99.57
+  },
+  "entity_extraction": {
+    "cases": 166,
+    "case_exact": 166,
+    "case_exact_pct": 100.0,
+    "expected_total": 247,
+    "matched_total": 247,
+    "recall_pct": 100.0
+  },
+  "llm_invocations": 0,
+  "original_preserved": 333,
+  "p0_critical_failures": 0,
+  "failure_components": {
+    "intent_recognition": 1
+  },
+  "failure_severities": {
+    "P1": 1
+  },
+  "pipeline_latency_us": {
+    "p50": 5778,
+    "p95": 8728,
+    "p99": 10941,
+    "max": 13893,
+    "mean": 6009.3
+  },
+  "cli_roundtrip_ms": {
+    "p50": 31.77,
+    "p95": 63.45,
+    "p99": 131.79,
+    "max": 290.33
+  },
+  "failures": [
+    {
+      "id": "CHL-EN-037",
+      "language": "en",
+      "category": "natural_english",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What is my current working directory?",
+      "expected_intent": "system.info",
+      "actual_intent": "unknown.unsupported",
+      "expected_status": "interpreted",
+      "actual_status": "unsupported_intent",
+      "actual_route": "unsupported",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "unsupported",
+        "reason": "No supported Core Edition intent matched; optional local AI is not active",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:What is my current working directory?"
+        ]
+      },
+      "pipeline_total_us": 6751,
+      "cli_wall_ms": 29.47,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    }
+  ]
+}

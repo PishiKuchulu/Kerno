@@ -1,0 +1,215 @@
+﻿{
+  "request_id": "fa0d1fdf-d129-4f2c-965d-97d4d59f3906",
+  "normalized_request": {
+    "request_id": "fa0d1fdf-d129-4f2c-965d-97d4d59f3906",
+    "original_text": "Show system information.",
+    "normalized_text": "Show system information.",
+    "detected_language": {
+      "primary": "en",
+      "script_profile": "latin",
+      "confidence": 0.98,
+      "contains_persian": false,
+      "contains_latin": true,
+      "direction": "ltr"
+    },
+    "tokens": [
+      "Show",
+      "system",
+      "information."
+    ],
+    "rich_tokens": [
+      {
+        "kind": "english_word",
+        "raw": "Show",
+        "normalized": "show",
+        "span": {
+          "start_byte": 0,
+          "end_byte": 4
+        }
+      },
+      {
+        "kind": "english_word",
+        "raw": "system",
+        "normalized": "system",
+        "span": {
+          "start_byte": 5,
+          "end_byte": 11
+        }
+      },
+      {
+        "kind": "english_word",
+        "raw": "information",
+        "normalized": "information",
+        "span": {
+          "start_byte": 12,
+          "end_byte": 23
+        }
+      },
+      {
+        "kind": "punctuation",
+        "raw": ".",
+        "normalized": ".",
+        "span": {
+          "start_byte": 23,
+          "end_byte": 24
+        }
+      }
+    ],
+    "protected_literals": [],
+    "transformations_applied": []
+  },
+  "language_detection": {
+    "detected": {
+      "primary": "en",
+      "script_profile": "latin",
+      "confidence": 0.98,
+      "contains_persian": false,
+      "contains_latin": true,
+      "direction": "ltr"
+    },
+    "dominant_language": "en",
+    "persian_char_count": 0,
+    "latin_char_count": 21,
+    "non_literal_latin_char_count": 21,
+    "technical_literals_discounted": 0,
+    "evidence": [
+      "latin_letters=21, persian_letters=0"
+    ]
+  },
+  "route": "fast_nlp",
+  "status": "interpreted",
+  "plan": {
+    "schema_version": "1.0.0",
+    "plan_id": "14836fbd-30ad-403f-9458-aab7e4d031b0",
+    "request_id": "fa0d1fdf-d129-4f2c-965d-97d4d59f3906",
+    "detected_language": "en",
+    "status": "interpreted",
+    "intent": {
+      "id": "system.info",
+      "family": "get_system_information",
+      "category": "system_info",
+      "source_layer": "fast_nlp",
+      "summary_key": "intent.system.info",
+      "matched_pattern": "system information"
+    },
+    "confidence": {
+      "score": 0.953,
+      "intent_score": 0.91999996,
+      "entity_score": 1.0,
+      "language_score": 0.98,
+      "band": "high",
+      "source_layer": "fast_nlp",
+      "margin_to_second_best": null,
+      "rationale": "fast_nlp matched `system.info` (intent=0.92, entity=1.00, lang=0.98, phrases=[\"system information\"])"
+    },
+    "target_entities": [],
+    "parameters": [],
+    "constraints": [],
+    "steps": [
+      {
+        "step_id": "2465e032-a5b5-467d-8285-71eee6f2888a",
+        "order": 0,
+        "depends_on": [],
+        "action": {
+          "type": "query_system_info",
+          "aspect": "os_version"
+        },
+        "risk": "read_only",
+        "reversible": true,
+        "preview_description": {
+          "en": "Inspect system information `OsVersion` (read-only).",
+          "fa": "بررسی اطلاعات سیستم `OsVersion` (فقط خواندنی)."
+        }
+      }
+    ],
+    "overall_risk": "read_only",
+    "missing_information": [],
+    "requires_clarification": false,
+    "clarification_prompt_key": null,
+    "human_summary": {
+      "en": "Read local operating system information.",
+      "fa": "خواندن اطلاعات سیستم‌عامل محلی."
+    },
+    "created_at": "2026-12-27T17:28:36.055262400Z"
+  },
+  "validation": {
+    "is_valid": true,
+    "schema_valid": true,
+    "semantic_valid": true,
+    "dependencies_valid": true,
+    "issues": []
+  },
+  "ambiguity": {
+    "is_ambiguous": false,
+    "reasons": [],
+    "competing_candidates": [
+      {
+        "intent_id": "system.info",
+        "family": "get_system_information",
+        "score": 0.91999996
+      }
+    ],
+    "missing_entities": [],
+    "clarification_prompts": []
+  },
+  "candidates": [
+    {
+      "intent": {
+        "id": "system.info",
+        "family": "get_system_information",
+        "category": "system_info",
+        "source_layer": "fast_nlp",
+        "summary_key": "intent.system.info",
+        "matched_pattern": "system information"
+      },
+      "score": 0.91999996,
+      "matched_phrases": [
+        "system information"
+      ],
+      "entities": [],
+      "missing_required_entities": []
+    }
+  ],
+  "explanation": {
+    "en": "Read local operating system information.",
+    "fa": "خواندن اطلاعات سیستم‌عامل محلی."
+  },
+  "model_status": {
+    "state": "not_installed",
+    "active_model": null,
+    "backend": "unconfigured",
+    "model_path": null,
+    "gguf_metadata": null,
+    "last_verified_at": null,
+    "diagnostic_message": "no default or active model selected; install and verify a local GGUF model to activate Tier-3 inference"
+  },
+  "metrics": {
+    "preprocess_us": 69,
+    "language_detect_us": 33,
+    "normalize_us": 34,
+    "fast_nlp_us": 1329,
+    "entity_extract_us": 192,
+    "semantic_us": 0,
+    "router_us": 0,
+    "llm_load_ms": null,
+    "llm_inference_ms": null,
+    "validation_us": 34,
+    "planner_us": 630,
+    "total_us": 7356,
+    "tokens_generated": null,
+    "tokens_per_second": null,
+    "llm_invoked": false
+  },
+  "diagnostics": {
+    "route": "fast_nlp",
+    "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+    "fast_nlp_top_score": 0.953,
+    "semantic_top_score": null,
+    "llm_attempted": false,
+    "llm_error_category": null,
+    "hygiene_verdict": "clean",
+    "clauses_detected": [
+      "Affirmative:Show system information."
+    ]
+  }
+}

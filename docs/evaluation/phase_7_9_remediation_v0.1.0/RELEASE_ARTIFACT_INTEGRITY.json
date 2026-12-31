@@ -1,0 +1,116 @@
+{
+  "timestamp": "2026-12-28T11:52:24.085668+00:00",
+  "manifest_all_ok": true,
+  "manifest_checks": [
+    {
+      "path": "release/windows/kerno-desktop.exe",
+      "exists": true,
+      "size_bytes": 10220032,
+      "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+      "matches_manifest": true
+    },
+    {
+      "path": "release/windows/WebView2Loader.dll",
+      "exists": true,
+      "size_bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "matches_manifest": true
+    },
+    {
+      "path": "release/cli/windows-x86_64/kerno.exe",
+      "exists": true,
+      "size_bytes": 6412288,
+      "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+      "matches_manifest": true
+    },
+    {
+      "path": "release/SBOM/kerno-0.1.0-sbom.cdx.json",
+      "exists": true,
+      "size_bytes": 163930,
+      "sha256": "d13006becd92b751caacd6affb1ac3be84939191d091b267321bd860d60a366f",
+      "matches_manifest": true
+    },
+    {
+      "path": "release/LICENSES/THIRD_PARTY_LICENSES.md",
+      "exists": true,
+      "size_bytes": 37620,
+      "sha256": "bea6aa9583c7d2e374d77ce6356bc2fc54507fb750e5a75b3606e02c6d6f4fc3",
+      "matches_manifest": true
+    },
+    {
+      "path": "release/model-installation/MODEL_SETUP_GUIDE.md",
+      "exists": true,
+      "size_bytes": 4759,
+      "sha256": "e97c5cdebcf85e708bdcfeddb939340a13a799dfc816b82d702f2faaed54ea9d",
+      "matches_manifest": true
+    },
+    {
+      "path": "release/README.md",
+      "exists": true,
+      "size_bytes": 2103,
+      "sha256": "4bdd68a35cce7ae2cce01a58b1d1a173f70a50811133689ec3538cc362779f83",
+      "matches_manifest": true
+    },
+    {
+      "path": "release/RELEASE_NOTES.md",
+      "exists": true,
+      "size_bytes": 3402,
+      "sha256": "64f88421e5e7762926031ed9719da1f3d9e902d984a95d7a110a86443d05e8fe",
+      "matches_manifest": true
+    },
+    {
+      "path": "release/SHA256SUMS.txt",
+      "exists": true,
+      "size_bytes": 286,
+      "sha256": "c4701609a02673e336774892d522fde6821985a883109261e70247c08881aaca",
+      "matches_manifest": true
+    }
+  ],
+  "sha256sums_checks": [
+    {
+      "path": "release/cli/windows-x86_64/kerno.exe",
+      "expected": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+      "actual": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+      "match": true
+    },
+    {
+      "path": "release/windows/kerno-desktop.exe",
+      "expected": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+      "actual": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+      "match": true
+    },
+    {
+      "path": "release/windows/WebView2Loader.dll",
+      "expected": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "actual": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "match": true
+    }
+  ],
+  "binaries_unchanged_checks": [
+    {
+      "path": "release/cli/windows-x86_64/kerno.exe",
+      "before": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+      "after": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+      "unchanged": true
+    },
+    {
+      "path": "release/windows/kerno-desktop.exe",
+      "before": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+      "after": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+      "unchanged": true
+    },
+    {
+      "path": "release/windows/WebView2Loader.dll",
+      "before": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "after": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "unchanged": true
+    },
+    {
+      "path": "release/SHA256SUMS.txt",
+      "before": "c4701609a02673e336774892d522fde6821985a883109261e70247c08881aaca",
+      "after": "c4701609a02673e336774892d522fde6821985a883109261e70247c08881aaca",
+      "unchanged": true
+    }
+  ],
+  "missing_from_manifest": []
+}

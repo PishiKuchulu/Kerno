@@ -1,0 +1,3 @@
+ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66  cli/windows-x86_64/kerno.exe
+0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64  windows/kerno-desktop.exe
+86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5  windows/WebView2Loader.dll

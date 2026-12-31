@@ -1,0 +1,3127 @@
+[
+  {
+    "id": "P75-FC-001",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\گزارش-نهایی.pdf",
+        "norm": "C:\\Temp\\گزارش-نهایی.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6491,
+    "cli_wall_ms": 82.7,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-002",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\پشتیبان.نسخه۲.zip",
+        "norm": "C:\\Temp\\پشتیبان.نسخه۲.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "zip",
+        "norm": "zip"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 5817,
+    "cli_wall_ms": 87.87,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-003",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\فاکتور-فروردین.xlsx",
+        "norm": "C:\\Temp\\فاکتور-فروردین.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "xlsx",
+        "norm": "xlsx"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6477,
+    "cli_wall_ms": 100.79,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-004",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\یادداشت_جلسه.txt",
+        "norm": "C:\\Temp\\یادداشت_جلسه.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6468,
+    "cli_wall_ms": 80.82,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-005",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\report_2026.pdf",
+        "norm": "C:\\Temp\\report_2026.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 7834,
+    "cli_wall_ms": 73.84,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-006",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf",
+        "norm": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6499,
+    "cli_wall_ms": 48.83,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-007",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Docs\\archive.v2.tar.gz",
+        "norm": "D:\\Docs\\archive.v2.tar.gz"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6476,
+    "cli_wall_ms": 67.61,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-008",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Users\\Demo\\عکس-سفر.png",
+        "norm": "C:\\Users\\Demo\\عکس-سفر.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "png",
+        "norm": "png"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6714,
+    "cli_wall_ms": 108.06,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-009",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\قرارداد.docx",
+        "norm": "C:\\Temp\\قرارداد.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6645,
+    "cli_wall_ms": 43.49,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-010",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\خلاصه.md",
+        "norm": "C:\\Temp\\خلاصه.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "md",
+        "norm": "md"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 6305,
+    "cli_wall_ms": 81.6,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-011",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\گزارش-نهایی.pdf",
+        "norm": "C:\\Temp\\گزارش-نهایی.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6533,
+    "cli_wall_ms": 72.68,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-012",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\پشتیبان.نسخه۲.zip",
+        "norm": "C:\\Temp\\پشتیبان.نسخه۲.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "zip",
+        "norm": "zip"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6368,
+    "cli_wall_ms": 55.22,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-013",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\فاکتور-فروردین.xlsx",
+        "norm": "C:\\Temp\\فاکتور-فروردین.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "xlsx",
+        "norm": "xlsx"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6096,
+    "cli_wall_ms": 79.56,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-014",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\یادداشت_جلسه.txt",
+        "norm": "C:\\Temp\\یادداشت_جلسه.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6330,
+    "cli_wall_ms": 77.6,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-015",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\report_2026.pdf",
+        "norm": "C:\\Temp\\report_2026.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 6801,
+    "cli_wall_ms": 80.5,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-016",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf",
+        "norm": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6161,
+    "cli_wall_ms": 77.67,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-017",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Docs\\archive.v2.tar.gz",
+        "norm": "D:\\Docs\\archive.v2.tar.gz"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 5973,
+    "cli_wall_ms": 97.8,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-018",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Users\\Demo\\عکس-سفر.png",
+        "norm": "C:\\Users\\Demo\\عکس-سفر.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "png",
+        "norm": "png"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 7629,
+    "cli_wall_ms": 87.86,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-019",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\قرارداد.docx",
+        "norm": "C:\\Temp\\قرارداد.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 7173,
+    "cli_wall_ms": 64.5,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-020",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\خلاصه.md",
+        "norm": "C:\\Temp\\خلاصه.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "md",
+        "norm": "md"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 6469,
+    "cli_wall_ms": 116.09,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-021",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\گزارش-نهایی.pdf",
+        "norm": "C:\\Temp\\گزارش-نهایی.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6338,
+    "cli_wall_ms": 94.12,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-022",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\پشتیبان.نسخه۲.zip",
+        "norm": "C:\\Temp\\پشتیبان.نسخه۲.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "zip",
+        "norm": "zip"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 8853,
+    "cli_wall_ms": 57.4,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-023",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\فاکتور-فروردین.xlsx",
+        "norm": "C:\\Temp\\فاکتور-فروردین.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "xlsx",
+        "norm": "xlsx"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6455,
+    "cli_wall_ms": 81.76,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-024",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\یادداشت_جلسه.txt",
+        "norm": "C:\\Temp\\یادداشت_جلسه.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6334,
+    "cli_wall_ms": 111.35,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-025",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\report_2026.pdf",
+        "norm": "C:\\Temp\\report_2026.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 6610,
+    "cli_wall_ms": 95.34,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-026",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf",
+        "norm": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6507,
+    "cli_wall_ms": 94.81,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-027",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Docs\\archive.v2.tar.gz",
+        "norm": "D:\\Docs\\archive.v2.tar.gz"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6577,
+    "cli_wall_ms": 98.65,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-028",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Users\\Demo\\عکس-سفر.png",
+        "norm": "C:\\Users\\Demo\\عکس-سفر.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "png",
+        "norm": "png"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6698,
+    "cli_wall_ms": 114.87,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-029",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\قرارداد.docx",
+        "norm": "C:\\Temp\\قرارداد.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6494,
+    "cli_wall_ms": 80.71,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-030",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "validation",
+    "held_out": false,
+    "family": null,
+    "input": "فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\خلاصه.md",
+        "norm": "C:\\Temp\\خلاصه.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "md",
+        "norm": "md"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 6362,
+    "cli_wall_ms": 61.27,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-031",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\گزارش-نهایی.pdf",
+        "norm": "C:\\Temp\\گزارش-نهایی.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6308,
+    "cli_wall_ms": 126.72,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-032",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\پشتیبان.نسخه۲.zip",
+        "norm": "C:\\Temp\\پشتیبان.نسخه۲.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "zip",
+        "norm": "zip"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6374,
+    "cli_wall_ms": 95.49,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-033",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\فاکتور-فروردین.xlsx",
+        "norm": "C:\\Temp\\فاکتور-فروردین.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "xlsx",
+        "norm": "xlsx"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6592,
+    "cli_wall_ms": 85.56,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-034",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\یادداشت_جلسه.txt",
+        "norm": "C:\\Temp\\یادداشت_جلسه.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 12298,
+    "cli_wall_ms": 68.36,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-035",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\report_2026.pdf",
+        "norm": "C:\\Temp\\report_2026.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 5963,
+    "cli_wall_ms": 94.11,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-036",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf",
+        "norm": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6529,
+    "cli_wall_ms": 126.7,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-037",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Docs\\archive.v2.tar.gz",
+        "norm": "D:\\Docs\\archive.v2.tar.gz"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 5973,
+    "cli_wall_ms": 99.84,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-038",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Users\\Demo\\عکس-سفر.png",
+        "norm": "C:\\Users\\Demo\\عکس-سفر.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "png",
+        "norm": "png"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6263,
+    "cli_wall_ms": 124.16,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-039",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\قرارداد.docx",
+        "norm": "C:\\Temp\\قرارداد.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6359,
+    "cli_wall_ms": 71.7,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-040",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\خلاصه.md",
+        "norm": "C:\\Temp\\خلاصه.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "md",
+        "norm": "md"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 6274,
+    "cli_wall_ms": 41.67,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-041",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\گزارش-نهایی.pdf",
+        "norm": "C:\\Temp\\گزارش-نهایی.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"C:\\Temp\\گزارش-نهایی.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6378,
+    "cli_wall_ms": 72.9,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-042",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\پشتیبان.نسخه۲.zip",
+        "norm": "C:\\Temp\\پشتیبان.نسخه۲.zip"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "zip",
+        "norm": "zip"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'C:\\Temp\\پشتیبان.نسخه۲.zip' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6318,
+    "cli_wall_ms": 75.77,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-043",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\فاکتور-فروردین.xlsx",
+        "norm": "C:\\Temp\\فاکتور-فروردین.xlsx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "xlsx",
+        "norm": "xlsx"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Temp\\فاکتور-فروردین.xlsx» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6589,
+    "cli_wall_ms": 123.07,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-044",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\یادداشت_جلسه.txt",
+        "norm": "C:\\Temp\\یادداشت_جلسه.txt"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\یادداشت_جلسه.txt` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6282,
+    "cli_wall_ms": 152.75,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-045",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\report_2026.pdf",
+        "norm": "C:\\Temp\\report_2026.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\report_2026.pdf رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 6345,
+    "cli_wall_ms": 116.95,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-046",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf",
+        "norm": "D:\\Work\\گزارش مالی ۱۴۰۵.pdf"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\CopyTarget",
+        "norm": "C:\\Temp\\CopyTarget"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "pdf",
+        "norm": "pdf"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل \"D:\\Work\\گزارش مالی ۱۴۰۵.pdf\" را به \"C:\\Temp\\CopyTarget\" کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6338,
+    "cli_wall_ms": 97.92,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-047",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "ltr",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "D:\\Docs\\archive.v2.tar.gz",
+        "norm": "D:\\Docs\\archive.v2.tar.gz"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\Final Reports 2026",
+        "norm": "C:\\Temp\\Final Reports 2026"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل 'D:\\Docs\\archive.v2.tar.gz' رو به پوشه 'C:\\Temp\\Final Reports 2026' کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6551,
+    "cli_wall_ms": 137.5,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-048",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Users\\Demo\\عکس-سفر.png",
+        "norm": "C:\\Users\\Demo\\عکس-سفر.png"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Backups\\آرشیو",
+        "norm": "D:\\Backups\\آرشیو"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "png",
+        "norm": "png"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:از فایل «C:\\Users\\Demo\\عکس-سفر.png» به «D:\\Backups\\آرشیو» کپی بگیر"
+      ]
+    },
+    "pipeline_total_us": 6583,
+    "cli_wall_ms": 102.53,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-049",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9825,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\قرارداد.docx",
+        "norm": "C:\\Temp\\قرارداد.docx"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "C:\\Temp\\پوشه-مقصد",
+        "norm": "C:\\Temp\\پوشه-مقصد"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9825,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل `C:\\Temp\\قرارداد.docx` را داخل `C:\\Temp\\پوشه-مقصد` کپی کن"
+      ]
+    },
+    "pipeline_total_us": 6095,
+    "cli_wall_ms": 76.46,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  },
+  {
+    "id": "P75-FC-050",
+    "language": "mixed",
+    "category": "mixed_language",
+    "split": "held_out",
+    "held_out": true,
+    "family": null,
+    "input": "فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن",
+    "expected_intent": "file.copy",
+    "actual_intent": "file.copy",
+    "expected_status": "interpreted",
+    "actual_status": "interpreted",
+    "actual_route": "fast_nlp",
+    "confidence": 0.9385,
+    "detected_language": "mixed",
+    "detected_direction": "rtl",
+    "original_preserved": true,
+    "expected_entities": [],
+    "actual_entities": [
+      {
+        "kind": "file_path",
+        "raw": "C:\\Temp\\خلاصه.md",
+        "norm": "C:\\Temp\\خلاصه.md"
+      },
+      {
+        "kind": "directory_path",
+        "raw": "D:\\Archive",
+        "norm": "D:\\Archive"
+      },
+      {
+        "kind": "file_extension",
+        "raw": "md",
+        "norm": "md"
+      }
+    ],
+    "missing_expected_entities": [],
+    "expected_min_steps": 1,
+    "actual_steps": 1,
+    "step_action_types": [
+      "copy_path"
+    ],
+    "plan_exit_code": 0,
+    "plan_authorization_decision": "confirmation_required",
+    "plan_risk": "medium",
+    "plan_error": null,
+    "llm_invoked": false,
+    "diagnostics": {
+      "route": "fast_nlp",
+      "reason": "Route A (Fast NLP): score 0.94 >= threshold 0.80 with all required entities present",
+      "fast_nlp_top_score": 0.9385,
+      "semantic_top_score": null,
+      "llm_attempted": false,
+      "llm_error_category": null,
+      "hygiene_verdict": "clean",
+      "clauses_detected": [
+        "Affirmative:فایل C:\\Temp\\خلاصه.md رو به D:\\Archive copy کن"
+      ]
+    },
+    "pipeline_total_us": 5907,
+    "cli_wall_ms": 71.94,
+    "passed": true,
+    "first_failing_component": null,
+    "severity": null
+  }
+]

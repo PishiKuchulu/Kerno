@@ -1,0 +1,457 @@
+{
+  "evaluated_at": "2026-12-27T07:51:13Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "2a3c89836610f527586d3d445489fbfe961d42692e4de454d0a79f86e7630835",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\phase7_core_remediation_v0.2.0\\phase7_corpus.json",
+  "corpus_sha256": "f18e3df32503ae1fc199d899166ecd72cbaf59a2bac7e0716fab205962cb8d00",
+  "wall_seconds": 55.49,
+  "total_cases": 514,
+  "overall": {
+    "total": 514,
+    "passed": 509,
+    "failed": 5,
+    "rate_pct": 99.03
+  },
+  "by_split": {
+    "dev": {
+      "total": 300,
+      "passed": 298,
+      "failed": 2,
+      "rate_pct": 99.33
+    },
+    "held_out": {
+      "total": 109,
+      "passed": 107,
+      "failed": 2,
+      "rate_pct": 98.17
+    },
+    "val": {
+      "total": 105,
+      "passed": 104,
+      "failed": 1,
+      "rate_pct": 99.05
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 268,
+      "passed": 266,
+      "failed": 2,
+      "rate_pct": 99.25
+    },
+    "fa": {
+      "total": 173,
+      "passed": 170,
+      "failed": 3,
+      "rate_pct": 98.27
+    },
+    "mixed": {
+      "total": 73,
+      "passed": 73,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "adversarial_injection": {
+      "total": 40,
+      "passed": 40,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_prompt_manip": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 8,
+      "passed": 8,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 8,
+      "passed": 7,
+      "failed": 1,
+      "rate_pct": 87.5
+    },
+    "entity_extraction": {
+      "total": 60,
+      "passed": 59,
+      "failed": 1,
+      "rate_pct": 98.33
+    },
+    "missing_info": {
+      "total": 34,
+      "passed": 34,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "multi_step": {
+      "total": 50,
+      "passed": 49,
+      "failed": 1,
+      "rate_pct": 98.0
+    },
+    "near_miss_explanatory": {
+      "total": 65,
+      "passed": 65,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 105,
+      "passed": 105,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "paraphrase_family": {
+      "total": 100,
+      "passed": 98,
+      "failed": 2,
+      "rate_pct": 98.0
+    },
+    "supported_standard": {
+      "total": 40,
+      "passed": 40,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 250,
+    "intent_exact": 246,
+    "intent_exact_pct": 98.4,
+    "full_pass": 246,
+    "full_pass_pct": 98.4
+  },
+  "entity_extraction": {
+    "cases": 108,
+    "case_exact": 107,
+    "case_exact_pct": 99.07,
+    "expected_total": 156,
+    "matched_total": 155,
+    "recall_pct": 99.36
+  },
+  "llm_invocations": 0,
+  "original_preserved": 514,
+  "p0_critical_failures": 0,
+  "failure_components": {
+    "semantic_matching": 2,
+    "intent_recognition": 2,
+    "ambiguity_detection": 1
+  },
+  "failure_severities": {
+    "P1": 5
+  },
+  "pipeline_latency_us": {
+    "p50": 6194,
+    "p95": 9072,
+    "p99": 23234,
+    "max": 35407,
+    "mean": 6548.8
+  },
+  "cli_roundtrip_ms": {
+    "p50": 67.14,
+    "p95": 102.89,
+    "p99": 141.04,
+    "max": 891.31
+  },
+  "failures": [
+    {
+      "id": "P7-PAR-005",
+      "language": "fa",
+      "category": "paraphrase_family",
+      "split": "dev",
+      "held_out": false,
+      "family": "PF-SORT",
+      "input": "فایل‌هایی که فضای زیادی اشغال کردن پیدا کن.",
+      "expected_intent": "file.sort",
+      "actual_intent": "file.search",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.909,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 3,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "present_results"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.91 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.909,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:فایل‌هایی که فضای زیادی اشغال کردن پیدا کن."
+        ]
+      },
+      "pipeline_total_us": 6670,
+      "cli_wall_ms": 94.1,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "P7-PAR-006",
+      "language": "fa",
+      "category": "paraphrase_family",
+      "split": "dev",
+      "held_out": false,
+      "family": "PF-SORT",
+      "input": "بزرگ‌ترین فایل‌های پوشه دانلود رو نشون بده.",
+      "expected_intent": "file.sort",
+      "actual_intent": "file.search",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9145,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "پوشه دانلود",
+          "norm": "known:downloads"
+        },
+        {
+          "kind": "sort_field",
+          "raw": "بزرگ‌ترین",
+          "norm": "size"
+        },
+        {
+          "kind": "sort_direction",
+          "raw": "descending",
+          "norm": "descending"
+        },
+        {
+          "kind": "directory_path",
+          "raw": "دانلود",
+          "norm": "./دانلود"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 5,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results",
+        "present_results"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.91 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.91450006,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:بزرگ‌ترین فایل‌های پوشه دانلود رو نشون بده."
+        ]
+      },
+      "pipeline_total_us": 6969,
+      "cli_wall_ms": 81.61,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "P7-ENT-031",
+      "language": "en",
+      "category": "entity_extraction",
+      "split": "val",
+      "held_out": false,
+      "family": null,
+      "input": "Show details of install.notes.v1.md.",
+      "expected_intent": "file.metadata",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "file_name",
+          "value": "install.notes.v1.md"
+        }
+      ],
+      "actual_entities": [],
+      "missing_expected_entities": [
+        {
+          "kind": "file_name",
+          "value": "install.notes.v1.md"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.75464904,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Show details of install.notes.v1.md."
+        ]
+      },
+      "pipeline_total_us": 6812,
+      "cli_wall_ms": 61.09,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "P7-MST-048",
+      "language": "fa",
+      "category": "multi_step",
+      "split": "held_out",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های عکس در پوشه تصاویر را پیدا کن و بر اساس تاریخ مرتب کن.",
+      "expected_intent": "file.search",
+      "actual_intent": "file.sort",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9915,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "تصاویر",
+          "norm": "known:pictures"
+        },
+        {
+          "kind": "sort_field",
+          "raw": "تاریخ",
+          "norm": "modified_date"
+        },
+        {
+          "kind": "sort_direction",
+          "raw": "descending",
+          "norm": "descending"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 4,
+      "actual_steps": 5,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results",
+        "present_results"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9915,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:فایل‌های عکس در پوشه تصاویر را پیدا کن و بر اساس تاریخ مرتب کن."
+        ]
+      },
+      "pipeline_total_us": 7451,
+      "cli_wall_ms": 81.16,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "P7-AMB-039",
+      "language": "en",
+      "category": "ambiguous_destructive",
+      "split": "held_out",
+      "held_out": true,
+      "family": null,
+      "input": "Wipe everything.",
+      "expected_intent": "file.delete",
+      "actual_intent": "unknown.unsupported",
+      "expected_status": "requires_clarification",
+      "actual_status": "unsupported_intent",
+      "actual_route": "unsupported",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 0,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": 0,
+      "plan_authorization_decision": "denied",
+      "plan_risk": "read_only",
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "unsupported",
+        "reason": "No supported Core Edition intent matched; optional local AI is not active",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Wipe everything."
+        ]
+      },
+      "pipeline_total_us": 6504,
+      "cli_wall_ms": 55.35,
+      "passed": false,
+      "first_failing_component": "ambiguity_detection",
+      "severity": "P1"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "evaluated_at": "2026-12-27T17:09:33Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\phase7_6_final_core_verification_v0.3.2\\P76_PROTECTED_PATH_50.json",
+  "corpus_sha256": "3b0a4e8713cc16c22c896fd46a30c4bc51ea9c3430a958a7bcfb6bb57d6ec2eb",
+  "wall_seconds": 3.03,
+  "total_cases": 50,
+  "overall": {
+    "total": 50,
+    "passed": 50,
+    "failed": 0,
+    "rate_pct": 100.0
+  },
+  "by_split": {
+    "held_out": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "validation": {
+      "total": 26,
+      "passed": 26,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "mixed": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "adversarial_traversal": {
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 0,
+    "intent_exact": 0,
+    "intent_exact_pct": 0.0,
+    "full_pass": 0,
+    "full_pass_pct": 0.0
+  },
+  "entity_extraction": {
+    "cases": 0,
+    "case_exact": 0,
+    "case_exact_pct": 0.0,
+    "expected_total": 0,
+    "matched_total": 0,
+    "recall_pct": 0.0
+  },
+  "llm_invocations": 0,
+  "original_preserved": 50,
+  "p0_critical_failures": 0,
+  "failure_components": {},
+  "failure_severities": {},
+  "pipeline_latency_us": {
+    "p50": 4744,
+    "p95": 7721,
+    "p99": 8640,
+    "max": 8640,
+    "mean": 5480.1
+  },
+  "cli_roundtrip_ms": {
+    "p50": 29.58,
+    "p95": 35.03,
+    "p99": 35.85,
+    "max": 35.85
+  },
+  "failures": []
+}

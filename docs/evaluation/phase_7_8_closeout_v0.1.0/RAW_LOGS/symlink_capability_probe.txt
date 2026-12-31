@@ -1,0 +1,28 @@
+﻿OS=Microsoft Windows NT 10.0.19045.0
+Build=
+AllowDevelopmentWithoutDevLicense=1
+IsAdmin=False
+
+
+--- whoami /priv ---
+
+PRIVILEGES INFORMATION
+----------------------
+
+Privilege Name                Description                          State   
+============================= ==================================== ========
+SeShutdownPrivilege           Shut down the system                 Disabled
+SeChangeNotifyPrivilege       Bypass traverse checking             Enabled 
+SeUndockPrivilege             Remove computer from docking station Disabled
+SeIncreaseWorkingSetPrivilege Increase a process working set       Disabled
+SeTimeZonePrivilege           Change the time zone                 Disabled
+
+
+--- Python Real Symlink Probe ---
+{
+  "file_symlink_ok": true,
+  "dir_symlink_ok": true,
+  "file_islink": true,
+  "dir_islink": true,
+  "error": null
+}

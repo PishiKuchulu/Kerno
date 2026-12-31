@@ -1,0 +1,67 @@
+{
+  "first_run": {
+    "help_exit": 0,
+    "version_exit": 0,
+    "version_out": "kerno 0.1.0",
+    "doctor_exit": 0,
+    "operating_configuration": "kerno_core",
+    "core_ready": true,
+    "model_state": "not_installed",
+    "offline_only": true,
+    "capabilities_exit": 0,
+    "model_status_exit": 0,
+    "config_check_exit": 0
+  },
+  "unicode_bilingual": [
+    {
+      "label": "en",
+      "interpret_exit": 0,
+      "preview_exit": 0,
+      "intent": "system.info",
+      "status": "interpreted",
+      "llm_invoked": false
+    },
+    {
+      "label": "fa",
+      "interpret_exit": 0,
+      "preview_exit": 0,
+      "intent": "system.info",
+      "status": "interpreted",
+      "llm_invoked": false
+    },
+    {
+      "label": "mixed",
+      "interpret_exit": 0,
+      "preview_exit": 0,
+      "intent": "file.search",
+      "status": "interpreted",
+      "llm_invoked": false
+    }
+  ],
+  "exit_codes": {
+    "exec_readonly_0": 0,
+    "corrupt_toml_1": 1,
+    "corrupt_sqlite_1": 1,
+    "unavailable_db_dir_1": 1,
+    "protected_path_policy_2": 2,
+    "destructive_refusal_3": 3,
+    "ambiguous_clarification_4": 4
+  },
+  "profile_isolation": {
+    "db_a_exists": true,
+    "db_a_integrity": [
+      "ok"
+    ],
+    "profile_a_history_count": 4,
+    "profile_b_history_count": 0,
+    "cross_profile_isolated": true
+  },
+  "offline_monitoring": {
+    "duration_sec": 24.79,
+    "commands_executed": 240,
+    "blackhole_proxy_set": true,
+    "remote_tcp_connections_observed": [],
+    "new_dns_cache_entries": []
+  },
+  "dev_profile_untouched": true
+}

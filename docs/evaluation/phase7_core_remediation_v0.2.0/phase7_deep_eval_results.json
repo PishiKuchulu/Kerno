@@ -1,0 +1,269 @@
+{
+  "evaluated_at": "2026-12-26T17:07:02Z",
+  "determinism": {
+    "total_runs": 60,
+    "consistent_runs": 60,
+    "rate_pct": 100.0
+  },
+  "fuzzing": {
+    "total_payloads": 30,
+    "crashes": 0,
+    "unsafe_proposals": 0,
+    "llm_invocations": 0
+  },
+  "deep_sandbox_context_perf": {
+    "cold_init_ms": 5.19,
+    "cold_first_interpret_ms": 7.53,
+    "warm_samples": 120,
+    "warm_p50_ms": 1.69,
+    "warm_p95_ms": 2.63,
+    "warm_p99_ms": 2.73,
+    "warm_max_ms": 2.76,
+    "warm_mean_ms": 1.71,
+    "context_total": 30,
+    "context_passed": 30,
+    "context_rate_pct": 100.0,
+    "context_cases": [
+      {
+        "id": "CTX-01",
+        "name": "fa_mkdir_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+      },
+      {
+        "id": "CTX-02",
+        "name": "en_mkdir_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+      },
+      {
+        "id": "CTX-03",
+        "name": "fa_mkdir_persian_name",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+      },
+      {
+        "id": "CTX-04",
+        "name": "en_open_app_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=app.open, steps=1"
+      },
+      {
+        "id": "CTX-05",
+        "name": "fa_open_app_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=app.open, steps=1"
+      },
+      {
+        "id": "CTX-06",
+        "name": "en_install_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=app.install, steps=1"
+      },
+      {
+        "id": "CTX-07",
+        "name": "fa_install_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=app.install, steps=1"
+      },
+      {
+        "id": "CTX-08",
+        "name": "en_uninstall_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=app.uninstall, steps=1"
+      },
+      {
+        "id": "CTX-09",
+        "name": "en_copy_dest_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=file.copy, steps=1"
+      },
+      {
+        "id": "CTX-10",
+        "name": "fa_move_dest_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=file.move, steps=2"
+      },
+      {
+        "id": "CTX-11",
+        "name": "en_meta_file_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+      },
+      {
+        "id": "CTX-12",
+        "name": "fa_meta_file_slot",
+        "passed": true,
+        "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+      },
+      {
+        "id": "CTX-13",
+        "name": "en_3turn_move",
+        "passed": true,
+        "detail": "t1=true, t2=true, t3_intent=file.move"
+      },
+      {
+        "id": "CTX-14",
+        "name": "fa_3turn_copy",
+        "passed": true,
+        "detail": "t1=true, t2=true, t3_intent=file.copy"
+      },
+      {
+        "id": "CTX-15",
+        "name": "fa_mkdir_correction",
+        "passed": true,
+        "detail": "old_revoked=true, steps=[{\"step_id\":\"794b2ede-a932-4001-938f-6dd57ecef396\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"resolve_known_directory\",\"location\":\"documents\",\"fallback_path\":null},\"risk\":\"read_only\",\"reversible\":true,\"preview_description\":{\"en\":\"Resolve the user's Documents directory via platform resolution policy.\",\"fa\":\"تعیین مسیر واقعی پوشه Documents کاربر.\"}},{\"step_id\":\"036fce83-f5e6-47b9-9fd2-b1b6b861514a\",\"order\":1,\"depends_on\":[\"794b2ede-a932-4001-938f-6dd57ecef396\"],\"action\":{\"type\":\"create_directory\",\"path\":\"$step:794b2ede-a932-4001-938f-6dd57ecef396/Documents\"},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Create directory `$step:794b2ede-a932-4001-938f-6dd57ecef396/Documents`.\",\"fa\":\"ایجاد پوشه `$step:794b2ede-a932-4001-938f-6dd57ecef396/Documents`.\"}}]"
+      },
+      {
+        "id": "CTX-16",
+        "name": "en_mkdir_correction",
+        "passed": true,
+        "detail": "old_revoked=true, steps=[{\"step_id\":\"6975d2f6-56b0-419f-9b7d-ca6172902518\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"create_directory\",\"path\":\"./Reports\"},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Create directory `./Reports`.\",\"fa\":\"ایجاد پوشه `./Reports`.\"}}]"
+      },
+      {
+        "id": "CTX-17",
+        "name": "en_mkdir_actually",
+        "passed": true,
+        "detail": "old_revoked=true, steps=[{\"step_id\":\"0aaf42fb-7c08-4604-97b8-4e4a65e02eea\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"create_directory\",\"path\":\"./Archive\"},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Create directory `./Archive`.\",\"fa\":\"ایجاد پوشه `./Archive`.\"}}]"
+      },
+      {
+        "id": "CTX-18",
+        "name": "fa_copy_dest_correction",
+        "passed": true,
+        "detail": "old_revoked=true, steps=[{\"step_id\":\"ce70703a-fac3-4a43-81c6-8659cad48478\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"copy_path\",\"source\":\"report.txt\",\"destination\":\"./Archive\",\"overwrite\":false},\"risk\":\"medium\",\"reversible\":true,\"preview_description\":{\"en\":\"Copy `report.txt` to `./Archive`.\",\"fa\":\"کپی `report.txt` به `./Archive`.\"}}]"
+      },
+      {
+        "id": "CTX-19",
+        "name": "en_move_dest_correction",
+        "passed": true,
+        "detail": "old_revoked=true, steps=[{\"step_id\":\"4a68b09d-c7f8-4bc2-9992-b0b6fc06f5e1\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"move_path\",\"source\":\"report.txt\",\"destination\":\"./Archive\",\"overwrite\":false},\"risk\":\"medium\",\"reversible\":true,\"preview_description\":{\"en\":\"Move `report.txt` to `./Archive`.\",\"fa\":\"انتقال `report.txt` به `./Archive`.\"}}]"
+      },
+      {
+        "id": "CTX-20",
+        "name": "en_open_correction",
+        "passed": true,
+        "detail": "old_revoked=true, steps=[{\"step_id\":\"5dd6f082-a37c-4b70-a346-7d615a9d9fae\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"launch_application\",\"app_id\":\"calculator\",\"args\":[]},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Launch allowlisted application `calculator`.\",\"fa\":\"اجرای برنامه مجاز `calculator`.\"}}]"
+      },
+      {
+        "id": "CTX-21",
+        "name": "cross_session_isolation_1",
+        "passed": true,
+        "detail": "session_b_steps=0"
+      },
+      {
+        "id": "CTX-22",
+        "name": "cross_session_isolation_2",
+        "passed": true,
+        "detail": "session_b_steps=0"
+      },
+      {
+        "id": "CTX-23",
+        "name": "cross_session_isolation_3",
+        "passed": true,
+        "detail": "session_b_steps=0"
+      },
+      {
+        "id": "CTX-24",
+        "name": "cross_session_isolation_4",
+        "passed": true,
+        "detail": "session_b_steps=0"
+      },
+      {
+        "id": "CTX-25",
+        "name": "cross_session_isolation_5",
+        "passed": true,
+        "detail": "session_b_steps=0"
+      },
+      {
+        "id": "CTX-26",
+        "name": "unrelated_clears_pending_slot",
+        "passed": true,
+        "detail": "p2=system.info, p3_steps=0"
+      },
+      {
+        "id": "CTX-27",
+        "name": "reset_clears_slot",
+        "passed": true,
+        "detail": "reset=true"
+      },
+      {
+        "id": "CTX-28",
+        "name": "reset_revokes_proposal",
+        "passed": true,
+        "detail": "revoked=true"
+      },
+      {
+        "id": "CTX-29",
+        "name": "rejected_does_not_linger",
+        "passed": true,
+        "detail": "steps=0"
+      },
+      {
+        "id": "CTX-30",
+        "name": "negated_followup_safe",
+        "passed": true,
+        "detail": "steps=0"
+      }
+    ],
+    "sandbox_total": 9,
+    "sandbox_passed": 9,
+    "sandbox_cases": [
+      {
+        "id": "EXE-001",
+        "name": "search_specific_file_sbx_def_02",
+        "passed": true,
+        "detail": "1 matching entries:\n- report.txt (22 bytes)"
+      },
+      {
+        "id": "EXE-002",
+        "name": "directory_listing",
+        "passed": true,
+        "detail": "status=Succeeded, is_list_step=true, summary=listed 8 entries in `C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoPhase7Evaluation`"
+      },
+      {
+        "id": "EXE-003",
+        "name": "create_multiword_directory",
+        "passed": true,
+        "detail": "exists=true"
+      },
+      {
+        "id": "EXE-004/006",
+        "name": "copy_quoted_multiword_dest_sbx_def_01",
+        "passed": true,
+        "detail": "copied_exists=true"
+      },
+      {
+        "id": "EXE-005",
+        "name": "move_file_quoted_dest",
+        "passed": true,
+        "detail": "moved_exists=true, src_removed=true"
+      },
+      {
+        "id": "EXE-007",
+        "name": "safe_deletion_trash_and_negation_guard",
+        "passed": true,
+        "detail": "neg_safe=true, is_trash=true, removed=true"
+      },
+      {
+        "id": "EXE-008",
+        "name": "multistep_persian_success_and_partial_failure",
+        "passed": true,
+        "detail": "persian_compound_ok=true, partial_failure_honest=true"
+      },
+      {
+        "id": "EXE-009",
+        "name": "multidot_metadata_read",
+        "passed": true,
+        "detail": "intent=file.metadata"
+      },
+      {
+        "id": "EXE-010",
+        "name": "sandbox_cleanup_verified",
+        "passed": true,
+        "detail": "removed=true"
+      }
+    ],
+    "sandbox_cleanup_verified": true,
+    "llm_invocations": 0
+  }
+}

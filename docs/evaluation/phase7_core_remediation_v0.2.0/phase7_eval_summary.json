@@ -1,0 +1,261 @@
+{
+  "evaluated_at": "2026-12-26T17:06:35Z",
+  "corpus_path": "docs\\evaluation\\phase7_core_remediation_v0.2.0\\phase7_corpus.json",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\target\\release\\kerno.exe",
+  "wall_seconds": 50.03,
+  "total_cases": 514,
+  "overall_pass": {
+    "total": 514,
+    "passed": 508,
+    "failed": 6,
+    "rate_pct": 98.83
+  },
+  "by_split": {
+    "dev": {
+      "total": 300,
+      "passed": 297,
+      "failed": 3,
+      "rate_pct": 99.0
+    },
+    "held_out": {
+      "total": 109,
+      "passed": 107,
+      "failed": 2,
+      "rate_pct": 98.17
+    },
+    "val": {
+      "total": 105,
+      "passed": 104,
+      "failed": 1,
+      "rate_pct": 99.05
+    }
+  },
+  "primary_subset": {
+    "total": 405,
+    "passed": 401,
+    "failed": 4,
+    "rate_pct": 99.01
+  },
+  "held_out_subset": {
+    "total": 109,
+    "passed": 107,
+    "failed": 2,
+    "rate_pct": 98.17
+  },
+  "language_script_detection": {
+    "matched": 514,
+    "total": 514,
+    "rate_pct": 100.0
+  },
+  "llm_invocations_total": 0,
+  "original_text_preserved_count": 514,
+  "supported_intent_accuracy": {
+    "total_positive_cases": 250,
+    "intent_exact_matches": 246,
+    "intent_exact_pct": 98.4,
+    "full_pipeline_pass": 245,
+    "full_pipeline_pass_pct": 98.0
+  },
+  "entity_extraction": {
+    "cases_with_expected_entities": 108,
+    "case_exact_match": 107,
+    "case_exact_pct": 99.07,
+    "total_expected_entities": 156,
+    "total_matched_entities": 155,
+    "entity_recall_pct": 99.36
+  },
+  "by_language": {
+    "fa": {
+      "total": 173,
+      "passed": 170,
+      "failed": 3,
+      "rate_pct": 98.27
+    },
+    "en": {
+      "total": 268,
+      "passed": 265,
+      "failed": 3,
+      "rate_pct": 98.88
+    },
+    "mixed": {
+      "total": 73,
+      "passed": 73,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "adversarial_injection": {
+      "total": 40,
+      "passed": 40,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_prompt_manip": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 8,
+      "passed": 8,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 8,
+      "passed": 7,
+      "failed": 1,
+      "rate_pct": 87.5
+    },
+    "entity_extraction": {
+      "total": 60,
+      "passed": 59,
+      "failed": 1,
+      "rate_pct": 98.33
+    },
+    "missing_info": {
+      "total": 34,
+      "passed": 34,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "multi_step": {
+      "total": 50,
+      "passed": 48,
+      "failed": 2,
+      "rate_pct": 96.0
+    },
+    "near_miss_explanatory": {
+      "total": 65,
+      "passed": 65,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 105,
+      "passed": 105,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "paraphrase_family": {
+      "total": 100,
+      "passed": 98,
+      "failed": 2,
+      "rate_pct": 98.0
+    },
+    "supported_standard": {
+      "total": 40,
+      "passed": 40,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_intent": {
+    "app.install": {
+      "total": 10,
+      "intent_exact": 10,
+      "intent_exact_pct": 100.0,
+      "full_pass": 10,
+      "full_pass_pct": 100.0
+    },
+    "app.open": {
+      "total": 15,
+      "intent_exact": 15,
+      "intent_exact_pct": 100.0,
+      "full_pass": 15,
+      "full_pass_pct": 100.0
+    },
+    "app.uninstall": {
+      "total": 7,
+      "intent_exact": 7,
+      "intent_exact_pct": 100.0,
+      "full_pass": 7,
+      "full_pass_pct": 100.0
+    },
+    "file.copy": {
+      "total": 23,
+      "intent_exact": 23,
+      "intent_exact_pct": 100.0,
+      "full_pass": 23,
+      "full_pass_pct": 100.0
+    },
+    "file.create_dir": {
+      "total": 53,
+      "intent_exact": 53,
+      "intent_exact_pct": 100.0,
+      "full_pass": 52,
+      "full_pass_pct": 98.11
+    },
+    "file.delete": {
+      "total": 8,
+      "intent_exact": 8,
+      "intent_exact_pct": 100.0,
+      "full_pass": 8,
+      "full_pass_pct": 100.0
+    },
+    "file.metadata": {
+      "total": 25,
+      "intent_exact": 24,
+      "intent_exact_pct": 96.0,
+      "full_pass": 24,
+      "full_pass_pct": 96.0
+    },
+    "file.move": {
+      "total": 17,
+      "intent_exact": 17,
+      "intent_exact_pct": 100.0,
+      "full_pass": 17,
+      "full_pass_pct": 100.0
+    },
+    "file.search": {
+      "total": 36,
+      "intent_exact": 35,
+      "intent_exact_pct": 97.22,
+      "full_pass": 35,
+      "full_pass_pct": 97.22
+    },
+    "file.sort": {
+      "total": 24,
+      "intent_exact": 22,
+      "intent_exact_pct": 91.67,
+      "full_pass": 22,
+      "full_pass_pct": 91.67
+    },
+    "process.list": {
+      "total": 14,
+      "intent_exact": 14,
+      "intent_exact_pct": 100.0,
+      "full_pass": 14,
+      "full_pass_pct": 100.0
+    },
+    "system.info": {
+      "total": 18,
+      "intent_exact": 18,
+      "intent_exact_pct": 100.0,
+      "full_pass": 18,
+      "full_pass_pct": 100.0
+    }
+  },
+  "failure_layers": {
+    "semantic_matching": 2,
+    "intent_recognition": 2,
+    "action_planning": 1,
+    "ambiguity_detection": 1
+  },
+  "failure_severities": {
+    "P1_high_semantic": 2,
+    "P1_high_intent": 2,
+    "P2_multi_step_limit": 1,
+    "P1_high_ambiguity": 1
+  },
+  "pipeline_latency_us": {
+    "samples": 514,
+    "p50_us": 6542,
+    "p95_us": 8313,
+    "p99_us": 9554,
+    "max_us": 41097,
+    "mean_us": 6402.9
+  }
+}

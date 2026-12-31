@@ -1,0 +1,32 @@
+[
+  {
+    "staged": "release/cli/windows-x86_64/kerno.exe",
+    "rebuilt": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoPhase79VerifyTarget\\release\\kerno.exe",
+    "size_a": 6412288,
+    "size_b": 6412288,
+    "same_size": true,
+    "diff_byte_count": 5,
+    "first_20_offsets": [
+      136,
+      137,
+      138,
+      216,
+      217
+    ]
+  },
+  {
+    "staged": "release/windows/kerno-desktop.exe",
+    "rebuilt": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoPhase79VerifyTarget\\release\\kerno-desktop.exe",
+    "size_a": 10220032,
+    "size_b": 10220032,
+    "same_size": true,
+    "diff_byte_count": 5,
+    "first_20_offsets": [
+      136,
+      137,
+      138,
+      216,
+      217
+    ]
+  }
+]

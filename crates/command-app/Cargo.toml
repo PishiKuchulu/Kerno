@@ -1,0 +1,81 @@
+[package]
+name = "command-app"
+description = "Shared Application API and composition root uniting all Kerno domain crates for CLI and Desktop GUI."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[[test]]
+name = "integration_pipeline_contracts"
+path = "../../tests/integration/pipeline_contracts.rs"
+
+[[test]]
+name = "intelligence_evaluation"
+path = "../../tests/integration/intelligence_evaluation.rs"
+
+[[test]]
+name = "stage5_e2e_release"
+path = "../../tests/integration/stage5_e2e_release.rs"
+
+[[test]]
+name = "phase6_core_edition"
+path = "../../tests/integration/phase6_core_edition.rs"
+
+[[test]]
+name = "phase7_intelligence_remediation"
+path = "../../tests/integration/phase7_intelligence_remediation.rs"
+
+[[test]]
+name = "phase7_5_security_hardening"
+path = "../../tests/integration/phase7_5_security_hardening.rs"
+
+[[test]]
+name = "phase7_6_residual_verification"
+path = "../../tests/integration/phase7_6_residual_verification.rs"
+
+[[test]]
+name = "phase7_7_intelligence_remediation"
+path = "../../tests/integration/phase7_7_intelligence_remediation.rs"
+
+[[test]]
+name = "phase7_8_residual_closeout"
+path = "../../tests/integration/phase7_8_residual_closeout.rs"
+
+[[test]]
+name = "security_invariants"
+path = "../../tests/security/security_invariants.rs"
+
+[[test]]
+name = "execution_security"
+path = "../../tests/security/execution_security.rs"
+
+[[test]]
+name = "cross_platform_abstraction"
+path = "../../tests/cross-platform/platform_abstraction.rs"
+
+[dependencies]
+chrono.workspace = true
+command-config.workspace = true
+command-core.workspace = true
+command-executor.workspace = true
+command-i18n.workspace = true
+command-llm.workspace = true
+command-nlp.workspace = true
+command-planner.workspace = true
+command-platform.workspace = true
+command-security.workspace = true
+command-semantic.workspace = true
+command-storage.workspace = true
+hex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

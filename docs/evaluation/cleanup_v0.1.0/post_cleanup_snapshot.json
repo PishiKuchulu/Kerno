@@ -1,0 +1,823 @@
+{
+  "timestamp": "2026-12-27T17:28:22.285814+00:00",
+  "post_cleanup_excluding_cleanup_dir": {
+    "total_bytes": 432472999,
+    "total_gib": 0.4028,
+    "total_files": 9526,
+    "top_level": [
+      {
+        "name": "target",
+        "bytes": 266058409,
+        "gib": 0.2478,
+        "files": 22
+      },
+      {
+        "name": "apps",
+        "bytes": 124530669,
+        "gib": 0.116,
+        "files": 9062
+      },
+      {
+        "name": "docs",
+        "bytes": 22023728,
+        "gib": 0.0205,
+        "files": 327
+      },
+      {
+        "name": "release",
+        "bytes": 17004743,
+        "gib": 0.0158,
+        "files": 10
+      },
+      {
+        "name": "crates",
+        "bytes": 1966623,
+        "gib": 0.0018,
+        "files": 68
+      },
+      {
+        "name": "PFP_GENERATOR_V5_8_0.zip",
+        "bytes": 475487,
+        "gib": 0.0004,
+        "files": 1
+      },
+      {
+        "name": "tests",
+        "bytes": 180756,
+        "gib": 0.0002,
+        "files": 12
+      },
+      {
+        "name": "Cargo.lock",
+        "bytes": 122154,
+        "gib": 0.0001,
+        "files": 1
+      },
+      {
+        "name": "data",
+        "bytes": 90171,
+        "gib": 0.0001,
+        "files": 12
+      },
+      {
+        "name": "README.md",
+        "bytes": 5697,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "name": "models",
+        "bytes": 4560,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "name": ".github",
+        "bytes": 4363,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "name": "Cargo.toml",
+        "bytes": 2240,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "name": "scripts",
+        "bytes": 1667,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "name": "LICENSE",
+        "bytes": 1077,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "name": ".gitignore",
+        "bytes": 589,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "name": "rust-toolchain.toml",
+        "bytes": 66,
+        "gib": 0.0,
+        "files": 1
+      }
+    ],
+    "depth2": [
+      {
+        "path": "target/debug",
+        "bytes": 266058409,
+        "gib": 0.2478,
+        "files": 22
+      },
+      {
+        "path": "apps/command-desktop",
+        "bytes": 124498781,
+        "gib": 0.1159,
+        "files": 9059
+      },
+      {
+        "path": "docs/evaluation",
+        "bytes": 21851584,
+        "gib": 0.0204,
+        "files": 299
+      },
+      {
+        "path": "release/windows",
+        "bytes": 10380912,
+        "gib": 0.0097,
+        "files": 2
+      },
+      {
+        "path": "release/cli",
+        "bytes": 6412288,
+        "gib": 0.006,
+        "files": 1
+      },
+      {
+        "path": "crates/command-app",
+        "bytes": 1055529,
+        "gib": 0.001,
+        "files": 8
+      },
+      {
+        "path": "crates/command-nlp",
+        "bytes": 221103,
+        "gib": 0.0002,
+        "files": 8
+      },
+      {
+        "path": "release/SBOM",
+        "bytes": 163930,
+        "gib": 0.0002,
+        "files": 1
+      },
+      {
+        "path": "crates/command-planner",
+        "bytes": 140848,
+        "gib": 0.0001,
+        "files": 5
+      },
+      {
+        "path": "tests/integration",
+        "bytes": 129778,
+        "gib": 0.0001,
+        "files": 9
+      },
+      {
+        "path": "crates/command-platform",
+        "bytes": 106054,
+        "gib": 0.0001,
+        "files": 11
+      },
+      {
+        "path": "crates/command-core",
+        "bytes": 99775,
+        "gib": 0.0001,
+        "files": 11
+      },
+      {
+        "path": "crates/command-executor",
+        "bytes": 88268,
+        "gib": 0.0001,
+        "files": 5
+      },
+      {
+        "path": "crates/command-security",
+        "bytes": 85269,
+        "gib": 0.0001,
+        "files": 5
+      },
+      {
+        "path": "crates/command-llm",
+        "bytes": 71370,
+        "gib": 0.0001,
+        "files": 6
+      },
+      {
+        "path": "tests/security",
+        "bytes": 49429,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "release/LICENSES",
+        "bytes": 37620,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": "data/intents",
+        "bytes": 37411,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "docs/ADR",
+        "bytes": 36132,
+        "gib": 0.0,
+        "files": 12
+      },
+      {
+        "path": "apps/command-cli",
+        "bytes": 31888,
+        "gib": 0.0,
+        "files": 3
+      },
+      {
+        "path": "crates/command-semantic",
+        "bytes": 30400,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "crates/command-i18n",
+        "bytes": 29713,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "data/evaluation",
+        "bytes": 25024,
+        "gib": 0.0,
+        "files": 3
+      },
+      {
+        "path": "crates/command-storage",
+        "bytes": 23581,
+        "gib": 0.0,
+        "files": 3
+      },
+      {
+        "path": "crates/command-config",
+        "bytes": 14713,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "data/schemas",
+        "bytes": 9641,
+        "gib": 0.0,
+        "files": 3
+      },
+      {
+        "path": "data/security",
+        "bytes": 9244,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": "data/synonyms",
+        "bytes": 7230,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": "release/model-installation",
+        "bytes": 4759,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": ".github/workflows",
+        "bytes": 4363,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "models/manifest",
+        "bytes": 3056,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": "data/locales",
+        "bytes": 1621,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "tests/cross-platform",
+        "bytes": 1549,
+        "gib": 0.0,
+        "files": 1
+      }
+    ],
+    "target_depth3": [
+      {
+        "path": "target/debug/build",
+        "bytes": 266058409,
+        "gib": 0.2478
+      }
+    ],
+    "largest_100_files": [
+      {
+        "bytes": 47135344,
+        "mib": 44.95,
+        "path": "target/debug/build/tauri-macros/56b2105f7fe23aaa/out/tauri_macros-56b2105f7fe23aaa.dll"
+      },
+      {
+        "bytes": 13006219,
+        "mib": 12.4,
+        "path": "target/debug/build/serde_with_macros/caecab0b83e80c94/out/serde_with_macros-caecab0b83e80c94.dll"
+      },
+      {
+        "bytes": 12431508,
+        "mib": 11.86,
+        "path": "target/debug/build/darling_macro/29d4646e5a2bc157/out/darling_macro-29d4646e5a2bc157.dll"
+      },
+      {
+        "bytes": 11391570,
+        "mib": 10.86,
+        "path": "target/debug/build/zerofrom-derive/0976984891d11a74/out/zerofrom_derive-0976984891d11a74.dll"
+      },
+      {
+        "bytes": 11331852,
+        "mib": 10.81,
+        "path": "target/debug/build/serde_derive/d995048f7d48e3e3/out/serde_derive-d995048f7d48e3e3.dll"
+      },
+      {
+        "bytes": 11042898,
+        "mib": 10.53,
+        "path": "target/debug/build/strum_macros/d5c6efc4cee7757b/out/strum_macros-d5c6efc4cee7757b.dll"
+      },
+      {
+        "bytes": 11000715,
+        "mib": 10.49,
+        "path": "target/debug/build/yoke-derive/a6a37ed2007e32af/out/yoke_derive-a6a37ed2007e32af.dll"
+      },
+      {
+        "bytes": 10997282,
+        "mib": 10.49,
+        "path": "target/debug/build/schemars_derive/4f0ca76677682129/out/schemars_derive-4f0ca76677682129.dll"
+      },
+      {
+        "bytes": 10729622,
+        "mib": 10.23,
+        "path": "target/debug/build/clap_derive/b9741f73635ade0d/out/clap_derive-b9741f73635ade0d.dll"
+      },
+      {
+        "bytes": 10617344,
+        "mib": 10.13,
+        "path": "apps/command-desktop/node_modules/@esbuild/win32-x64/esbuild.exe"
+      },
+      {
+        "bytes": 10454490,
+        "mib": 9.97,
+        "path": "target/debug/build/thiserror-impl/0fb8e3cfd1309cad/out/thiserror_impl-0fb8e3cfd1309cad.dll"
+      },
+      {
+        "bytes": 10220032,
+        "mib": 9.75,
+        "path": "release/windows/kerno-desktop.exe"
+      },
+      {
+        "bytes": 10161721,
+        "mib": 9.69,
+        "path": "target/debug/build/derive_more-impl/5dfba08e34237232/out/derive_more_impl-5dfba08e34237232.dll"
+      },
+      {
+        "bytes": 10148300,
+        "mib": 9.68,
+        "path": "target/debug/build/phf_macros/1ab515ae160cd036/out/phf_macros-1ab515ae160cd036.dll"
+      },
+      {
+        "bytes": 10143720,
+        "mib": 9.67,
+        "path": "target/debug/build/zerovec-derive/cdda21b2b1b1153c/out/zerovec_derive-cdda21b2b1b1153c.dll"
+      },
+      {
+        "bytes": 10098617,
+        "mib": 9.63,
+        "path": "target/debug/build/displaydoc/7e7d87a37737cb32/out/displaydoc-7e7d87a37737cb32.dll"
+      },
+      {
+        "bytes": 9968525,
+        "mib": 9.51,
+        "path": "target/debug/build/windows-interface/e35d10659b098e14/out/windows_interface-e35d10659b098e14.dll"
+      },
+      {
+        "bytes": 9877678,
+        "mib": 9.42,
+        "path": "target/debug/build/windows-implement/3971b859b81c68a5/out/windows_implement-3971b859b81c68a5.dll"
+      },
+      {
+        "bytes": 9796151,
+        "mib": 9.34,
+        "path": "target/debug/build/serde_repr/f19e2efbda08d86d/out/serde_repr-f19e2efbda08d86d.dll"
+      },
+      {
+        "bytes": 9789479,
+        "mib": 9.34,
+        "path": "target/debug/build/ref-cast-impl/1e146b92df55df48/out/ref_cast_impl-1e146b92df55df48.dll"
+      },
+      {
+        "bytes": 9764058,
+        "mib": 9.31,
+        "path": "target/debug/build/webview2-com-macros/c249c791f0f8ab42/out/webview2_com_macros-c249c791f0f8ab42.dll"
+      },
+      {
+        "bytes": 9749541,
+        "mib": 9.3,
+        "path": "target/debug/build/cssparser-macros/7466107a12f4173d/out/cssparser_macros-7466107a12f4173d.dll"
+      },
+      {
+        "bytes": 9727438,
+        "mib": 9.28,
+        "path": "target/debug/build/serialize-to-javascript-impl/9f83bbd0f4a1d788/out/serialize_to_javascript_impl-9f83bbd0f4a1d788.dll"
+      },
+      {
+        "bytes": 9112572,
+        "mib": 8.69,
+        "path": "apps/command-desktop/node_modules/typescript/lib/typescript.js"
+      },
+      {
+        "bytes": 7311681,
+        "mib": 6.97,
+        "path": "target/debug/build/time-macros/9c62665407abd9b8/out/time_macros-9c62665407abd9b8.dll"
+      },
+      {
+        "bytes": 6412288,
+        "mib": 6.12,
+        "path": "release/cli/windows-x86_64/kerno.exe"
+      },
+      {
+        "bytes": 6213092,
+        "mib": 5.93,
+        "path": "apps/command-desktop/node_modules/typescript/lib/_tsc.js"
+      },
+      {
+        "bytes": 5034724,
+        "mib": 4.8,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/umd/lucide-react.js.map"
+      },
+      {
+        "bytes": 4930920,
+        "mib": 4.7,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/cjs/lucide-react.js.map"
+      },
+      {
+        "bytes": 4075433,
+        "mib": 3.89,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/umd/lucide-react.min.js.map"
+      },
+      {
+        "bytes": 2818048,
+        "mib": 2.69,
+        "path": "apps/command-desktop/node_modules/@rollup/rollup-win32-x64-msvc/rollup.win32-x64-msvc.node"
+      },
+      {
+        "bytes": 2173952,
+        "mib": 2.07,
+        "path": "apps/command-desktop/node_modules/@rollup/rollup-win32-x64-gnu/rollup.win32-x64-gnu.node"
+      },
+      {
+        "bytes": 2099140,
+        "mib": 2.0,
+        "path": "apps/command-desktop/node_modules/lucide-react/dynamic.d.ts"
+      },
+      {
+        "bytes": 2097934,
+        "mib": 2.0,
+        "path": "apps/command-desktop/node_modules/lucide-react/dynamicIconImports.d.ts"
+      },
+      {
+        "bytes": 2024053,
+        "mib": 1.93,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/lucide-react.d.ts"
+      },
+      {
+        "bytes": 1944024,
+        "mib": 1.85,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/lucide-react.prefixed.d.ts"
+      },
+      {
+        "bytes": 1940426,
+        "mib": 1.85,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/lucide-react.suffixed.d.ts"
+      },
+      {
+        "bytes": 1874901,
+        "mib": 1.79,
+        "path": "apps/command-desktop/node_modules/typescript/lib/lib.dom.d.ts"
+      },
+      {
+        "bytes": 1510673,
+        "mib": 1.44,
+        "path": "apps/command-desktop/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js"
+      },
+      {
+        "bytes": 1504144,
+        "mib": 1.43,
+        "path": "apps/command-desktop/node_modules/@babel/parser/lib/index.js.map"
+      },
+      {
+        "bytes": 1199917,
+        "mib": 1.14,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-profiling.development.js"
+      },
+      {
+        "bytes": 1182785,
+        "mib": 1.13,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-client.development.js"
+      },
+      {
+        "bytes": 1052302,
+        "mib": 1.0,
+        "path": "apps/command-desktop/node_modules/rollup/dist/es/shared/node-entry.js"
+      },
+      {
+        "bytes": 1050647,
+        "mib": 1.0,
+        "path": "apps/command-desktop/node_modules/rollup/dist/shared/rollup.js"
+      },
+      {
+        "bytes": 961799,
+        "mib": 0.92,
+        "path": "apps/command-desktop/node_modules/csstype/index.d.ts"
+      },
+      {
+        "bytes": 890406,
+        "mib": 0.85,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/umd/lucide-react.js"
+      },
+      {
+        "bytes": 871235,
+        "mib": 0.83,
+        "path": "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/phase7_514_raw.json"
+      },
+      {
+        "bytes": 871176,
+        "mib": 0.83,
+        "path": "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/phase7_raw.json"
+      },
+      {
+        "bytes": 871081,
+        "mib": 0.83,
+        "path": "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/phase7_514_raw.json"
+      },
+      {
+        "bytes": 869231,
+        "mib": 0.83,
+        "path": "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase7_514_raw.json"
+      },
+      {
+        "bytes": 869157,
+        "mib": 0.83,
+        "path": "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/phase7_514_raw.json"
+      },
+      {
+        "bytes": 846044,
+        "mib": 0.81,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/cjs/lucide-react.js"
+      },
+      {
+        "bytes": 836969,
+        "mib": 0.8,
+        "path": "apps/command-desktop/node_modules/@testing-library/dom/dist/@testing-library/dom.umd.js.map"
+      },
+      {
+        "bytes": 699916,
+        "mib": 0.67,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-profiling.profiling.js"
+      },
+      {
+        "bytes": 689263,
+        "mib": 0.66,
+        "path": "apps/command-desktop/node_modules/@asamuzakjp/css-color/dist/browser/css-color.min.js.map"
+      },
+      {
+        "bytes": 666018,
+        "mib": 0.64,
+        "path": "apps/command-desktop/node_modules/@babel/types/lib/index.d.ts"
+      },
+      {
+        "bytes": 638224,
+        "mib": 0.61,
+        "path": "crates/command-app/%SystemDrive%/ProgramData/Microsoft/Windows/Caches/{DDF571F2-BE98-426D-8288-1A9A39C3FDA2}.2.ver0x0000000000000001.db"
+      },
+      {
+        "bytes": 631205,
+        "mib": 0.6,
+        "path": "docs/evaluation/phase7_core_remediation_v0.2.0/phase7_eval_results.json"
+      },
+      {
+        "bytes": 625168,
+        "mib": 0.6,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-client.production.js"
+      },
+      {
+        "bytes": 609557,
+        "mib": 0.58,
+        "path": "apps/command-desktop/node_modules/typescript/lib/lib.webworker.d.ts"
+      },
+      {
+        "bytes": 605431,
+        "mib": 0.58,
+        "path": "apps/command-desktop/node_modules/@testing-library/dom/dist/@testing-library/dom.umd.min.js.map"
+      },
+      {
+        "bytes": 598094,
+        "mib": 0.57,
+        "path": "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/challenge_raw.json"
+      },
+      {
+        "bytes": 598051,
+        "mib": 0.57,
+        "path": "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_challenge_333_raw.json"
+      },
+      {
+        "bytes": 597764,
+        "mib": 0.57,
+        "path": "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_challenge_333_raw.json"
+      },
+      {
+        "bytes": 597681,
+        "mib": 0.57,
+        "path": "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_challenge_333_raw.json"
+      },
+      {
+        "bytes": 597552,
+        "mib": 0.57,
+        "path": "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_challenge_333_raw.json"
+      },
+      {
+        "bytes": 591707,
+        "mib": 0.56,
+        "path": "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/phase6_raw.json"
+      },
+      {
+        "bytes": 591406,
+        "mib": 0.56,
+        "path": "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/phase6_344_raw.json"
+      },
+      {
+        "bytes": 591294,
+        "mib": 0.56,
+        "path": "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/phase6_344_raw.json"
+      },
+      {
+        "bytes": 590867,
+        "mib": 0.56,
+        "path": "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase6_344_raw.json"
+      },
+      {
+        "bytes": 590848,
+        "mib": 0.56,
+        "path": "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/phase6_344_raw.json"
+      },
+      {
+        "bytes": 588085,
+        "mib": 0.56,
+        "path": "apps/command-desktop/node_modules/typescript/lib/typescript.d.ts"
+      },
+      {
+        "bytes": 536957,
+        "mib": 0.51,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/umd/lucide-react.min.js"
+      },
+      {
+        "bytes": 532754,
+        "mib": 0.51,
+        "path": "apps/command-desktop/node_modules/@babel/parser/lib/index.js"
+      },
+      {
+        "bytes": 475487,
+        "mib": 0.45,
+        "path": "PFP_GENERATOR_V5_8_0.zip"
+      },
+      {
+        "bytes": 459055,
+        "mib": 0.44,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-server.node.development.js"
+      },
+      {
+        "bytes": 453165,
+        "mib": 0.43,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-server.edge.development.js"
+      },
+      {
+        "bytes": 452378,
+        "mib": 0.43,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-server.browser.development.js"
+      },
+      {
+        "bytes": 443587,
+        "mib": 0.42,
+        "path": "apps/command-desktop/node_modules/typescript/lib/ru/diagnosticMessages.generated.json"
+      },
+      {
+        "bytes": 443275,
+        "mib": 0.42,
+        "path": "docs/evaluation/phase7_core_remediation_v0.2.0/baseline_repro_results.json"
+      },
+      {
+        "bytes": 435726,
+        "mib": 0.42,
+        "path": "docs/evaluation/phase7_core_remediation_v0.2.0/phase6_regression_results.json"
+      },
+      {
+        "bytes": 434616,
+        "mib": 0.41,
+        "path": "docs/evaluation/core_intelligence_v0.1.0/blackbox_results.json"
+      },
+      {
+        "bytes": 421786,
+        "mib": 0.4,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-server-legacy.browser.development.js"
+      },
+      {
+        "bytes": 421783,
+        "mib": 0.4,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js"
+      },
+      {
+        "bytes": 405247,
+        "mib": 0.39,
+        "path": "apps/command-desktop/node_modules/lucide-react/dist/esm/dynamicIconImports.js.map"
+      },
+      {
+        "bytes": 403893,
+        "mib": 0.39,
+        "path": "apps/command-desktop/node_modules/@testing-library/dom/dist/@testing-library/dom.umd.js"
+      },
+      {
+        "bytes": 399483,
+        "mib": 0.38,
+        "path": "apps/command-desktop/node_modules/react-dom/cjs/react-dom-server.bun.development.js"
+      },
+      {
+        "bytes": 398301,
+        "mib": 0.38,
+        "path": "apps/command-desktop/node_modules/tldts/dist/cjs/index.js.map"
+      },
+      {
+        "bytes": 383697,
+        "mib": 0.37,
+        "path": "apps/command-desktop/node_modules/tldts/dist/index.esm.min.js.map"
+      },
+      {
+        "bytes": 383588,
+        "mib": 0.37,
+        "path": "apps/command-desktop/node_modules/tldts/dist/index.umd.min.js.map"
+      },
+      {
+        "bytes": 383587,
+        "mib": 0.37,
+        "path": "apps/command-desktop/node_modules/tldts/dist/index.cjs.min.js.map"
+      },
+      {
+        "bytes": 381398,
+        "mib": 0.36,
+        "path": "apps/command-desktop/node_modules/typescript/lib/ja/diagnosticMessages.generated.json"
+      },
+      {
+        "bytes": 370907,
+        "mib": 0.35,
+        "path": "apps/command-desktop/node_modules/csstype/index.js.flow"
+      },
+      {
+        "bytes": 346139,
+        "mib": 0.33,
+        "path": "apps/command-desktop/node_modules/typescript/lib/ko/diagnosticMessages.generated.json"
+      },
+      {
+        "bytes": 346016,
+        "mib": 0.33,
+        "path": "apps/command-desktop/node_modules/typescript/lib/fr/diagnosticMessages.generated.json"
+      },
+      {
+        "bytes": 344426,
+        "mib": 0.33,
+        "path": "apps/command-desktop/node_modules/typescript/lib/de/diagnosticMessages.generated.json"
+      },
+      {
+        "bytes": 342111,
+        "mib": 0.33,
+        "path": "apps/command-desktop/node_modules/typescript/lib/pl/diagnosticMessages.generated.json"
+      },
+      {
+        "bytes": 340054,
+        "mib": 0.32,
+        "path": "apps/command-desktop/node_modules/typescript/lib/es/diagnosticMessages.generated.json"
+      },
+      {
+        "bytes": 339628,
+        "mib": 0.32,
+        "path": "apps/command-desktop/node_modules/vitest/dist/chunks/cli-api.DVe0nWUx.js"
+      },
+      {
+        "bytes": 339559,
+        "mib": 0.32,
+        "path": "apps/command-desktop/node_modules/vite/dist/node/chunks/dep-CvfTChi5.js"
+      }
+    ]
+  },
+  "total_bytes_recovered": 33313375756,
+  "total_gib_recovered": 31.0255
+}

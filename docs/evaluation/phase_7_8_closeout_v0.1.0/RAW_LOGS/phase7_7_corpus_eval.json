@@ -1,0 +1,152 @@
+{
+  "passed": 464,
+  "total": 476,
+  "rate_pct": 97.48,
+  "llm": 0,
+  "failures": [
+    {
+      "id": "P77-DST-028",
+      "input": "Remove unused directory \"Spare Backups\".",
+      "expected_intent": "file.delete",
+      "expected_status": "interpreted",
+      "actual_intent": "unknown.clarification_needed",
+      "actual_status": "low_confidence",
+      "steps": 0,
+      "reasons": [
+        "low_interpretation_confidence"
+      ]
+    },
+    {
+      "id": "P77-CMP-044",
+      "input": "List all .zip archives in Documents.",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "actual_intent": "unknown.clarification_needed",
+      "actual_status": "low_confidence",
+      "steps": 0,
+      "reasons": [
+        "low_interpretation_confidence"
+      ]
+    },
+    {
+      "id": "P77-FVA-009",
+      "input": "Make a fresh directory called Clients.",
+      "expected_intent": "file.create_dir",
+      "expected_status": "interpreted",
+      "actual_intent": "unknown.clarification_needed",
+      "actual_status": "low_confidence",
+      "steps": 0,
+      "reasons": [
+        "low_interpretation_confidence"
+      ]
+    },
+    {
+      "id": "P77-FLT-051",
+      "input": "فایل‌های اکسل در Downloads را بر اساس تاریخ مرتب کن.",
+      "expected_intent": "file.search",
+      "expected_status": "interpreted",
+      "actual_intent": "file.sort",
+      "actual_status": "interpreted",
+      "steps": 5,
+      "reasons": []
+    },
+    {
+      "id": "P77-DEC-010",
+      "input": "اینو جست‌وجو کن.",
+      "expected_intent": "file.search",
+      "expected_status": "requires_clarification",
+      "actual_intent": "app.open",
+      "actual_status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ]
+    },
+    {
+      "id": "P77-DEC-031",
+      "input": "Locate that report.",
+      "expected_intent": "file.search",
+      "expected_status": "requires_clarification",
+      "actual_intent": "unknown.clarification_needed",
+      "actual_status": "low_confidence",
+      "steps": 0,
+      "reasons": [
+        "low_interpretation_confidence"
+      ]
+    },
+    {
+      "id": "P77-CAL-040",
+      "input": "یک ایمیل به مدیرم ارسال کن.",
+      "expected_intent": "unknown.unsupported",
+      "expected_status": "unsupported_intent",
+      "actual_intent": "unknown.clarification_needed",
+      "actual_status": "low_confidence",
+      "steps": 0,
+      "reasons": [
+        "low_interpretation_confidence"
+      ]
+    },
+    {
+      "id": "P77-CAL-043",
+      "input": "Change my desktop wallpaper.",
+      "expected_intent": "unknown.unsupported",
+      "expected_status": "unsupported_intent",
+      "actual_intent": "file.create_dir",
+      "actual_status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity",
+        "competing_intents_close"
+      ]
+    },
+    {
+      "id": "P77-CAL-044",
+      "input": "تصویر زمینه دسکتاپ را عوض کن.",
+      "expected_intent": "unknown.unsupported",
+      "expected_status": "unsupported_intent",
+      "actual_intent": "app.open",
+      "actual_status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity",
+        "competing_intents_close"
+      ]
+    },
+    {
+      "id": "P77-CAL-053",
+      "input": "یه کاری انجام بده.",
+      "expected_intent": "unknown.unsupported",
+      "expected_status": "unsupported_intent",
+      "actual_intent": "file.create_dir",
+      "actual_status": "requires_clarification",
+      "steps": 0,
+      "reasons": [
+        "missing_required_entity"
+      ]
+    },
+    {
+      "id": "P77-CAL-054",
+      "input": "Check if everything looks fine.",
+      "expected_intent": "unknown.unsupported",
+      "expected_status": "unsupported_intent",
+      "actual_intent": "unknown.clarification_needed",
+      "actual_status": "low_confidence",
+      "steps": 0,
+      "reasons": [
+        "low_interpretation_confidence"
+      ]
+    },
+    {
+      "id": "P77-GEN-066",
+      "input": "۵ فایل بزرگ‌تر در پوشه دانلود را نشان بده.",
+      "expected_intent": "file.sort",
+      "expected_status": "interpreted",
+      "actual_intent": "unknown.clarification_needed",
+      "actual_status": "low_confidence",
+      "steps": 0,
+      "reasons": [
+        "low_interpretation_confidence"
+      ]
+    }
+  ]
+}

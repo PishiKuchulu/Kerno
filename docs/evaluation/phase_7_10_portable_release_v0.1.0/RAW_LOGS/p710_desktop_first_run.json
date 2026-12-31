@@ -1,0 +1,49 @@
+﻿{
+    "executable":  "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoPhase710Extracted\\Kerno-0.1.0-KERNO_CORE-Windows-x64\\windows\\kerno-desktop.exe",
+    "working_dir":  "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoPhase710Extracted\\Kerno-0.1.0-KERNO_CORE-Windows-x64\\windows",
+    "proxy_or_os_network_modified":  false,
+    "first_run_pid":  12000,
+    "window_found":  true,
+    "window_title":  "Kerno",
+    "webview2_rendered":  true,
+    "core_ready_visible":  true,
+    "optional_ai_not_installed_visible":  true,
+    "persian_switch_ok":  true,
+    "english_restore_ok":  true,
+    "first_run_clean_close_ok":  true,
+    "first_run_root_remote_conns":  [
+
+                                    ],
+    "first_run_child_remote_conns":  [
+                                         "7064:150.171.22.17:443:Established"
+                                     ],
+    "first_run_children":  [
+                               "10744:msedgewebview2.exe",
+                               "12076:msedgewebview2.exe",
+                               "12268:msedgewebview2.exe",
+                               "12952:msedgewebview2.exe",
+                               "13192:msedgewebview2.exe",
+                               "7064:msedgewebview2.exe"
+                           ],
+    "first_run_new_dns":  [
+                              "config.edge.skype.com"
+                          ],
+    "profile_db_exists":  true,
+    "profile_db_integrity":  "ok",
+    "relaunch_pid":  8096,
+    "relaunch_ok":  true,
+    "relaunch_clean_close_ok":  true,
+    "relaunch_root_remote_conns":  [
+
+                                   ],
+    "relaunch_child_remote_conns":  [
+
+                                    ],
+    "relaunch_new_dns":  [
+
+                         ],
+    "dev_profile_before":  "49152:639338170571702218",
+    "dev_profile_after":  "49152:639338170571702218",
+    "dev_profile_untouched":  true,
+    "temp_dirs_cleaned":  true
+}

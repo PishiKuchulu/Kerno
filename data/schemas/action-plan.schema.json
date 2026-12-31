@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://farman.local/schemas/action-plan/1.0.0",
+  "title": "FARMAN Typed Action Plan Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plan_id",
+    "request_id",
+    "detected_language",
+    "status",
+    "intent",
+    "confidence",
+    "target_entities",
+    "parameters",
+    "constraints",
+    "steps",
+    "overall_risk",
+    "missing_information",
+    "requires_clarification",
+    "clarification_prompt_key",
+    "human_summary",
+    "created_at"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^1\\.[0-9]+\\.[0-9]+$" },
+    "plan_id": { "type": "string", "minLength": 1 },
+    "request_id": { "type": "string", "minLength": 1 },
+    "detected_language": { "type": "string", "enum": ["en", "fa", "mixed", "unknown"] },
+    "status": {
+      "type": "string",
+      "enum": [
+        "interpreted",
+        "requires_clarification",
+        "unsupported_intent",
+        "low_confidence",
+        "invalid_proposed_plan",
+        "model_unavailable",
+        "processing_failure"
+      ]
+    },
+    "intent": {
+      "type": "object",
+      "required": ["id", "family", "category", "source_layer", "summary_key"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9._]+$" },
+        "family": { "type": "string" },
+        "category": { "type": "string" },
+        "source_layer": { "type": "string", "enum": ["fast_nlp", "semantic_engine", "local_llm"] },
+        "summary_key": { "type": "string" },
+        "matched_pattern": { "type": ["string", "null"] }
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "required": ["score", "intent_score", "entity_score", "language_score", "band", "source_layer", "rationale"],
+      "properties": {
+        "score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "intent_score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "entity_score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "language_score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "band": { "type": "string", "enum": ["ambiguous", "low", "medium", "high"] },
+        "source_layer": { "type": "string", "enum": ["fast_nlp", "semantic_engine", "local_llm"] },
+        "margin_to_second_best": { "type": ["number", "null"] },
+        "rationale": { "type": "string" }
+      }
+    },
+    "target_entities": { "type": "array" },
+    "parameters": { "type": "array" },
+    "constraints": { "type": "array" },
+    "missing_information": { "type": "array" },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["step_id", "order", "depends_on", "action", "risk", "reversible", "preview_description"],
+        "properties": {
+          "step_id": { "type": "string" },
+          "order": { "type": "integer", "minimum": 0 },
+          "depends_on": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "action": {
+            "type": "object",
+            "required": ["type"],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "resolve_known_directory",
+                  "list_directory",
+                  "search_files",
+                  "read_file_metadata",
+                  "collect_file_metadata",
+                  "sort_results",
+                  "present_results",
+                  "create_directory",
+                  "copy_path",
+                  "move_path",
+                  "trash_path",
+                  "delete_path_permanently",
+                  "launch_application",
+                  "install_package",
+                  "uninstall_package",
+                  "list_processes",
+                  "terminate_process",
+                  "query_system_info",
+                  "open_url"
+                ]
+              }
+            }
+          },
+          "risk": {
+            "type": "string",
+            "enum": ["read_only", "low", "medium", "high", "critical", "forbidden"]
+          },
+          "reversible": { "type": "boolean" },
+          "preview_description": {
+            "type": "object",
+            "required": ["en", "fa"],
+            "properties": {
+              "en": { "type": "string" },
+              "fa": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "overall_risk": {
+      "type": "string",
+      "enum": ["read_only", "low", "medium", "high", "critical", "forbidden"]
+    },
+    "requires_clarification": { "type": "boolean" },
+    "clarification_prompt_key": { "type": ["string", "null"] },
+    "human_summary": {
+      "type": "object",
+      "required": ["en", "fa"],
+      "properties": {
+        "en": { "type": "string" },
+        "fa": { "type": "string" }
+      }
+    },
+    "created_at": { "type": "string" }
+  }
+}

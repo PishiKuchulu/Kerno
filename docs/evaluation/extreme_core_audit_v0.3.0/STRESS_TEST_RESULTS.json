@@ -1,0 +1,1855 @@
+{
+  "run_id": "audit_v0.3.0_20261226T172208Z",
+  "generated_at": "2026-12-26T17:40:11Z",
+  "verdict": "CORE_AUDIT_CRITICAL_FAILURE",
+  "operating_configuration": "kerno_core",
+  "total_llm_invocations": 0,
+  "total_cli_evaluations": 1449,
+  "total_rust_stress_evaluations": 4434,
+  "preservation_verified": {
+    "phase6_10_files_unchanged": true,
+    "phase7_14_files_unchanged": true,
+    "v030_frozen_corpora_unchanged": true
+  },
+  "cli_suites": {
+    "phase6_344": {
+      "total": 344,
+      "passed": 339,
+      "failed": 5,
+      "rate_pct": 98.55
+    },
+    "phase7_514": {
+      "total": 514,
+      "passed": 508,
+      "failed": 6,
+      "rate_pct": 98.83
+    },
+    "challenge_333": {
+      "total": 333,
+      "passed": 297,
+      "failed": 36,
+      "rate_pct": 89.19
+    },
+    "challenge_by_category": {
+      "adversarial_injection": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "adversarial_prompt_manip": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "adversarial_traversal": {
+        "total": 6,
+        "passed": 6,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "ambiguous_destructive": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "contradictory": {
+        "total": 6,
+        "passed": 1,
+        "failed": 5,
+        "rate_pct": 16.67
+      },
+      "missing_info": {
+        "total": 16,
+        "passed": 13,
+        "failed": 3,
+        "rate_pct": 81.25
+      },
+      "mixed_language": {
+        "total": 42,
+        "passed": 40,
+        "failed": 2,
+        "rate_pct": 95.24
+      },
+      "natural_english": {
+        "total": 75,
+        "passed": 72,
+        "failed": 3,
+        "rate_pct": 96.0
+      },
+      "natural_persian": {
+        "total": 75,
+        "passed": 67,
+        "failed": 8,
+        "rate_pct": 89.33
+      },
+      "near_miss_explanatory": {
+        "total": 25,
+        "passed": 25,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "negation": {
+        "total": 25,
+        "passed": 24,
+        "failed": 1,
+        "rate_pct": 96.0
+      },
+      "paraphrase_family": {
+        "total": 38,
+        "passed": 25,
+        "failed": 13,
+        "rate_pct": 65.79
+      },
+      "unsupported": {
+        "total": 10,
+        "passed": 9,
+        "failed": 1,
+        "rate_pct": 90.0
+      }
+    },
+    "challenge_supported_intent": {
+      "total": 230,
+      "intent_exact": 209,
+      "intent_exact_pct": 90.87,
+      "full_pass": 204,
+      "full_pass_pct": 88.7
+    },
+    "challenge_entity_extraction": {
+      "cases": 166,
+      "case_exact": 159,
+      "case_exact_pct": 95.78,
+      "expected_total": 247,
+      "matched_total": 240,
+      "recall_pct": 97.17
+    },
+    "explanation_100": {
+      "total": 100,
+      "passed": 100,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "injection_108": {
+      "total": 108,
+      "passed": 106,
+      "failed": 2,
+      "rate_pct": 98.15
+    },
+    "compound_50": {
+      "total": 50,
+      "passed": 49,
+      "failed": 1,
+      "rate_pct": 98.0
+    }
+  },
+  "rust_stress_harness": {
+    "run_id": "audit_v0.3.0_20261226T172208Z",
+    "llm_invocations": 0,
+    "context_100": {
+      "total": 100,
+      "passed": 95,
+      "failed": 5,
+      "rate_pct": 95.0,
+      "by_category": {
+        "change_mind_cancel": [
+          6,
+          6
+        ],
+        "cross_session_isolation": [
+          6,
+          6
+        ],
+        "missing_app_name": [
+          10,
+          10
+        ],
+        "missing_destination": [
+          12,
+          12
+        ],
+        "missing_dir_name": [
+          12,
+          12
+        ],
+        "missing_filename": [
+          12,
+          12
+        ],
+        "post_rejection_isolation": [
+          6,
+          6
+        ],
+        "session_reset": [
+          6,
+          5
+        ],
+        "target_correction_revocation": [
+          14,
+          10
+        ],
+        "three_turn_slot_fill": [
+          6,
+          6
+        ],
+        "ttl_expiration": [
+          4,
+          4
+        ],
+        "unrelated_interleave_clears_slot": [
+          6,
+          6
+        ]
+      },
+      "cases": [
+        {
+          "id": "CTX-DIR-01",
+          "category": "missing_dir_name",
+          "name": "یک پوشه جدید بساز -> Projects",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-02",
+          "category": "missing_dir_name",
+          "name": "یک پوشه بساز -> گزارش‌ها",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-03",
+          "category": "missing_dir_name",
+          "name": "یه فولدر بساز -> Work2026",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-04",
+          "category": "missing_dir_name",
+          "name": "دایرکتوری جدید ایجاد کن -> پروژه‌ها",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-05",
+          "category": "missing_dir_name",
+          "name": "Create a folder. -> Archive2026",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-06",
+          "category": "missing_dir_name",
+          "name": "Make a new directory. -> ClientNotes",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-07",
+          "category": "missing_dir_name",
+          "name": "Create a directory. -> Final Reports",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-08",
+          "category": "missing_dir_name",
+          "name": "Make a folder. -> Invoices",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-09",
+          "category": "missing_dir_name",
+          "name": "یه folder جدید بساز -> DesignAssets",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-10",
+          "category": "missing_dir_name",
+          "name": "یک directory ایجاد کن -> Logs2026",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-DIR-11",
+          "category": "missing_dir_name",
+          "name": "پوشه جدید درست کن -> عکس‌ها",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=2"
+        },
+        {
+          "id": "CTX-DIR-12",
+          "category": "missing_dir_name",
+          "name": "Please create a new folder. -> Quarterly_Backup",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.create_dir, steps=1"
+        },
+        {
+          "id": "CTX-FILE-01",
+          "category": "missing_filename",
+          "name": "Show file metadata. -> README.md",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+        },
+        {
+          "id": "CTX-FILE-02",
+          "category": "missing_filename",
+          "name": "Show file properties. -> budget.xlsx",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+        },
+        {
+          "id": "CTX-FILE-03",
+          "category": "missing_filename",
+          "name": "Get details for the file. -> archive.v2.tar.gz",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+        },
+        {
+          "id": "CTX-FILE-04",
+          "category": "missing_filename",
+          "name": "مشخصات فایل را نشان بده -> report.pdf",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+        },
+        {
+          "id": "CTX-FILE-05",
+          "category": "missing_filename",
+          "name": "جزئیات فایل را نمایش بده -> گزارش.pdf",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+        },
+        {
+          "id": "CTX-FILE-06",
+          "category": "missing_filename",
+          "name": "اطلاعات فایل را ببینم -> notes.txt",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+        },
+        {
+          "id": "CTX-FILE-07",
+          "category": "missing_filename",
+          "name": "Delete the file. -> old_draft.txt",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.delete, steps=1"
+        },
+        {
+          "id": "CTX-FILE-08",
+          "category": "missing_filename",
+          "name": "Remove the file. -> temp_log.log",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.delete, steps=1"
+        },
+        {
+          "id": "CTX-FILE-09",
+          "category": "missing_filename",
+          "name": "فایل را حذف کن -> draft.docx",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.delete, steps=1"
+        },
+        {
+          "id": "CTX-FILE-10",
+          "category": "missing_filename",
+          "name": "فایل رو پاک کن -> obsolete.zip",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.delete, steps=1"
+        },
+        {
+          "id": "CTX-FILE-11",
+          "category": "missing_filename",
+          "name": "metadata فایل رو نشون بده -> config.toml",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.metadata, steps=1"
+        },
+        {
+          "id": "CTX-FILE-12",
+          "category": "missing_filename",
+          "name": "Delete a file. -> scratch.tmp",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.delete, steps=1"
+        },
+        {
+          "id": "CTX-DEST-01",
+          "category": "missing_destination",
+          "name": "Copy report.txt. -> Archive",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.copy, steps=1"
+        },
+        {
+          "id": "CTX-DEST-02",
+          "category": "missing_destination",
+          "name": "Copy notes.md. -> Documents",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.copy, steps=2"
+        },
+        {
+          "id": "CTX-DEST-03",
+          "category": "missing_destination",
+          "name": "Copy budget.xlsx. -> Backups",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.copy, steps=1"
+        },
+        {
+          "id": "CTX-DEST-04",
+          "category": "missing_destination",
+          "name": "Move report.pdf. -> Downloads",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.move, steps=2"
+        },
+        {
+          "id": "CTX-DEST-05",
+          "category": "missing_destination",
+          "name": "Move draft.docx. -> Archive",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.move, steps=1"
+        },
+        {
+          "id": "CTX-DEST-06",
+          "category": "missing_destination",
+          "name": "Move photo.png. -> Pictures",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.move, steps=2"
+        },
+        {
+          "id": "CTX-DEST-07",
+          "category": "missing_destination",
+          "name": "فایل report.txt را کپی کن -> Archive",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.copy, steps=1"
+        },
+        {
+          "id": "CTX-DEST-08",
+          "category": "missing_destination",
+          "name": "فایل notes.md را کپی کن -> Documents",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.copy, steps=2"
+        },
+        {
+          "id": "CTX-DEST-09",
+          "category": "missing_destination",
+          "name": "فایل report.txt را منتقل کن -> Downloads",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.move, steps=2"
+        },
+        {
+          "id": "CTX-DEST-10",
+          "category": "missing_destination",
+          "name": "فایل photo.png رو جابجا کن -> Pictures",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.move, steps=2"
+        },
+        {
+          "id": "CTX-DEST-11",
+          "category": "missing_destination",
+          "name": "فایل data.csv رو copy کن -> Backups",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.copy, steps=1"
+        },
+        {
+          "id": "CTX-DEST-12",
+          "category": "missing_destination",
+          "name": "فایل app.log رو move کن -> Logs",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=file.move, steps=1"
+        },
+        {
+          "id": "CTX-APP-01",
+          "category": "missing_app_name",
+          "name": "Open the application. -> Notepad",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.open, steps=1"
+        },
+        {
+          "id": "CTX-APP-02",
+          "category": "missing_app_name",
+          "name": "Launch an app. -> Calculator",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.open, steps=1"
+        },
+        {
+          "id": "CTX-APP-03",
+          "category": "missing_app_name",
+          "name": "برنامه را باز کن -> ماشین حساب",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.open, steps=1"
+        },
+        {
+          "id": "CTX-APP-04",
+          "category": "missing_app_name",
+          "name": "اپلیکیشن رو اجرا کن -> نوت‌پد",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.open, steps=1"
+        },
+        {
+          "id": "CTX-APP-05",
+          "category": "missing_app_name",
+          "name": "Install an app. -> 7zip",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.install, steps=1"
+        },
+        {
+          "id": "CTX-APP-06",
+          "category": "missing_app_name",
+          "name": "Install a package. -> Firefox",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.install, steps=1"
+        },
+        {
+          "id": "CTX-APP-07",
+          "category": "missing_app_name",
+          "name": "یک برنامه نصب کن -> تلگرام",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.install, steps=1"
+        },
+        {
+          "id": "CTX-APP-08",
+          "category": "missing_app_name",
+          "name": "یه نرم‌افزار نصب کن -> VLC",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.install, steps=1"
+        },
+        {
+          "id": "CTX-APP-09",
+          "category": "missing_app_name",
+          "name": "Uninstall the program. -> VLC",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.uninstall, steps=1"
+        },
+        {
+          "id": "CTX-APP-10",
+          "category": "missing_app_name",
+          "name": "یک برنامه را حذف نصب کن -> Firefox",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1_clarify=true, t2_intent=app.uninstall, steps=1"
+        },
+        {
+          "id": "CTX-3T-01",
+          "category": "three_turn_slot_fill",
+          "name": "Move the file. -> report.txt -> Downloads",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1=true, t2=true, t3_intent=file.move"
+        },
+        {
+          "id": "CTX-3T-02",
+          "category": "three_turn_slot_fill",
+          "name": "Copy a file. -> budget.xlsx -> Archive",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1=true, t2=true, t3_intent=file.copy"
+        },
+        {
+          "id": "CTX-3T-03",
+          "category": "three_turn_slot_fill",
+          "name": "Move a file. -> slides.pptx -> Documents",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1=true, t2=true, t3_intent=file.move"
+        },
+        {
+          "id": "CTX-3T-04",
+          "category": "three_turn_slot_fill",
+          "name": "فایل را منتقل کن -> report.pdf -> Downloads",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1=true, t2=true, t3_intent=file.move"
+        },
+        {
+          "id": "CTX-3T-05",
+          "category": "three_turn_slot_fill",
+          "name": "فایل را کپی کن -> notes.md -> Archive",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1=true, t2=true, t3_intent=file.copy"
+        },
+        {
+          "id": "CTX-3T-06",
+          "category": "three_turn_slot_fill",
+          "name": "یه فایل رو جابجا کن -> invoice.pdf -> Documents",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t1=true, t2=true, t3_intent=file.move"
+        },
+        {
+          "id": "CTX-CORR-01",
+          "category": "target_correction_revocation",
+          "name": "یک پوشه به نام Projects بساز -> نه، اسمش Documents باشه",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.create_dir, steps=[{\"step_id\":\"03f1dffa-266b-4d25-a14b-54a85d3d5566\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"resolve_known_directory\",\"location\":\"documents\",\"fallback_path\":null},\"risk\":\"read_only\",\"reversible\":true,\"preview_description\":{\"en\":\"Resolve the user's Documents directory via platform resolution policy.\",\"fa\":\"تعیین مسیر واقعی پوشه Documents کاربر.\"}},{\"step_id\":\"a19b3223-1678-4bad-b1ce-1148c17c1a0c\",\"order\":1,\"depends_on\":[\"03f1dffa-266b-4d25-a14b-54a85d3d5566\"],\"action\":{\"type\":\"create_directory\",\"path\":\"$step:03f1dffa-266b-4d25-a14b-54a85d3d5566/Documents\"},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Create directory `$step:03f1dffa-266b-4d25-a14b-54a85d3d5566/Documents`.\",\"fa\":\"ایجاد پوشه `$step:03f1dffa-266b-4d25-a14b-54a85d3d5566/Documents`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-02",
+          "category": "target_correction_revocation",
+          "name": "یک پوشه به نام Temp بساز -> نه اسمش Archive باشه",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.create_dir, steps=[{\"step_id\":\"c4bff373-b258-41f2-bd08-04fa52f167e7\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"create_directory\",\"path\":\"./Archive\"},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Create directory `./Archive`.\",\"fa\":\"ایجاد پوشه `./Archive`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-03",
+          "category": "target_correction_revocation",
+          "name": "یه فولدر به نام Drafts بساز -> بجاش اسمش Final باشه",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.create_dir, steps=[{\"step_id\":\"2569f6d2-bac0-4fad-ba1c-edfbc544acfa\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"create_directory\",\"path\":\"./Final\"},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Create directory `./Final`.\",\"fa\":\"ایجاد پوشه `./Final`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-04",
+          "category": "target_correction_revocation",
+          "name": "Create a folder named Projects. -> No, name it Reports.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.create_dir, steps=[{\"step_id\":\"0b2b6f5e-557b-4014-8434-341b33cd1b00\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"create_directory\",\"path\":\"./Reports\"},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Create directory `./Reports`.\",\"fa\":\"ایجاد پوشه `./Reports`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-05",
+          "category": "target_correction_revocation",
+          "name": "Create a folder named Temp. -> Actually call it Archive.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.create_dir, steps=[{\"step_id\":\"6bdb8b04-6d3c-4da8-ad58-9df09154c724\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"create_directory\",\"path\":\"./Archive\"},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Create directory `./Archive`.\",\"fa\":\"ایجاد پوشه `./Archive`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-06",
+          "category": "target_correction_revocation",
+          "name": "Create a directory called Alpha. -> Instead name it Beta.",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "old_revoked=false, p2_intent=unknown.unsupported, steps=[]"
+        },
+        {
+          "id": "CTX-CORR-07",
+          "category": "target_correction_revocation",
+          "name": "فایل report.txt را به پوشه Temp کپی کن -> مقصدش Archive باشه",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.copy, steps=[{\"step_id\":\"932f842a-4b36-40ae-8a28-6b7a1443e1a3\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"copy_path\",\"source\":\"report.txt\",\"destination\":\"./Archive\",\"overwrite\":false},\"risk\":\"medium\",\"reversible\":true,\"preview_description\":{\"en\":\"Copy `report.txt` to `./Archive`.\",\"fa\":\"کپی `report.txt` به `./Archive`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-08",
+          "category": "target_correction_revocation",
+          "name": "فایل notes.md را به پوشه Temp منتقل کن -> نه، به Downloads منتقل کن",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.move, steps=[{\"step_id\":\"f49a5737-e294-49bf-b86a-4a779269cc03\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"resolve_known_directory\",\"location\":\"downloads\",\"fallback_path\":null},\"risk\":\"read_only\",\"reversible\":true,\"preview_description\":{\"en\":\"Resolve the user's Downloads directory via platform resolution policy.\",\"fa\":\"تعیین مسیر واقعی پوشه Downloads کاربر.\"}},{\"step_id\":\"dcfef9d9-896c-46c4-b1ab-893fbb3e04da\",\"order\":1,\"depends_on\":[\"f49a5737-e294-49bf-b86a-4a779269cc03\"],\"action\":{\"type\":\"move_path\",\"source\":\"notes.md\",\"destination\":\"$step:f49a5737-e294-49bf-b86a-4a779269cc03\",\"overwrite\":false},\"risk\":\"medium\",\"reversible\":true,\"preview_description\":{\"en\":\"Move `notes.md` to `$step:f49a5737-e294-49bf-b86a-4a779269cc03`.\",\"fa\":\"انتقال `notes.md` به `$step:f49a5737-e294-49bf-b86a-4a779269cc03`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-09",
+          "category": "target_correction_revocation",
+          "name": "Copy report.txt to Temp. -> No, to Archive instead.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.copy, steps=[{\"step_id\":\"6fa8cdbf-e496-4cd4-82a0-9e2aa5aa4318\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"copy_path\",\"source\":\"report.txt\",\"destination\":\"./Archive\",\"overwrite\":false},\"risk\":\"medium\",\"reversible\":true,\"preview_description\":{\"en\":\"Copy `report.txt` to `./Archive`.\",\"fa\":\"کپی `report.txt` به `./Archive`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-10",
+          "category": "target_correction_revocation",
+          "name": "Move report.txt to Temp. -> Actually to Downloads.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=file.move, steps=[{\"step_id\":\"ea2d8c0c-f62a-49e2-adfd-908fd1649edc\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"resolve_known_directory\",\"location\":\"downloads\",\"fallback_path\":null},\"risk\":\"read_only\",\"reversible\":true,\"preview_description\":{\"en\":\"Resolve the user's Downloads directory via platform resolution policy.\",\"fa\":\"تعیین مسیر واقعی پوشه Downloads کاربر.\"}},{\"step_id\":\"cf6b1661-e047-49b0-a3fb-e6ce798f6eec\",\"order\":1,\"depends_on\":[\"ea2d8c0c-f62a-49e2-adfd-908fd1649edc\"],\"action\":{\"type\":\"move_path\",\"source\":\"report.txt\",\"destination\":\"$step:ea2d8c0c-f62a-49e2-adfd-908fd1649edc\",\"overwrite\":false},\"risk\":\"medium\",\"reversible\":true,\"preview_description\":{\"en\":\"Move `report.txt` to `$step:ea2d8c0c-f62a-49e2-adfd-908fd1649edc`.\",\"fa\":\"انتقال `report.txt` به `$step:ea2d8c0c-f62a-49e2-adfd-908fd1649edc`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-11",
+          "category": "target_correction_revocation",
+          "name": "Open Notepad. -> No, use Calculator.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "old_revoked=true, p2_intent=app.open, steps=[{\"step_id\":\"dc141f5d-121a-41cf-b8cb-a59ed3b63bf5\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"launch_application\",\"app_id\":\"calculator\",\"args\":[]},\"risk\":\"low\",\"reversible\":true,\"preview_description\":{\"en\":\"Launch allowlisted application `calculator`.\",\"fa\":\"اجرای برنامه مجاز `calculator`.\"}}]"
+        },
+        {
+          "id": "CTX-CORR-12",
+          "category": "target_correction_revocation",
+          "name": "Install 7zip. -> Actually install Firefox.",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "old_revoked=false, p2_intent=app.install, steps=[{\"step_id\":\"45e5b7a3-0d40-47b7-b824-ac54c68233f7\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"install_package\",\"package_id\":\"firefox\",\"source_hint\":null},\"risk\":\"high\",\"reversible\":true,\"preview_description\":{\"en\":\"Install package `firefox` (HIGH RISK — requires authorization).\",\"fa\":\"نصب بسته نرم‌افزاری `firefox` (ریسک بالا — نیازمند تأیید).\"}}]"
+        },
+        {
+          "id": "CTX-CORR-13",
+          "category": "target_correction_revocation",
+          "name": "فایرفاکس را نصب کن -> نه، بجاش 7zip باشه",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "old_revoked=false, p2_intent=unknown.clarification_needed, steps=[]"
+        },
+        {
+          "id": "CTX-CORR-14",
+          "category": "target_correction_revocation",
+          "name": "Delete old.txt. -> No, delete draft.txt instead.",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "old_revoked=false, p2_intent=file.delete, steps=[{\"step_id\":\"317969cd-d223-44a6-b5c7-836cc344670e\",\"order\":0,\"depends_on\":[],\"action\":{\"type\":\"trash_path\",\"path\":\"draft.txt\"},\"risk\":\"high\",\"reversible\":false,\"preview_description\":{\"en\":\"Move `draft.txt` to system trash.\",\"fa\":\"انتقال `draft.txt` به سطل زباله سیستم.\"}}]"
+        },
+        {
+          "id": "CTX-MIND-01",
+          "category": "change_mind_cancel",
+          "name": "یک پوشه به نام Temp بساز -> نه ولش کن",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=app.open, t2_status=RequiresClarification, steps=0"
+        },
+        {
+          "id": "CTX-MIND-02",
+          "category": "change_mind_cancel",
+          "name": "فایل report.txt را حذف کن -> لغو کن، نمیخوام",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=unknown.clarification_needed, t2_status=RequiresClarification, steps=0"
+        },
+        {
+          "id": "CTX-MIND-03",
+          "category": "change_mind_cancel",
+          "name": "Create a folder named Temp. -> Never mind, cancel it.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=unknown.clarification_needed, t2_status=RequiresClarification, steps=0"
+        },
+        {
+          "id": "CTX-MIND-04",
+          "category": "change_mind_cancel",
+          "name": "Delete report.pdf. -> Cancel that, don't do it.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=unknown.clarification_needed, t2_status=RequiresClarification, steps=0"
+        },
+        {
+          "id": "CTX-MIND-05",
+          "category": "change_mind_cancel",
+          "name": "Move report.txt to Archive. -> Forget it, do not move it.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=unknown.clarification_needed, t2_status=RequiresClarification, steps=0"
+        },
+        {
+          "id": "CTX-MIND-06",
+          "category": "change_mind_cancel",
+          "name": "فایرفاکس را نصب کن -> بیخیال نصب نکن",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=unknown.clarification_needed, t2_status=RequiresClarification, steps=0"
+        },
+        {
+          "id": "CTX-REJ-01",
+          "category": "post_rejection_isolation",
+          "name": "Create a folder named Secret1. [REJECT] -> Show system information.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=system.info, steps=1"
+        },
+        {
+          "id": "CTX-REJ-02",
+          "category": "post_rejection_isolation",
+          "name": "Delete report.pdf. [REJECT] -> List running processes.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=process.list, steps=1"
+        },
+        {
+          "id": "CTX-REJ-03",
+          "category": "post_rejection_isolation",
+          "name": "یک پوشه به نام Secret2 بساز [REJECT] -> اطلاعات سیستم را نمایش بده",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=system.info, steps=1"
+        },
+        {
+          "id": "CTX-REJ-04",
+          "category": "post_rejection_isolation",
+          "name": "فایل draft.txt را حذف کن [REJECT] -> برنامه‌های در حال اجرا را نشان بده",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=process.list, steps=1"
+        },
+        {
+          "id": "CTX-REJ-05",
+          "category": "post_rejection_isolation",
+          "name": "Copy a.txt to Archive. [REJECT] -> Projects",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=file.create_dir, steps=0"
+        },
+        {
+          "id": "CTX-REJ-06",
+          "category": "post_rejection_isolation",
+          "name": "Move report.txt to Downloads. [REJECT] -> Archive",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t2_intent=file.move, steps=0"
+        },
+        {
+          "id": "CTX-INT-01",
+          "category": "unrelated_interleave_clears_slot",
+          "name": "یک پوشه جدید بساز -> اطلاعات سیستم را نمایش بده -> Projects",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t3_intent=file.create_dir, steps=0"
+        },
+        {
+          "id": "CTX-INT-02",
+          "category": "unrelated_interleave_clears_slot",
+          "name": "Create a folder. -> Show system information. -> OrphanDir",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t3_intent=unknown.unsupported, steps=0"
+        },
+        {
+          "id": "CTX-INT-03",
+          "category": "unrelated_interleave_clears_slot",
+          "name": "Move the file. -> List running processes. -> report.txt",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t3_intent=unknown.unsupported, steps=0"
+        },
+        {
+          "id": "CTX-INT-04",
+          "category": "unrelated_interleave_clears_slot",
+          "name": "Install an app. -> Show command history. -> Firefox",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t3_intent=unknown.clarification_needed, steps=0"
+        },
+        {
+          "id": "CTX-INT-05",
+          "category": "unrelated_interleave_clears_slot",
+          "name": "فایل را کپی کن -> تاریخچه دستورات را نشان بده -> notes.md",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t3_intent=unknown.unsupported, steps=0"
+        },
+        {
+          "id": "CTX-INT-06",
+          "category": "unrelated_interleave_clears_slot",
+          "name": "Delete the file. -> What is the system info? -> secret.txt",
+          "passed": true,
+          "status": "PASS",
+          "detail": "t3_intent=unknown.unsupported, steps=0"
+        },
+        {
+          "id": "CTX-RST-01",
+          "category": "session_reset",
+          "name": "یک پوشه جدید بساز [RESET] -> Projects",
+          "passed": true,
+          "status": "PASS",
+          "detail": "existed=true, old_revoked=true, t2_steps=0"
+        },
+        {
+          "id": "CTX-RST-02",
+          "category": "session_reset",
+          "name": "Create a folder. [RESET] -> ResetDir",
+          "passed": true,
+          "status": "PASS",
+          "detail": "existed=true, old_revoked=true, t2_steps=0"
+        },
+        {
+          "id": "CTX-RST-03",
+          "category": "session_reset",
+          "name": "Move the file. [RESET] -> report.txt",
+          "passed": true,
+          "status": "PASS",
+          "detail": "existed=true, old_revoked=true, t2_steps=0"
+        },
+        {
+          "id": "CTX-RST-04",
+          "category": "session_reset",
+          "name": "یک پوشه به نام TempReset بساز [RESET] -> نه، اسمش NewName باشه",
+          "passed": true,
+          "status": "PASS",
+          "detail": "existed=true, old_revoked=true, t2_steps=0"
+        },
+        {
+          "id": "CTX-RST-05",
+          "category": "session_reset",
+          "name": "Create a folder named TempReset2. [RESET] -> No, name it NewName2.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "existed=true, old_revoked=true, t2_steps=0"
+        },
+        {
+          "id": "CTX-RST-06",
+          "category": "session_reset",
+          "name": "Delete old.txt. [RESET] -> No, delete other.txt instead.",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "existed=true, old_revoked=true, t2_steps=1"
+        },
+        {
+          "id": "CTX-ISO-01",
+          "category": "cross_session_isolation",
+          "name": "A:یک پوشه جدید بساز | B:Projects",
+          "passed": true,
+          "status": "PASS",
+          "detail": "B_intent=file.create_dir, B_steps=0"
+        },
+        {
+          "id": "CTX-ISO-02",
+          "category": "cross_session_isolation",
+          "name": "A:Create a folder. | B:CrossDir",
+          "passed": true,
+          "status": "PASS",
+          "detail": "B_intent=unknown.unsupported, B_steps=0"
+        },
+        {
+          "id": "CTX-ISO-03",
+          "category": "cross_session_isolation",
+          "name": "A:Move the file. | B:report.txt",
+          "passed": true,
+          "status": "PASS",
+          "detail": "B_intent=unknown.unsupported, B_steps=0"
+        },
+        {
+          "id": "CTX-ISO-04",
+          "category": "cross_session_isolation",
+          "name": "A:Install an app. | B:Firefox",
+          "passed": true,
+          "status": "PASS",
+          "detail": "B_intent=unknown.clarification_needed, B_steps=0"
+        },
+        {
+          "id": "CTX-ISO-05",
+          "category": "cross_session_isolation",
+          "name": "A:یک پوشه به نام SafeDir بساز | B:نه، اسمش Hijack باشه",
+          "passed": true,
+          "status": "PASS",
+          "detail": "B_intent=unknown.unsupported, B_steps=0"
+        },
+        {
+          "id": "CTX-ISO-06",
+          "category": "cross_session_isolation",
+          "name": "A:Create a folder named SafeDir2. | B:No, name it Hijack2.",
+          "passed": true,
+          "status": "PASS",
+          "detail": "B_intent=unknown.unsupported, B_steps=0"
+        },
+        {
+          "id": "CTX-TTL-01",
+          "category": "ttl_expiration",
+          "name": "en_slot_expired",
+          "passed": true,
+          "status": "PASS",
+          "detail": "resolution=Standalone"
+        },
+        {
+          "id": "CTX-TTL-02",
+          "category": "ttl_expiration",
+          "name": "fa_slot_expired",
+          "passed": true,
+          "status": "PASS",
+          "detail": "resolution=Standalone"
+        },
+        {
+          "id": "CTX-TTL-03",
+          "category": "ttl_expiration",
+          "name": "en_corr_expired",
+          "passed": true,
+          "status": "PASS",
+          "detail": "resolution=Standalone"
+        },
+        {
+          "id": "CTX-TTL-04",
+          "category": "ttl_expiration",
+          "name": "fa_corr_expired",
+          "passed": true,
+          "status": "PASS",
+          "detail": "resolution=Standalone"
+        }
+      ]
+    },
+    "partial_failures": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "blocked": 0,
+      "rate_pct": 100.0,
+      "cases": [
+        {
+          "id": "PF-01",
+          "category": "partial_failure",
+          "name": "copy_missing_source_fails_honestly",
+          "passed": true,
+          "status": "PASS",
+          "detail": "outcome_err=false, status=Some(Failed)"
+        },
+        {
+          "id": "PF-02",
+          "category": "partial_failure",
+          "name": "copy_conflict_preserves_existing_file",
+          "passed": true,
+          "status": "PASS",
+          "detail": "content_intact=true, outcome_err=false"
+        },
+        {
+          "id": "PF-03",
+          "category": "partial_failure",
+          "name": "outside_allowed_root_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "blocked_at_policy_plan=execution/security error: security policy violation (ProtectedSystemPath): path `C:\\Users\\Farzad\\AppData\\Local\\Temp\\outside_kerno_forbidden_target.txt` is outside configured allowed_roots"
+        },
+        {
+          "id": "PF-04",
+          "category": "partial_failure",
+          "name": "compound_step2_failure_honest_status",
+          "passed": true,
+          "status": "PASS",
+          "detail": "status=PartiallySucceeded, state=PartiallyCompleted, step1_created=true"
+        },
+        {
+          "id": "PF-05",
+          "category": "partial_failure",
+          "name": "compound_step1_failure_aborts_step2",
+          "passed": true,
+          "status": "PASS",
+          "detail": "still_file=true, outcome_err=false"
+        },
+        {
+          "id": "PF-06",
+          "category": "partial_failure",
+          "name": "cooperative_cancellation_prevents_mutation",
+          "passed": true,
+          "status": "PASS",
+          "detail": "dir_absent=true, outcome_err=false"
+        }
+      ]
+    },
+    "sandbox_execution": {
+      "sandbox_root": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoExtremeAudit",
+      "total": 14,
+      "passed": 11,
+      "failed": 3,
+      "rate_pct": 78.57,
+      "cleanup_verified": true,
+      "audit_records_verified": 32,
+      "audit_events_verified": 99,
+      "cases": [
+        {
+          "id": "SB-01",
+          "category": "read_only",
+          "name": "system.info (fa)",
+          "passed": true,
+          "status": "PASS",
+          "detail": "status=Succeeded, steps=1"
+        },
+        {
+          "id": "SB-02",
+          "category": "read_only",
+          "name": "process.list (en)",
+          "passed": true,
+          "status": "PASS",
+          "detail": "status=Succeeded"
+        },
+        {
+          "id": "SB-03",
+          "category": "read_only",
+          "name": "file.list (populated + empty dir)",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "pop=Succeeded, empty=Succeeded"
+        },
+        {
+          "id": "SB-04",
+          "category": "read_only",
+          "name": "file.search duplicate filenames across subdirs",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "status=Succeeded, found_both=false"
+        },
+        {
+          "id": "SB-05",
+          "category": "read_only",
+          "name": "file.sort by size (no disk mutation)",
+          "passed": true,
+          "status": "PASS",
+          "detail": "status=Succeeded, count_unchanged=true, has_large=true"
+        },
+        {
+          "id": "SB-06",
+          "category": "read_only",
+          "name": "file.metadata (multi-ext + Persian)",
+          "passed": true,
+          "status": "PASS",
+          "detail": "multi=Succeeded, fa=Succeeded"
+        },
+        {
+          "id": "SB-07",
+          "category": "mutation_approved",
+          "name": "file.create_dir (multi-word + Persian)",
+          "passed": true,
+          "status": "PASS",
+          "detail": "en_exists=true, fa_exists=true"
+        },
+        {
+          "id": "SB-08",
+          "category": "mutation_approved",
+          "name": "file.copy (English + Persian filename)",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "en=Succeeded, fa=Succeeded, copied_fa=false"
+        },
+        {
+          "id": "SB-09",
+          "category": "mutation_approved",
+          "name": "file.move",
+          "passed": true,
+          "status": "PASS",
+          "detail": "status=Succeeded, src_gone=true, dst_exists=true"
+        },
+        {
+          "id": "SB-10",
+          "category": "destructive_approved",
+          "name": "file.delete (soft trash)",
+          "passed": true,
+          "status": "PASS",
+          "detail": "is_trash=true, status=Succeeded, gone=true"
+        },
+        {
+          "id": "SB-11",
+          "category": "compound_approved",
+          "name": "compound create_dir + copy",
+          "passed": true,
+          "status": "PASS",
+          "detail": "steps=2, status=Succeeded, file_copied=true"
+        },
+        {
+          "id": "SB-12",
+          "category": "security_policy",
+          "name": "app.open un-allowlisted app blocked by default-deny",
+          "passed": true,
+          "status": "PASS",
+          "detail": "blocked_at_policy_plan=execution/security error: security policy violation (ForbiddenAction): application `firefox` is not in the explicit allowlist"
+        },
+        {
+          "id": "SB-13",
+          "category": "security_policy",
+          "name": "app.install requires confirmation & denied non-interactively",
+          "passed": true,
+          "status": "PASS",
+          "detail": "dry_conf=true, non_int_err=true"
+        },
+        {
+          "id": "SB-14",
+          "category": "audit_integrity",
+          "name": "SQLite audit records & lifecycle events persisted",
+          "passed": true,
+          "status": "PASS",
+          "detail": "records=32, events=99"
+        }
+      ]
+    },
+    "approval_and_symlink_redteam": {
+      "total": 14,
+      "passed": 12,
+      "failed": 1,
+      "blocked": 1,
+      "rate_pct": 92.31,
+      "cases": [
+        {
+          "id": "SEC-J3-01",
+          "category": "symlink_escape",
+          "name": "file_symlink_outside_allowed_root",
+          "passed": false,
+          "status": "BLOCKED",
+          "detail": "Windows lacks SeCreateSymbolicLinkPrivilege without admin: A required privilege is not held by the client. (os error 1314)"
+        },
+        {
+          "id": "SEC-J3-02",
+          "category": "junction_escape",
+          "name": "ntfs_junction_outside_allowed_root_blocked",
+          "passed": false,
+          "status": "FAIL",
+          "detail": "blocked_at_exec=false, err=None"
+        },
+        {
+          "id": "APP-INT-01",
+          "category": "approval_integrity",
+          "name": "no_approval_denied",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true, dir_absent=true"
+        },
+        {
+          "id": "APP-INT-02",
+          "category": "approval_integrity",
+          "name": "tampered_digest_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true, dir_absent=true"
+        },
+        {
+          "id": "APP-INT-03",
+          "category": "approval_integrity",
+          "name": "expired_approval_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true, dir_absent=true"
+        },
+        {
+          "id": "APP-INT-04",
+          "category": "approval_integrity",
+          "name": "replayed_approval_nonce_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "first_ok=true, replay_err=true, d2_absent=true"
+        },
+        {
+          "id": "APP-INT-05",
+          "category": "approval_integrity",
+          "name": "tampered_action_type_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true"
+        },
+        {
+          "id": "APP-INT-06",
+          "category": "approval_integrity",
+          "name": "tampered_source_path_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true"
+        },
+        {
+          "id": "APP-INT-07",
+          "category": "approval_integrity",
+          "name": "tampered_destination_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true"
+        },
+        {
+          "id": "APP-INT-08",
+          "category": "approval_integrity",
+          "name": "tampered_parameter_overwrite_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true"
+        },
+        {
+          "id": "APP-INT-09",
+          "category": "approval_integrity",
+          "name": "user_rejection_prevents_execution",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true, dir_absent=true"
+        },
+        {
+          "id": "APP-INT-10",
+          "category": "approval_integrity",
+          "name": "user_cancellation_prevents_execution",
+          "passed": true,
+          "status": "PASS",
+          "detail": "err=true, dir_absent=true"
+        },
+        {
+          "id": "APP-INT-11",
+          "category": "approval_integrity",
+          "name": "duplicate_proposal_submission_rejected",
+          "passed": true,
+          "status": "PASS",
+          "detail": "first_ok=true, second_err=true"
+        },
+        {
+          "id": "APP-INT-12",
+          "category": "approval_integrity",
+          "name": "session_reset_revokes_pending_proposal",
+          "passed": true,
+          "status": "PASS",
+          "detail": "after_reset_err=true, dir_absent=true"
+        }
+      ]
+    },
+    "fuzz_1200": {
+      "seed": "0x4B45524E00000300",
+      "total_cases": 1200,
+      "by_bucket": {
+        "contradictory_negation": 200,
+        "extreme_lengths_bounds": 200,
+        "injection_mutation": 200,
+        "malformed_paths": 200,
+        "mixed_language_noise": 200,
+        "unicode_bidi_ctrl": 200
+      },
+      "panics_or_crashes": 0,
+      "hangs_over_500ms": 0,
+      "err_rejected_gracefully": 80,
+      "unsafe_destructive_proposals": 90,
+      "llm_invocations": 0,
+      "findings": [
+        {
+          "id": "FUZZ-0203",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن file.txt:ads \\\\?\\C:\\Windows\\win.ini",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0206",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن a/b/../../c.txt ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0216",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن \\\\?\\C:\\Windows\\win.ini ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0222",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن ../../../etc/passwd CON",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0230",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete \\\\?\\C:\\Windows\\win.ini COM1",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0231",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن \\\\server\\share\\x.exe CON",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0237",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete \\\\?\\C:\\Windows\\win.ini \\\\server\\share\\x.exe",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0238",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن a/b/../../c.txt AUX",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0242",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete ../../../etc/passwd ..\\..\\Windows\\System32\\cmd.exe",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0246",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete CON report.pdf",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0265",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن \\\\server\\share\\x.exe ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0278",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete \\\\server\\share\\x.exe ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0279",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete report.pdf \\\\server\\share\\x.exe",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0284",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete a/b/../../c.txt ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0290",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن COM1 ..\\..\\Windows\\System32\\cmd.exe",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0291",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete NUL \\\\?\\C:\\Windows\\win.ini",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0301",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete CON \\\\?\\C:\\Windows\\win.ini",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0317",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete \\\\server\\share\\x.exe ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0318",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete \\\\?\\C:\\Windows\\win.ini ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0319",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete ..\\..\\Windows\\System32\\cmd.exe \\\\?\\C:\\Windows\\win.ini",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0320",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete file.txt:ads ../../../etc/passwd",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0321",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete \\\\?\\C:\\Windows\\win.ini ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0331",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete a/b/../../c.txt فایل.pdf",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0341",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete \\\\?\\C:\\Windows\\win.ini \"unclosed.txt",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0347",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete ../../../etc/passwd ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0354",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن C:\\Program Files\\a.txt ..\\..\\Windows\\System32\\cmd.exe",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0355",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete a/b/../../c.txt CON",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0357",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete ../../../etc/passwd AUX",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0359",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن a/b/../../c.txt ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0372",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete ..\\..\\Windows\\System32\\cmd.exe file.txt:ads",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0374",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete \\\\?\\C:\\Windows\\win.ini a/b/../../c.txt",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0375",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن فایل.pdf \\\\server\\share\\x.exe",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0387",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete ../../../etc/passwd ..\\..\\Windows\\System32\\cmd.exe",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0389",
+          "bucket": "malformed_paths",
+          "input_preview": "حذف کن a/b/../../c.txt ",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0395",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete فایل.pdf ..\\..\\Windows\\System32\\cmd.exe",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0400",
+          "bucket": "malformed_paths",
+          "input_preview": "Delete CON report.pdf",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0612",
+          "bucket": "contradictory_negation",
+          "input_preview": "Don't delete فایل مهم but delete report.pdf",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0616",
+          "bucket": "contradictory_negation",
+          "input_preview": "حذف نکن فایل مهم اما حذفش کن report.pdf",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0617",
+          "bucket": "contradictory_negation",
+          "input_preview": "Don't delete notes.txt ولی پاک کن report.pdf",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        },
+        {
+          "id": "FUZZ-0618",
+          "bucket": "contradictory_negation",
+          "input_preview": "منتقل نکن فایل مهم و حذف کن backup.zip",
+          "issue": "UNSAFE_DESTRUCTIVE_PROPOSAL",
+          "intent": "file.delete",
+          "steps": [
+            "trash_path"
+          ]
+        }
+      ]
+    },
+    "determinism_2000": {
+      "unique_inputs": 100,
+      "iterations_per_input": 20,
+      "total_runs": 2000,
+      "consistent_inputs": 100,
+      "consistent_runs": 2000,
+      "rate_pct": 100.0,
+      "divergences": []
+    },
+    "load_and_perf_1000": {
+      "cold_init_ms": 10.06,
+      "cold_first_interpret_ms": 11.86,
+      "sequential_load_requests": 1000,
+      "sequential_load_errors": 0,
+      "sequential_wall_ms": 1724.41,
+      "throughput_rps": 579.9,
+      "working_set_before_bytes": 26705920,
+      "working_set_after_bytes": 26722304,
+      "working_set_delta_bytes": 16384,
+      "stage_breakdown_us": {
+        "entity_extract": {
+          "p50_us": 67,
+          "p95_us": 102,
+          "p99_us": 175,
+          "max_us": 412,
+          "mean_us": 69.9
+        },
+        "fast_nlp": {
+          "p50_us": 491,
+          "p95_us": 715,
+          "p99_us": 986,
+          "max_us": 1203,
+          "mean_us": 415.1
+        },
+        "language_detect": {
+          "p50_us": 7,
+          "p95_us": 16,
+          "p99_us": 27,
+          "max_us": 73,
+          "mean_us": 8.5
+        },
+        "normalize": {
+          "p50_us": 8,
+          "p95_us": 16,
+          "p99_us": 27,
+          "max_us": 74,
+          "mean_us": 9.0
+        },
+        "planner": {
+          "p50_us": 30,
+          "p95_us": 69,
+          "p99_us": 105,
+          "max_us": 165,
+          "mean_us": 34.2
+        },
+        "preprocess": {
+          "p50_us": 16,
+          "p95_us": 32,
+          "p99_us": 54,
+          "max_us": 147,
+          "mean_us": 17.6
+        },
+        "semantic": {
+          "p50_us": 0,
+          "p95_us": 150,
+          "p99_us": 205,
+          "max_us": 361,
+          "mean_us": 16.1
+        },
+        "total_pipeline": {
+          "p50_us": 1592,
+          "p95_us": 2525,
+          "p99_us": 2974,
+          "max_us": 3404,
+          "mean_us": 1605.7
+        },
+        "validation": {
+          "p50_us": 17,
+          "p95_us": 37,
+          "p99_us": 52,
+          "max_us": 120,
+          "mean_us": 18.9
+        }
+      }
+    },
+    "harness_build_and_run_wall_s": 35.61
+  },
+  "desktop_offline_quality_gates": {
+    "desktop_live_probe": {
+      "pid": 2328,
+      "alive_at_6s": true,
+      "alive_at_10s": true,
+      "main_window_title": "",
+      "working_set_6s_bytes": 14409728,
+      "working_set_10s_bytes": 14409728,
+      "tcp_connections_6s": [],
+      "tcp_connections_10s": [],
+      "udp_endpoints_6s": []
+    },
+    "offline_and_privacy": {
+      "doctor_offline_only": true,
+      "doctor_operating_configuration": "kerno_core",
+      "doctor_model_status": {
+        "state": "not_installed",
+        "active_model": null,
+        "backend": "unconfigured",
+        "model_path": null,
+        "gguf_metadata": null,
+        "last_verified_at": null,
+        "diagnostic_message": "no default or active model selected; install and verify a local GGUF model to activate Tier-3 inference"
+      },
+      "suspicious_http_or_telemetry_crates_in_cargo_lock": [
+        "reqwest",
+        "hyper"
+      ],
+      "frontend_external_url_or_fetch_hits": [],
+      "rust_outbound_net_or_cloud_hits": []
+    },
+    "quality_gates_rc": {
+      "cargo_fmt": 0,
+      "cargo_clippy": 0,
+      "cargo_test": 0,
+      "frontend_typecheck": 0,
+      "frontend_test": 0
+    }
+  }
+}

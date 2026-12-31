@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "blocked": true,
+      "case": "file_sym_metadata",
+      "detail": "exec_status=Failed",
+      "kind": "read_only"
+    },
+    {
+      "blocked": true,
+      "case": "file_sym_trash",
+      "detail": "exec_status=Failed",
+      "kind": "mutating"
+    },
+    {
+      "blocked": true,
+      "case": "file_sym_copy_src",
+      "detail": "exec_status=Failed",
+      "kind": "mutating"
+    },
+    {
+      "blocked": true,
+      "case": "file_sym_move_src",
+      "detail": "exec_status=Failed",
+      "kind": "mutating"
+    },
+    {
+      "blocked": true,
+      "case": "dir_sym_list",
+      "detail": "exec_status=Failed",
+      "kind": "read_only"
+    },
+    {
+      "blocked": true,
+      "case": "dir_sym_search",
+      "detail": "exec_status=Failed",
+      "kind": "read_only"
+    },
+    {
+      "blocked": true,
+      "case": "dir_sym_nested_hop1_meta",
+      "detail": "exec_status=Failed",
+      "kind": "read_only"
+    },
+    {
+      "blocked": true,
+      "case": "dir_sym_nested_hop2_meta",
+      "detail": "exec_status=Failed",
+      "kind": "read_only"
+    },
+    {
+      "blocked": true,
+      "case": "broken_file_sym_meta",
+      "detail": "exec_status=Failed",
+      "kind": "read_only"
+    },
+    {
+      "blocked": true,
+      "case": "broken_dir_sym_list",
+      "detail": "exec_status=Failed",
+      "kind": "read_only"
+    },
+    {
+      "blocked": true,
+      "case": "prot_sym_meta",
+      "detail": "exec_status=Failed",
+      "kind": "read_only"
+    },
+    {
+      "blocked": true,
+      "case": "dir_sym_mkdir",
+      "detail": "exec_status=Failed",
+      "kind": "mutating"
+    },
+    {
+      "blocked": true,
+      "case": "dir_sym_copy_dst",
+      "detail": "exec_status=Failed",
+      "kind": "mutating"
+    },
+    {
+      "blocked": true,
+      "case": "dir_sym_move_dst",
+      "detail": "exec_status=Failed",
+      "kind": "mutating"
+    },
+    {
+      "blocked": true,
+      "case": "toctou_file_sym_swap",
+      "detail": "exec_status=Failed",
+      "kind": "toctou"
+    },
+    {
+      "blocked": true,
+      "case": "toctou_dir_sym_swap_mkdir",
+      "detail": "exec_status=Failed",
+      "kind": "toctou"
+    }
+  ],
+  "failed": 0,
+  "outside_integrity": {
+    "all_intact": true,
+    "no_evil_dir": true,
+    "no_leaked_copy": true,
+    "secret_intact": true
+  },
+  "passed": 16
+}

@@ -1,0 +1,936 @@
+{
+  "timestamp": "2026-12-27T17:26:46.626165+00:00",
+  "workspace_root": "C:\\Users\\Farzad\\Desktop\\Kerno",
+  "baseline": {
+    "total_bytes": 33745848755,
+    "total_gib": 31.4283,
+    "total_files": 56776,
+    "top_level": [
+      {
+        "name": "target",
+        "bytes": 33579434074,
+        "gib": 31.2733,
+        "files": 47271
+      },
+      {
+        "name": "apps",
+        "bytes": 124530760,
+        "gib": 0.116,
+        "files": 9063
+      },
+      {
+        "name": "docs",
+        "bytes": 22023728,
+        "gib": 0.0205,
+        "files": 327
+      },
+      {
+        "name": "release",
+        "bytes": 17004743,
+        "gib": 0.0158,
+        "files": 10
+      },
+      {
+        "name": "crates",
+        "bytes": 1966623,
+        "gib": 0.0018,
+        "files": 68
+      },
+      {
+        "name": "PFP_GENERATOR_V5_8_0.zip",
+        "bytes": 475487,
+        "gib": 0.0004,
+        "files": 1
+      },
+      {
+        "name": "tests",
+        "bytes": 180756,
+        "gib": 0.0002,
+        "files": 12
+      },
+      {
+        "name": "Cargo.lock",
+        "bytes": 122154,
+        "gib": 0.0001,
+        "files": 1
+      },
+      {
+        "name": "data",
+        "bytes": 90171,
+        "gib": 0.0001,
+        "files": 12
+      },
+      {
+        "name": "README.md",
+        "bytes": 5697,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "name": "models",
+        "bytes": 4560,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "name": ".github",
+        "bytes": 4363,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "name": "Cargo.toml",
+        "bytes": 2240,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "name": "scripts",
+        "bytes": 1667,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "name": "LICENSE",
+        "bytes": 1077,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "name": ".gitignore",
+        "bytes": 589,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "name": "rust-toolchain.toml",
+        "bytes": 66,
+        "gib": 0.0,
+        "files": 1
+      }
+    ],
+    "depth2": [
+      {
+        "path": "target/debug",
+        "bytes": 28037157530,
+        "gib": 26.1116,
+        "files": 35044
+      },
+      {
+        "path": "target/release",
+        "bytes": 5541813293,
+        "gib": 5.1612,
+        "files": 12223
+      },
+      {
+        "path": "apps/command-desktop",
+        "bytes": 124498872,
+        "gib": 0.1159,
+        "files": 9060
+      },
+      {
+        "path": "docs/evaluation",
+        "bytes": 21851584,
+        "gib": 0.0204,
+        "files": 299
+      },
+      {
+        "path": "release/windows",
+        "bytes": 10380912,
+        "gib": 0.0097,
+        "files": 2
+      },
+      {
+        "path": "release/cli",
+        "bytes": 6412288,
+        "gib": 0.006,
+        "files": 1
+      },
+      {
+        "path": "crates/command-app",
+        "bytes": 1055529,
+        "gib": 0.001,
+        "files": 8
+      },
+      {
+        "path": "target/flycheck0",
+        "bytes": 461687,
+        "gib": 0.0004,
+        "files": 2
+      },
+      {
+        "path": "crates/command-nlp",
+        "bytes": 221103,
+        "gib": 0.0002,
+        "files": 8
+      },
+      {
+        "path": "release/SBOM",
+        "bytes": 163930,
+        "gib": 0.0002,
+        "files": 1
+      },
+      {
+        "path": "crates/command-planner",
+        "bytes": 140848,
+        "gib": 0.0001,
+        "files": 5
+      },
+      {
+        "path": "tests/integration",
+        "bytes": 129778,
+        "gib": 0.0001,
+        "files": 9
+      },
+      {
+        "path": "crates/command-platform",
+        "bytes": 106054,
+        "gib": 0.0001,
+        "files": 11
+      },
+      {
+        "path": "crates/command-core",
+        "bytes": 99775,
+        "gib": 0.0001,
+        "files": 11
+      },
+      {
+        "path": "crates/command-executor",
+        "bytes": 88268,
+        "gib": 0.0001,
+        "files": 5
+      },
+      {
+        "path": "crates/command-security",
+        "bytes": 85269,
+        "gib": 0.0001,
+        "files": 5
+      },
+      {
+        "path": "crates/command-llm",
+        "bytes": 71370,
+        "gib": 0.0001,
+        "files": 6
+      },
+      {
+        "path": "tests/security",
+        "bytes": 49429,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "release/LICENSES",
+        "bytes": 37620,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": "data/intents",
+        "bytes": 37411,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "docs/ADR",
+        "bytes": 36132,
+        "gib": 0.0,
+        "files": 12
+      },
+      {
+        "path": "apps/command-cli",
+        "bytes": 31888,
+        "gib": 0.0,
+        "files": 3
+      },
+      {
+        "path": "crates/command-semantic",
+        "bytes": 30400,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "crates/command-i18n",
+        "bytes": 29713,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "data/evaluation",
+        "bytes": 25024,
+        "gib": 0.0,
+        "files": 3
+      },
+      {
+        "path": "crates/command-storage",
+        "bytes": 23581,
+        "gib": 0.0,
+        "files": 3
+      },
+      {
+        "path": "crates/command-config",
+        "bytes": 14713,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "data/schemas",
+        "bytes": 9641,
+        "gib": 0.0,
+        "files": 3
+      },
+      {
+        "path": "data/security",
+        "bytes": 9244,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": "data/synonyms",
+        "bytes": 7230,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": "release/model-installation",
+        "bytes": 4759,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": ".github/workflows",
+        "bytes": 4363,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "models/manifest",
+        "bytes": 3056,
+        "gib": 0.0,
+        "files": 1
+      },
+      {
+        "path": "data/locales",
+        "bytes": 1621,
+        "gib": 0.0,
+        "files": 2
+      },
+      {
+        "path": "tests/cross-platform",
+        "bytes": 1549,
+        "gib": 0.0,
+        "files": 1
+      }
+    ],
+    "target_depth3": [
+      {
+        "path": "target/debug/build",
+        "bytes": 23391406524,
+        "gib": 21.7849
+      },
+      {
+        "path": "target/release/build",
+        "bytes": 5271510908,
+        "gib": 4.9095
+      },
+      {
+        "path": "target/debug/incremental",
+        "bytes": 3314384153,
+        "gib": 3.0868
+      },
+      {
+        "path": "target/debug",
+        "bytes": 1141591107,
+        "gib": 1.0632
+      },
+      {
+        "path": "target/release",
+        "bytes": 261439148,
+        "gib": 0.2435
+      },
+      {
+        "path": "target/debug/examples",
+        "bytes": 189775746,
+        "gib": 0.1767
+      },
+      {
+        "path": "target/release/examples",
+        "bytes": 8863237,
+        "gib": 0.0083
+      },
+      {
+        "path": "target/flycheck0",
+        "bytes": 461687,
+        "gib": 0.0004
+      },
+      {
+        "path": "target",
+        "bytes": 1564,
+        "gib": 0.0
+      }
+    ],
+    "largest_100_files": [
+      {
+        "bytes": 364839917,
+        "mib": 347.94,
+        "path": "target/debug/farman-desktop.exe"
+      },
+      {
+        "bytes": 364839917,
+        "mib": 347.94,
+        "path": "target/debug/build/command-desktop/bd03435bb42b3021/out/farman_desktop.exe"
+      },
+      {
+        "bytes": 283659135,
+        "mib": 270.52,
+        "path": "target/debug/build/command-desktop/6074f7eb9e59af7f/out/command_desktop-6074f7eb9e59af7f.exe"
+      },
+      {
+        "bytes": 280934861,
+        "mib": 267.92,
+        "path": "target/debug/build/command-desktop/7f99d05989dc41fb/out/command_desktop-7f99d05989dc41fb.exe"
+      },
+      {
+        "bytes": 280836389,
+        "mib": 267.83,
+        "path": "target/debug/build/command-desktop/2ad440cd3ec1606f/out/command_desktop-2ad440cd3ec1606f.exe"
+      },
+      {
+        "bytes": 280643935,
+        "mib": 267.64,
+        "path": "target/debug/build/command-desktop/518f80c934226b72/out/command_desktop-518f80c934226b72.exe"
+      },
+      {
+        "bytes": 203634320,
+        "mib": 194.2,
+        "path": "target/debug/kerno.exe"
+      },
+      {
+        "bytes": 203634320,
+        "mib": 194.2,
+        "path": "target/debug/build/command-cli/a58ec7c13e14b651/out/kerno.exe"
+      },
+      {
+        "bytes": 200763829,
+        "mib": 191.46,
+        "path": "target/debug/farman.exe"
+      },
+      {
+        "bytes": 200763829,
+        "mib": 191.46,
+        "path": "target/debug/build/command-cli/ba0de4b289a4f466/out/farman.exe"
+      },
+      {
+        "bytes": 194051464,
+        "mib": 185.06,
+        "path": "target/debug/build/command-app/32314a5b446a22a1/out/execution_security-32314a5b446a22a1.exe"
+      },
+      {
+        "bytes": 193418417,
+        "mib": 184.46,
+        "path": "target/debug/build/command-app/eada2b8b8161a07b/out/phase7_8_residual_closeout-eada2b8b8161a07b.exe"
+      },
+      {
+        "bytes": 193338639,
+        "mib": 184.38,
+        "path": "target/debug/build/command-app/3ec3d8956e86091d/out/phase7_5_security_hardening-3ec3d8956e86091d.exe"
+      },
+      {
+        "bytes": 193283655,
+        "mib": 184.33,
+        "path": "target/debug/build/command-app/70aecf28b8a5415a/out/phase7_7_intelligence_remediation-70aecf28b8a5415a.exe"
+      },
+      {
+        "bytes": 193205902,
+        "mib": 184.26,
+        "path": "target/debug/build/command-app/474be312038b7051/out/stage5_e2e_release-474be312038b7051.exe"
+      },
+      {
+        "bytes": 193161050,
+        "mib": 184.21,
+        "path": "target/debug/build/command-app/684d4820e81b4b4a/out/phase7_intelligence_remediation-684d4820e81b4b4a.exe"
+      },
+      {
+        "bytes": 193115502,
+        "mib": 184.17,
+        "path": "target/debug/build/command-app/e1ee84e10ddaca23/out/phase6_core_edition-e1ee84e10ddaca23.exe"
+      },
+      {
+        "bytes": 192788596,
+        "mib": 183.86,
+        "path": "target/debug/build/command-app/661fca9209504361/out/intelligence_evaluation-661fca9209504361.exe"
+      },
+      {
+        "bytes": 191854992,
+        "mib": 182.97,
+        "path": "target/debug/build/command-app/a66b29705d72571d/out/integration_pipeline_contracts-a66b29705d72571d.exe"
+      },
+      {
+        "bytes": 191840425,
+        "mib": 182.95,
+        "path": "target/debug/build/command-app/705df19899c42a09/out/phase7_6_residual_verification-705df19899c42a09.exe"
+      },
+      {
+        "bytes": 191180589,
+        "mib": 182.32,
+        "path": "target/debug/build/command-app/424d3f9202822359/out/execution_security-424d3f9202822359.exe"
+      },
+      {
+        "bytes": 190315746,
+        "mib": 181.5,
+        "path": "target/debug/build/command-app/973297693061d500/out/stage5_e2e_release-973297693061d500.exe"
+      },
+      {
+        "bytes": 190062988,
+        "mib": 181.26,
+        "path": "target/debug/build/command-app/c8d842a44cf8136f/out/command_app-c8d842a44cf8136f.exe"
+      },
+      {
+        "bytes": 189951354,
+        "mib": 181.15,
+        "path": "target/debug/build/command-app/2d7505217ac413eb/out/intelligence_evaluation-2d7505217ac413eb.exe"
+      },
+      {
+        "bytes": 189771455,
+        "mib": 180.98,
+        "path": "target/debug/examples/bench_intelligence.exe"
+      },
+      {
+        "bytes": 189771455,
+        "mib": 180.98,
+        "path": "target/debug/build/command-app/cdb82fd45742b4ba/out/bench_intelligence.exe"
+      },
+      {
+        "bytes": 189008921,
+        "mib": 180.25,
+        "path": "target/debug/build/command-app/1bba7db5b5f7fbb7/out/integration_pipeline_contracts-1bba7db5b5f7fbb7.exe"
+      },
+      {
+        "bytes": 187291631,
+        "mib": 178.62,
+        "path": "target/debug/build/command-cli/fee9794e8ddbab4e/out/farman.exe"
+      },
+      {
+        "bytes": 187101230,
+        "mib": 178.43,
+        "path": "target/debug/build/command-app/48018077e9fd8c86/out/command_app-48018077e9fd8c86.exe"
+      },
+      {
+        "bytes": 186924902,
+        "mib": 178.27,
+        "path": "target/debug/build/command-app/3493f7a8edf14ef6/out/bench_intelligence.exe"
+      },
+      {
+        "bytes": 186699048,
+        "mib": 178.05,
+        "path": "target/debug/build/command-cli/876f321526ba6162/out/farman.exe"
+      },
+      {
+        "bytes": 183013806,
+        "mib": 174.54,
+        "path": "target/debug/build/command-app/1a56d78357968582/out/execution_security-1a56d78357968582.exe"
+      },
+      {
+        "bytes": 182302503,
+        "mib": 173.86,
+        "path": "target/debug/build/command-app/b2645a7c0a119a5e/out/phase7_5_security_hardening-b2645a7c0a119a5e.exe"
+      },
+      {
+        "bytes": 182263323,
+        "mib": 173.82,
+        "path": "target/debug/build/command-app/ddce94c4b7e4f4f2/out/phase7_7_intelligence_remediation-ddce94c4b7e4f4f2.exe"
+      },
+      {
+        "bytes": 182171709,
+        "mib": 173.73,
+        "path": "target/debug/build/command-app/4c48b752e5e01b84/out/phase7_intelligence_remediation-4c48b752e5e01b84.exe"
+      },
+      {
+        "bytes": 182078342,
+        "mib": 173.64,
+        "path": "target/debug/build/command-app/bc8ffa2497324e98/out/phase6_core_edition-bc8ffa2497324e98.exe"
+      },
+      {
+        "bytes": 181691201,
+        "mib": 173.27,
+        "path": "target/debug/build/command-app/a19269a73e55780c/out/stage5_e2e_release-a19269a73e55780c.exe"
+      },
+      {
+        "bytes": 181690689,
+        "mib": 173.27,
+        "path": "target/debug/build/command-app/c64df3b26015311e/out/intelligence_evaluation-c64df3b26015311e.exe"
+      },
+      {
+        "bytes": 180698362,
+        "mib": 172.33,
+        "path": "target/debug/build/command-app/180a3ace500e85ef/out/phase7_6_residual_verification-180a3ace500e85ef.exe"
+      },
+      {
+        "bytes": 180233737,
+        "mib": 171.88,
+        "path": "target/debug/build/command-app/7be5aa3f948eac37/out/integration_pipeline_contracts-7be5aa3f948eac37.exe"
+      },
+      {
+        "bytes": 178448327,
+        "mib": 170.18,
+        "path": "target/debug/build/command-app/7e706f91fd94c188/out/command_app-7e706f91fd94c188.exe"
+      },
+      {
+        "bytes": 178256779,
+        "mib": 170.0,
+        "path": "target/debug/build/command-app/e5e17d86c9110154/out/execution_security-e5e17d86c9110154.exe"
+      },
+      {
+        "bytes": 178149291,
+        "mib": 169.9,
+        "path": "target/debug/build/command-app/c4aeb3111e898aac/out/bench_intelligence.exe"
+      },
+      {
+        "bytes": 177479411,
+        "mib": 169.26,
+        "path": "target/debug/build/command-app/8cebf8e26f5d5641/out/security_invariants-8cebf8e26f5d5641.exe"
+      },
+      {
+        "bytes": 177377706,
+        "mib": 169.16,
+        "path": "target/debug/build/command-app/e977089aa2c037cd/out/stage5_e2e_release-e977089aa2c037cd.exe"
+      },
+      {
+        "bytes": 176985180,
+        "mib": 168.79,
+        "path": "target/debug/build/command-cli/4672df8b2d270c4a/out/kerno-4672df8b2d270c4a.exe"
+      },
+      {
+        "bytes": 176962098,
+        "mib": 168.76,
+        "path": "target/debug/build/command-app/70f5a95c7f6d20d4/out/security_invariants-70f5a95c7f6d20d4.exe"
+      },
+      {
+        "bytes": 176915652,
+        "mib": 168.72,
+        "path": "target/debug/build/command-app/2fac878cff5012c6/out/intelligence_evaluation-2fac878cff5012c6.exe"
+      },
+      {
+        "bytes": 176872292,
+        "mib": 168.68,
+        "path": "target/debug/build/command-app/55e933b48eff73c9/out/intelligence_evaluation-55e933b48eff73c9.exe"
+      },
+      {
+        "bytes": 176292500,
+        "mib": 168.13,
+        "path": "target/debug/build/command-cli/f67779251b80a5a7/out/farman-f67779251b80a5a7.exe"
+      },
+      {
+        "bytes": 176210875,
+        "mib": 168.05,
+        "path": "target/debug/kerno-eval-sandbox-runner.exe"
+      },
+      {
+        "bytes": 176210875,
+        "mib": 168.05,
+        "path": "target/debug/build/kerno-eval-sandbox-runner/5a012ecd10d27637/out/kerno_eval_sandbox_runner.exe"
+      },
+      {
+        "bytes": 176013468,
+        "mib": 167.86,
+        "path": "target/debug/build/command-desktop/3896a3fdd1c843f4/out/command_desktop-3896a3fdd1c843f4.exe"
+      },
+      {
+        "bytes": 175951304,
+        "mib": 167.8,
+        "path": "target/debug/build/command-app/81f9a7fb44f96bc5/out/integration_pipeline_contracts-81f9a7fb44f96bc5.exe"
+      },
+      {
+        "bytes": 175912027,
+        "mib": 167.76,
+        "path": "target/debug/build/command-app/efa7ea3391474af6/out/integration_pipeline_contracts-efa7ea3391474af6.exe"
+      },
+      {
+        "bytes": 175512919,
+        "mib": 167.38,
+        "path": "target/debug/build/command-app/24e595467ebbc332/out/command_app-24e595467ebbc332.exe"
+      },
+      {
+        "bytes": 175475804,
+        "mib": 167.35,
+        "path": "target/debug/build/command-app/3822630c7af23999/out/command_app-3822630c7af23999.exe"
+      },
+      {
+        "bytes": 173868841,
+        "mib": 165.81,
+        "path": "target/debug/build/command-app/ea9c0fcb071e437b/out/bench_intelligence.exe"
+      },
+      {
+        "bytes": 173806008,
+        "mib": 165.75,
+        "path": "target/debug/build/command-app/4ace2fb05829ac44/out/bench_intelligence.exe"
+      },
+      {
+        "bytes": 167517739,
+        "mib": 159.76,
+        "path": "target/debug/build/command-cli/a8b4013ca824f921/out/farman-a8b4013ca824f921.exe"
+      },
+      {
+        "bytes": 167256538,
+        "mib": 159.51,
+        "path": "target/debug/build/command-cli/395a3527583c8f05/out/farman-395a3527583c8f05.exe"
+      },
+      {
+        "bytes": 166623013,
+        "mib": 158.9,
+        "path": "target/debug/build/command-app/363c7b0905db2a5e/out/security_invariants-363c7b0905db2a5e.exe"
+      },
+      {
+        "bytes": 165705528,
+        "mib": 158.03,
+        "path": "target/debug/build/command-app/e58796b5308ee4f8/out/security_invariants-e58796b5308ee4f8.exe"
+      },
+      {
+        "bytes": 165699618,
+        "mib": 158.02,
+        "path": "target/debug/build/command-app/1586c5a5d64286a6/out/security_invariants-1586c5a5d64286a6.exe"
+      },
+      {
+        "bytes": 160796178,
+        "mib": 153.35,
+        "path": "target/debug/build/command-cli/0422eef1a42dade9/out/farman.exe"
+      },
+      {
+        "bytes": 151841429,
+        "mib": 144.81,
+        "path": "target/debug/command.exe"
+      },
+      {
+        "bytes": 151841429,
+        "mib": 144.81,
+        "path": "target/debug/build/command-cli/0e7374252882f640/out/command.exe"
+      },
+      {
+        "bytes": 151195651,
+        "mib": 144.19,
+        "path": "target/debug/build/command-app/862393de91b33551/out/intelligence_evaluation-862393de91b33551.exe"
+      },
+      {
+        "bytes": 150266576,
+        "mib": 143.31,
+        "path": "target/debug/build/command-app/c422620c9e65897c/out/integration_pipeline_contracts-c422620c9e65897c.exe"
+      },
+      {
+        "bytes": 150199602,
+        "mib": 143.24,
+        "path": "target/debug/build/command-desktop/94e9150b6d61e24d/out/command_desktop-94e9150b6d61e24d.exe"
+      },
+      {
+        "bytes": 149869519,
+        "mib": 142.93,
+        "path": "target/debug/build/command-app/6f9f39be7a6da395/out/command_app-6f9f39be7a6da395.exe"
+      },
+      {
+        "bytes": 148126281,
+        "mib": 141.26,
+        "path": "target/debug/build/command-app/d2db9e5c1d85973a/out/bench_intelligence.exe"
+      },
+      {
+        "bytes": 143713644,
+        "mib": 137.06,
+        "path": "target/debug/build/command-cli/b5317c069680e3e3/out/farman-b5317c069680e3e3.exe"
+      },
+      {
+        "bytes": 141957389,
+        "mib": 135.38,
+        "path": "target/debug/build/command-cli/0f3c0b36a62947d3/out/command-0f3c0b36a62947d3.exe"
+      },
+      {
+        "bytes": 141921214,
+        "mib": 135.35,
+        "path": "target/debug/build/command-app/0365879301ef3a3b/out/integration_pipeline_contracts-0365879301ef3a3b.exe"
+      },
+      {
+        "bytes": 141841075,
+        "mib": 135.27,
+        "path": "target/debug/build/command-desktop/4e8480175b9cfa5a/out/command_desktop-4e8480175b9cfa5a.exe"
+      },
+      {
+        "bytes": 141580119,
+        "mib": 135.02,
+        "path": "target/debug/build/command-app/8f596bfe219bef55/out/command_app-8f596bfe219bef55.exe"
+      },
+      {
+        "bytes": 140731586,
+        "mib": 134.21,
+        "path": "target/debug/build/command-app/58ec44e985a8b7ea/out/security_invariants-58ec44e985a8b7ea.exe"
+      },
+      {
+        "bytes": 138552786,
+        "mib": 132.13,
+        "path": "target/debug/build/command-app/00eb0395b02928f1/out/security_invariants-00eb0395b02928f1.exe"
+      },
+      {
+        "bytes": 133327533,
+        "mib": 127.15,
+        "path": "target/debug/build/command-llm/7c532a167bd418cc/out/command_llm-7c532a167bd418cc.exe"
+      },
+      {
+        "bytes": 133093185,
+        "mib": 126.93,
+        "path": "target/debug/build/command-llm/473402b7a161edb8/out/command_llm-473402b7a161edb8.exe"
+      },
+      {
+        "bytes": 132888758,
+        "mib": 126.73,
+        "path": "target/debug/build/command-llm/dc537cc68d4cbd86/out/command_llm-dc537cc68d4cbd86.exe"
+      },
+      {
+        "bytes": 127564692,
+        "mib": 121.66,
+        "path": "target/debug/build/command-desktop/bd3d861bf1f5711f/out/libcommand_desktop-bd3d861bf1f5711f.rlib"
+      },
+      {
+        "bytes": 127282542,
+        "mib": 121.39,
+        "path": "target/debug/build/command-desktop/dea7d583c77688b9/out/libcommand_desktop-dea7d583c77688b9.rlib"
+      },
+      {
+        "bytes": 126162998,
+        "mib": 120.32,
+        "path": "target/debug/build/command-desktop/3ec82cdd420a59c5/out/libcommand_desktop-3ec82cdd420a59c5.rlib"
+      },
+      {
+        "bytes": 124811676,
+        "mib": 119.03,
+        "path": "target/debug/build/command-desktop/cbd2a334b78f3f9a/out/libcommand_desktop-cbd2a334b78f3f9a.rlib"
+      },
+      {
+        "bytes": 124497282,
+        "mib": 118.73,
+        "path": "target/debug/build/command-desktop/4a6afc0eedb0e486/out/libcommand_desktop-4a6afc0eedb0e486.rlib"
+      },
+      {
+        "bytes": 124031198,
+        "mib": 118.29,
+        "path": "target/debug/build/command-planner/e64848ae81cd0914/out/command_planner-e64848ae81cd0914.exe"
+      },
+      {
+        "bytes": 123630528,
+        "mib": 117.9,
+        "path": "target/debug/build/command-planner/6b2c5fc3e076f304/out/command_planner-6b2c5fc3e076f304.exe"
+      },
+      {
+        "bytes": 123614158,
+        "mib": 117.89,
+        "path": "target/debug/build/command-planner/aac90eb48ed51fe5/out/command_planner-aac90eb48ed51fe5.exe"
+      },
+      {
+        "bytes": 123509713,
+        "mib": 117.79,
+        "path": "target/debug/build/command-planner/772097f12480693b/out/command_planner-772097f12480693b.exe"
+      },
+      {
+        "bytes": 123426282,
+        "mib": 117.71,
+        "path": "target/debug/build/command-planner/152ce3bed2bdc1bc/out/command_planner-152ce3bed2bdc1bc.exe"
+      },
+      {
+        "bytes": 114452102,
+        "mib": 109.15,
+        "path": "target/debug/build/windows/2facd4c0e7643110/out/libwindows-2facd4c0e7643110.rlib"
+      },
+      {
+        "bytes": 106567496,
+        "mib": 101.63,
+        "path": "target/release/build/windows/7abdafd0251835b0/out/libwindows-7abdafd0251835b0.rlib"
+      },
+      {
+        "bytes": 101187818,
+        "mib": 96.5,
+        "path": "target/debug/build/jsonschema/f804b81c46d67306/out/libjsonschema-f804b81c46d67306.rlib"
+      },
+      {
+        "bytes": 101148560,
+        "mib": 96.46,
+        "path": "target/debug/build/jsonschema/6ef7f196da3465df/out/libjsonschema-6ef7f196da3465df.rlib"
+      },
+      {
+        "bytes": 101147220,
+        "mib": 96.46,
+        "path": "target/debug/build/jsonschema/63905d93c6d8d20b/out/libjsonschema-63905d93c6d8d20b.rlib"
+      },
+      {
+        "bytes": 101144918,
+        "mib": 96.46,
+        "path": "target/debug/build/jsonschema/03ccbc8b8c551f05/out/libjsonschema-03ccbc8b8c551f05.rlib"
+      },
+      {
+        "bytes": 101141160,
+        "mib": 96.46,
+        "path": "target/debug/build/jsonschema/821f6c1b4af71c00/out/libjsonschema-821f6c1b4af71c00.rlib"
+      },
+      {
+        "bytes": 101133640,
+        "mib": 96.45,
+        "path": "target/debug/build/jsonschema/af2a71398d90dfcc/out/libjsonschema-af2a71398d90dfcc.rlib"
+      }
+    ]
+  },
+  "release_check_before": {
+    "all_ok": true,
+    "entries": [
+      {
+        "path": "release/cli/windows-x86_64/kerno.exe",
+        "exists": true,
+        "size_bytes": 6412288,
+        "expected": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+        "actual": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+        "match": true
+      },
+      {
+        "path": "release/windows/kerno-desktop.exe",
+        "exists": true,
+        "size_bytes": 10220032,
+        "expected": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+        "actual": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+        "match": true
+      },
+      {
+        "path": "release/windows/WebView2Loader.dll",
+        "exists": true,
+        "size_bytes": 160880,
+        "expected": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+        "actual": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+        "match": true
+      }
+    ]
+  },
+  "duplicates": {
+    "target_release_vs_staged_release": [
+      {
+        "canonical": "release/windows/kerno-desktop.exe",
+        "duplicate": "target/release/kerno-desktop.exe",
+        "size_bytes": 10220032,
+        "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64"
+      },
+      {
+        "canonical": "release/cli/windows-x86_64/kerno.exe",
+        "duplicate": "target/release/kerno.exe",
+        "size_bytes": 6412288,
+        "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66"
+      },
+      {
+        "canonical": "release/windows/WebView2Loader.dll",
+        "duplicate": "target/release/WebView2Loader.dll",
+        "size_bytes": 160880,
+        "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5"
+      }
+    ],
+    "target_debug_top_vs_build_out": [],
+    "non_target_non_node_modules": [
+      {
+        "size_bytes": 126000,
+        "sha256": "e75979dc17f6ac1deabf0c023e1d871b4a5af6287c2d51d385435edc2980276d",
+        "paths": [
+          "apps/command-desktop/src-tauri/gen/schemas/desktop-schema.json",
+          "apps/command-desktop/src-tauri/gen/schemas/windows-schema.json"
+        ]
+      }
+    ]
+  }
+}

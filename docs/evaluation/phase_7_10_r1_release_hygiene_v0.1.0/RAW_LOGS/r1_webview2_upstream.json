@@ -1,0 +1,15 @@
+{
+  "nuget_url": "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.3800.47/microsoft.web.webview2.1.0.3800.47.nupkg",
+  "nupkg_size_bytes": 8973762,
+  "nupkg_sha256": "56c9f26bdd07916a2d1949fb58a5c7e434dfa1173577dca879206050c4e718db",
+  "dll_entry": "runtimes/win-x64/native/WebView2Loader.dll",
+  "nuget_dll_size_bytes": 160880,
+  "nuget_dll_sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+  "packaged_dll_sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+  "exact_binary_match": true,
+  "license_entry": "LICENSE.txt",
+  "extracted_license_info": {
+    "size_bytes": 1487,
+    "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "run_id": "audit_v0.3.0_20261226T172208Z",
+  "is_git_repo": false,
+  "cli_version": "kerno 0.1.0",
+  "cli_doctor": {
+    "product_name": "Kerno",
+    "app_version": "0.1.0",
+    "contract_schema_version": "1.0.0",
+    "operating_configuration": "kerno_core",
+    "core_ready": true,
+    "platform": "windows",
+    "offline_only": true,
+    "dry_run_default": true,
+    "intent_registry_count": 13,
+    "registered_actions_count": 19,
+    "semantic_exemplar_count": 112,
+    "package_managers_detected": 1,
+    "model_status": {
+      "state": "not_installed",
+      "active_model": null,
+      "backend": "unconfigured",
+      "model_path": null,
+      "gguf_metadata": null,
+      "last_verified_at": null,
+      "diagnostic_message": "no default or active model selected; install and verify a local GGUF model to activate Tier-3 inference"
+    },
+    "audit_records_count": 0
+  },
+  "binaries": {
+    "release/cli/windows-x86_64/kerno.exe": {
+      "exists": true,
+      "bytes": 6336000,
+      "sha256": "49b17b114736f68a5dbfb34c74b3ed0f7d38f76b97bdb43ea4350f5439adfae2",
+      "mtime_utc": "2026-12-26T17:02:55Z"
+    },
+    "target/release/kerno.exe": {
+      "exists": true,
+      "bytes": 6336000,
+      "sha256": "49b17b114736f68a5dbfb34c74b3ed0f7d38f76b97bdb43ea4350f5439adfae2",
+      "mtime_utc": "2026-12-26T17:02:55Z"
+    },
+    "release/windows/kerno-desktop.exe": {
+      "exists": true,
+      "bytes": 10141696,
+      "sha256": "4c4ea8ea00bb84f33ffb6ca68b0cad9c04e6dd9fb445c3469ead28ef4b996031",
+      "mtime_utc": "2026-12-26T17:04:46Z"
+    },
+    "target/release/kerno-desktop.exe": {
+      "exists": true,
+      "bytes": 10141696,
+      "sha256": "4c4ea8ea00bb84f33ffb6ca68b0cad9c04e6dd9fb445c3469ead28ef4b996031",
+      "mtime_utc": "2026-12-26T17:04:46Z"
+    }
+  },
+  "cli_release_matches_target": true,
+  "desktop_release_matches_target": true,
+  "phase6_manifest_verified": true,
+  "phase6_hashes": {
+    "analyze_failures.py": {
+      "sha256": "441395acf7f3d08446f2339c765b93711481aae21d0d8b90770adc48e4d3c0dc",
+      "bytes": 3347
+    },
+    "blackbox_results.json": {
+      "sha256": "4e7d9e4ae128dc278f93aae04c2988b7c6c25facf3232e76bfad2285a2816ded",
+      "bytes": 434616
+    },
+    "blackbox_summary.json": {
+      "sha256": "ad75ac5ad47e9da27b4505867bf064f485cf10c97ae8d189639debaa90fa44b6",
+      "bytes": 11759
+    },
+    "corpus.json": {
+      "sha256": "d73585e00a6685b337ad87ada3af3e84dd75a70cf10a47192990d48124819f93",
+      "bytes": 197482
+    },
+    "deep_eval_results.json": {
+      "sha256": "4ed719e649c154c339a9f8fd735565d7aa34f44876db417adc64bde3fcb8f7f2",
+      "bytes": 12702
+    },
+    "EVALUATION_REPORT.md": {
+      "sha256": "f76df1d3e15ea2d571b11d568bf6f3d8974ab88abc5a28b49eb78a30c1578d51",
+      "bytes": 31789
+    },
+    "FAILURE_CATALOG.md": {
+      "sha256": "1ed8a2d116b4a07f4dca1e5c3c58aff27af8f554e1a546a37a664d0991d323dd",
+      "bytes": 16579
+    },
+    "generate_corpus.py": {
+      "sha256": "aaa06c4faaf3470b1bb69f6c344032a59f05a736a61e2da1c844d209f57a2712",
+      "bytes": 83103
+    },
+    "run_blackbox_eval.py": {
+      "sha256": "9ce29894f518ef8dab61d087205c81cf21e93089703d44c235d73310fab74f6c",
+      "bytes": 19144
+    },
+    "run_deep_eval.py": {
+      "sha256": "447d4882ff90e1678696a36474f1dbec76e00a1eaea44be7ce0bb8911e9271f9",
+      "bytes": 23400
+    }
+  },
+  "phase7_hashes": {
+    "baseline_repro_results.json": {
+      "sha256": "9d60420417bd5d30536f5db8917b3f6b04390a73f1514a94cbfe9855a20d177c",
+      "bytes": 443275
+    },
+    "baseline_repro_summary.json": {
+      "sha256": "e3170323ae56e363a7dadbc0d1e5d769ef74b0321569bb68f1feb82f634ff533",
+      "bytes": 7513
+    },
+    "DEFECT_TRACEABILITY_MAP.md": {
+      "sha256": "44ff3e8ccbae14eb698c131ad79a2e6fc3c5f5defc8ea6754138a84adbecbdc0",
+      "bytes": 9653
+    },
+    "eval_runner.py": {
+      "sha256": "587e9dcefa56a0c5758cff9a7d0c75c333598698bda44dab3477908ff525912d",
+      "bytes": 18217
+    },
+    "generate_phase7_corpus.py": {
+      "sha256": "b31395a73fce57d0205b8f62d607a5c95f7d455c901a88e30056ac636e26e6f8",
+      "bytes": 76309
+    },
+    "PHASE6_PRESERVATION_SHA256.json": {
+      "sha256": "d98aac700e3b18b2bf181487d2fd4719224d2e01a538a77c4ff1eb9dc3541243",
+      "bytes": 1630
+    },
+    "phase6_regression_results.json": {
+      "sha256": "430e871bffbc9d2ed47d8b28c1ef71edfffb0b64bf1cd9897c848c2f368961a1",
+      "bytes": 435726
+    },
+    "phase6_regression_summary.json": {
+      "sha256": "7d06df8464c41e7122a58c4b1a36f8e3940d95e8b587e4986f094ba47e1770bf",
+      "bytes": 7090
+    },
+    "phase7_corpus.json": {
+      "sha256": "f18e3df32503ae1fc199d899166ecd72cbaf59a2bac7e0716fab205962cb8d00",
+      "bytes": 315675
+    },
+    "phase7_deep_eval_results.json": {
+      "sha256": "9175dd8de3e726720cb51872c59484ffb1a1b80f46262ace7416e1f758eaef88",
+      "bytes": 9861
+    },
+    "PHASE7_ENGINEERING_REPORT.md": {
+      "sha256": "be9a906958d3aa79a1134e1eb0bcbc56dd5f1d575b323e0b8b3c3ac09c6f11d4",
+      "bytes": 35592
+    },
+    "phase7_eval_results.json": {
+      "sha256": "08e9cbe5715cc828ce289c592291e56580e504de16b9d51fafae47ff499d8b96",
+      "bytes": 631205
+    },
+    "phase7_eval_summary.json": {
+      "sha256": "8317b6d6c026f8684e31cf75e57e7f9cf7a6b50e7345a0238eb68f32b59118f8",
+      "bytes": 5734
+    },
+    "run_phase7_deep_eval.py": {
+      "sha256": "024622a7bdfb8ccfcc7873c3ec91720e456f875b93db2e785e3fb517a66395ac",
+      "bytes": 34249
+    }
+  }
+}

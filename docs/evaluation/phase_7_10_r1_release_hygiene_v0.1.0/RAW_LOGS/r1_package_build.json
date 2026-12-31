@@ -1,0 +1,458 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T11:50:35Z",
+  "build_id": "kerno-0.1.0-kerno-core-win-x64-r1",
+  "product": "Kerno",
+  "version": "0.1.0",
+  "edition": "KERNO_CORE",
+  "revision": "R1",
+  "distribution_form": "portable_zip",
+  "installer_available": false,
+  "target_platform": "Windows 10 Pro 10.0.19045",
+  "architecture": "x86_64",
+  "rust_target": "x86_64-pc-windows-gnu",
+  "webview2_runtime_verified": "158.0.4370.33",
+  "offline_policy_level": "core_offline",
+  "approved_waiver": "WAIVER-P79-010-CORE-L1-v0.1.0",
+  "p79_010_core_offline_status": "WAIVED_WITH_APPROVED_SCOPE_EXCEPTION",
+  "p79_010_strict_offline_status": "BLOCKED_ENVIRONMENT",
+  "strict_offline_status": "NOT_IMPLEMENTED / NOT_QUALIFIED",
+  "phase_8_status": "NOT_STARTED",
+  "supersedes_hygiene_of": {
+    "filename": "Kerno-0.1.0-KERNO_CORE-Windows-x64.zip",
+    "size_bytes": 7695026,
+    "sha256": "2b4d2cb3a15ef25ea1b82818e0875fc68842b2a941db6ac7d7adea6f81d52035",
+    "preserved_unchanged": true
+  },
+  "package": {
+    "filename": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1.zip",
+    "path": "dist/releases/Kerno-0.1.0-KERNO_CORE-Windows-x64-R1.zip",
+    "root_directory": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/",
+    "size_bytes": 7838840,
+    "sha256": "58a8bede0ac443f3c7ed937a009e50fbc1eb8f07e0476ef2a98120edee660cef",
+    "file_count": 24,
+    "uncompressed_size_bytes": 19723565,
+    "compression_ratio": 0.3974,
+    "space_savings_percent": 60.26,
+    "compression_method": "ZIP_DEFLATED (level 9)",
+    "reproducible_dual_build_match": true,
+    "crc_check_failed_entry": null
+  },
+  "metadata_files": {
+    "sbom": {
+      "path": "dist/releases/R1_SBOM.cdx.json",
+      "size_bytes": 562979,
+      "sha256": "d4837f4e6d687377bf2f740c0378a7e9824f0d5ad5d45cafe025bbd8ab8d9fce"
+    },
+    "licenses": {
+      "path": "dist/releases/R1_THIRD_PARTY_LICENSES.md",
+      "size_bytes": 35136,
+      "sha256": "147abe3f1eed7de330ab087ff10bcf8924c1d7374def9a5201b533553b944edd"
+    },
+    "checksums": "dist/releases/R1_SHA256SUMS.txt",
+    "inventory": "dist/releases/R1_PACKAGE_INVENTORY.md",
+    "evidence_dir": "docs/evaluation/phase_7_10_r1_release_hygiene_v0.1.0/"
+  },
+  "safety_audit": {
+    "sorted_deterministic_order": true,
+    "duplicate_entries": [],
+    "bad_or_traversal_paths": [],
+    "symlink_entries": [],
+    "forbidden_or_dev_entries": []
+  },
+  "release_limitations": [
+    "Qualified solely for Windows 10 Pro 10.0.19045 x86_64 portable ZIP under WAIVER-P79-010-CORE-L1-v0.1.0",
+    "Windows 11, Linux, macOS, and MSI/NSIS/DEB/DMG installers are NOT qualified or included",
+    "Strict Offline (Level 2) is NOT_IMPLEMENTED and NOT_QUALIFIED; P79-010 remains BLOCKED_ENVIRONMENT for Strict Offline",
+    "Microsoft Edge WebView2 Runtime may initiate first-run external TLS connection (config.edge.skype.com:443); encrypted payloads were not inspected",
+    "Phase 8 Optional Local AI (GGUF / llama.cpp) is NOT_STARTED and excluded",
+    "Desktop stores data in %APPDATA%\\local.kerno.desktop\\kerno_desktop.sqlite (no beside-executable portable-data mode)",
+    "Rust panic locations contain non-identifying remapped prefixes (/user\\.cargo\\..., /user\\.rustup\\...) with zero username, hostname, drive letter, or workspace path"
+  ],
+  "files": [
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/FIRST_RUN_EN_FA.md",
+      "relative_path": "FIRST_RUN_EN_FA.md",
+      "size_bytes": 5933,
+      "compressed_bytes": 2730,
+      "sha256": "1fec06d9397d912ff208ccaf4f1e39ee826863d4597a716effd151c465b9784d",
+      "crc32": "69db7bcb",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/INSTALLATION.md",
+      "relative_path": "INSTALLATION.md",
+      "size_bytes": 6359,
+      "compressed_bytes": 2910,
+      "sha256": "534baef4c710409b3d95e842b76cff8f9ffc6ce2f576ce68e4d1f33935b5c920",
+      "crc32": "12b999f1",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/THIRD_PARTY_LICENSES.md",
+      "relative_path": "LICENSES/THIRD_PARTY_LICENSES.md",
+      "size_bytes": 35136,
+      "compressed_bytes": 6419,
+      "sha256": "147abe3f1eed7de330ab087ff10bcf8924c1d7374def9a5201b533553b944edd",
+      "crc32": "a74c4ce6",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-APACHE-2.0.txt",
+      "relative_path": "LICENSES/texts/LICENSE-APACHE-2.0.txt",
+      "size_bytes": 11323,
+      "compressed_bytes": 3933,
+      "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a",
+      "crc32": "128d76a8",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-BSD-2-CLAUSE.txt",
+      "relative_path": "LICENSES/texts/LICENSE-BSD-2-CLAUSE.txt",
+      "size_bytes": 1275,
+      "compressed_bytes": 683,
+      "sha256": "83c1763356e822adde0a2cae748d938a73fdc263849ccff6b27776dff213bd32",
+      "crc32": "2ba34662",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-BSD-3-CLAUSE.txt",
+      "relative_path": "LICENSES/texts/LICENSE-BSD-3-CLAUSE.txt",
+      "size_bytes": 1483,
+      "compressed_bytes": 782,
+      "sha256": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae",
+      "crc32": "7c052a2d",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-CC0-1.0.txt",
+      "relative_path": "LICENSES/texts/LICENSE-CC0-1.0.txt",
+      "size_bytes": 7048,
+      "compressed_bytes": 2803,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "crc32": "9b02273a",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-ISC.txt",
+      "relative_path": "LICENSES/texts/LICENSE-ISC.txt",
+      "size_bytes": 880,
+      "compressed_bytes": 532,
+      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+      "crc32": "85fd7d9b",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-KERNO-MIT.txt",
+      "relative_path": "LICENSES/texts/LICENSE-KERNO-MIT.txt",
+      "size_bytes": 1077,
+      "compressed_bytes": 644,
+      "sha256": "6c0425b2a2b5705b455834f7ed81ad0a1b77f38a6e4782e0cd850a55a92e8ee0",
+      "crc32": "b9959ccc",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-MIT-0.txt",
+      "relative_path": "LICENSES/texts/LICENSE-MIT-0.txt",
+      "size_bytes": 904,
+      "compressed_bytes": 559,
+      "sha256": "010492e490b92ec85db01daad2a290ea5959f29314a1c4ff25e7a172e223abf9",
+      "crc32": "4d6a58aa",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-MIT.txt",
+      "relative_path": "LICENSES/texts/LICENSE-MIT.txt",
+      "size_bytes": 1055,
+      "compressed_bytes": 637,
+      "sha256": "45f522cacecb1023856e46df79ca625dfc550c94910078bd8aec6e02880b3d42",
+      "crc32": "27736cc3",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-MPL-2.0.txt",
+      "relative_path": "LICENSES/texts/LICENSE-MPL-2.0.txt",
+      "size_bytes": 16726,
+      "compressed_bytes": 5306,
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+      "crc32": "89884678",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-UNICODE-3.0.txt",
+      "relative_path": "LICENSES/texts/LICENSE-UNICODE-3.0.txt",
+      "size_bytes": 2195,
+      "compressed_bytes": 1190,
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2",
+      "crc32": "61c6dee2",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-UNLICENSE.txt",
+      "relative_path": "LICENSES/texts/LICENSE-UNLICENSE.txt",
+      "size_bytes": 1211,
+      "compressed_bytes": 701,
+      "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+      "crc32": "98cef4de",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-WEBVIEW2-LOADER-MICROSOFT.txt",
+      "relative_path": "LICENSES/texts/LICENSE-WEBVIEW2-LOADER-MICROSOFT.txt",
+      "size_bytes": 1487,
+      "compressed_bytes": 781,
+      "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55",
+      "crc32": "a6a017b9",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/LICENSE-ZLIB.txt",
+      "relative_path": "LICENSES/texts/LICENSE-ZLIB.txt",
+      "size_bytes": 856,
+      "compressed_bytes": 455,
+      "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744",
+      "crc32": "8a884a7a",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/LICENSES/texts/NOTICES-AND-COPYRIGHTS.txt",
+      "relative_path": "LICENSES/texts/NOTICES-AND-COPYRIGHTS.txt",
+      "size_bytes": 2267368,
+      "compressed_bytes": 95662,
+      "sha256": "51de8611e45bd2867f7ee303f2fcd0fb4d7d5ef5445d0beca231044e642096a3",
+      "crc32": "585586e3",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/R1_PACKAGE_SHA256SUMS.txt",
+      "relative_path": "R1_PACKAGE_SHA256SUMS.txt",
+      "size_bytes": 2259,
+      "compressed_bytes": 1198,
+      "sha256": "db9f1b78807d97ee733493254bcb4c42120113977dee78a18764aa1f6bbc2e51",
+      "crc32": "8279315b",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/README.md",
+      "relative_path": "README.md",
+      "size_bytes": 4725,
+      "compressed_bytes": 2277,
+      "sha256": "133a289435de26d4abcf2e8c2098ca2332e68b4d916022c1d04bf8e419b67bdf",
+      "crc32": "f5f5a900",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/RELEASE_NOTES.md",
+      "relative_path": "RELEASE_NOTES.md",
+      "size_bytes": 4230,
+      "compressed_bytes": 2320,
+      "sha256": "c3a8e636f3ee16e13ce1d7546a899666a3e143eaa7273fb2266b399343e5a2ea",
+      "crc32": "20d8f091",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/SBOM/kerno-0.1.0-r1-windows-x64.cdx.json",
+      "relative_path": "SBOM/kerno-0.1.0-r1-windows-x64.cdx.json",
+      "size_bytes": 562979,
+      "compressed_bytes": 41470,
+      "sha256": "d4837f4e6d687377bf2f740c0378a7e9824f0d5ad5d45cafe025bbd8ab8d9fce",
+      "crc32": "3b64beca",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/cli/windows-x86_64/kerno.exe",
+      "relative_path": "cli/windows-x86_64/kerno.exe",
+      "size_bytes": 6409728,
+      "compressed_bytes": 2987607,
+      "sha256": "a053c22ff6ead5bbadd726444eb8c0a2207554e52e5daacf86745e5b27d97f12",
+      "crc32": "181b595b",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/windows/WebView2Loader.dll",
+      "relative_path": "windows/WebView2Loader.dll",
+      "size_bytes": 160880,
+      "compressed_bytes": 82697,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "crc32": "51314bec",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "archive_path": "Kerno-0.1.0-KERNO_CORE-Windows-x64-R1/windows/kerno-desktop.exe",
+      "relative_path": "windows/kerno-desktop.exe",
+      "size_bytes": 10216448,
+      "compressed_bytes": 4589388,
+      "sha256": "e6053b3f8a5e05866f5af65b46dc7605f91905436cbe81cecc5fd4e8f4c997c6",
+      "crc32": "bd53a467",
+      "date_time": [
+        2026,
+        12,
+        29,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

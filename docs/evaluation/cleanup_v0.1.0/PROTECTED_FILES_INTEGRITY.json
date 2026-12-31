@@ -1,0 +1,1982 @@
+{
+  "timestamp": "2026-12-27T17:28:22.283039+00:00",
+  "total_protected_files": 485,
+  "post_cleanup_verification": {
+    "total": 485,
+    "matched": 485,
+    "missing": [],
+    "mismatches": []
+  },
+  "release_checksums_after": {
+    "all_ok": true,
+    "entries": [
+      {
+        "path": "release/cli/windows-x86_64/kerno.exe",
+        "exists": true,
+        "size_bytes": 6412288,
+        "expected": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+        "actual": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+        "match": true
+      },
+      {
+        "path": "release/windows/kerno-desktop.exe",
+        "exists": true,
+        "size_bytes": 10220032,
+        "expected": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+        "actual": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+        "match": true
+      },
+      {
+        "path": "release/windows/WebView2Loader.dll",
+        "exists": true,
+        "size_bytes": 160880,
+        "expected": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+        "actual": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+        "match": true
+      }
+    ]
+  },
+  "all_intact": true,
+  "files": {
+    ".github/workflows/ci.yml": {
+      "size_bytes": 2105,
+      "sha256": "bc7ef0c37909023b42bdd2ca8e641afa2c40a4c0fbe118834a794fa6162c023c"
+    },
+    ".github/workflows/release.yml": {
+      "size_bytes": 2258,
+      "sha256": "da0a053ba0341c1ea7def0af97ad845bc4985011f3c1c0c7382456805949b0ca"
+    },
+    ".gitignore": {
+      "size_bytes": 589,
+      "sha256": "42466fa5648e822f73622143b737f08cb46396ee244e627a5a30e7b973e95b70"
+    },
+    "Cargo.lock": {
+      "size_bytes": 122154,
+      "sha256": "d9c67d8a13be05f1eec8abfe8bf40ff5d197ab88dc7e2531cf55e153b94d6462"
+    },
+    "Cargo.toml": {
+      "size_bytes": 2240,
+      "sha256": "c79b3e5459df9e0cfba0f38ed5010365c1ee3405042fef7bf93ea0a02e142434"
+    },
+    "LICENSE": {
+      "size_bytes": 1077,
+      "sha256": "6c0425b2a2b5705b455834f7ed81ad0a1b77f38a6e4782e0cd850a55a92e8ee0"
+    },
+    "PFP_GENERATOR_V5_8_0.zip": {
+      "size_bytes": 475487,
+      "sha256": "aa637b2f81bc01bb85f162001e868ad61cda477ce3033b30f5ff553f3088dbb1"
+    },
+    "README.md": {
+      "size_bytes": 5697,
+      "sha256": "3392e368356a58d71dae5760bd57654cf10337130bca866e5d5ed60c38adfc26"
+    },
+    "apps/command-cli/Cargo.toml": {
+      "size_bytes": 555,
+      "sha256": "cc4db1979e7833e844b0ba039926406e459ae48a29f2c335c065252d4d41e103"
+    },
+    "apps/command-cli/src/main.rs": {
+      "size_bytes": 27840,
+      "sha256": "52b54d57b740eea2fe4728aaab461a6f1a18f3b8add12e163561db3cce44578d"
+    },
+    "apps/command-cli/tests/cli_e2e.rs": {
+      "size_bytes": 3493,
+      "sha256": "c92c3ad1f055b1649baaa47c7201435f762fadb0b0b785714e7dd78a558efbd4"
+    },
+    "apps/command-desktop/dist/assets/index-BquEL48-.css": {
+      "size_bytes": 9727,
+      "sha256": "b0e137e45efc6b28a33e64dda2c4a5fe453d6fabbc20c5502a45fc2dad078399"
+    },
+    "apps/command-desktop/dist/assets/index-uRlJcBdq.js": {
+      "size_bytes": 325765,
+      "sha256": "980d201a9d64d964b46e6fbca8bc87db6500ea4f499d918692526a69da516d47"
+    },
+    "apps/command-desktop/dist/index.html": {
+      "size_bytes": 453,
+      "sha256": "5131dccd444ebe03dbb57ea798f587c2d9abd901f88b2549f3b26f25e88185ed"
+    },
+    "apps/command-desktop/index.html": {
+      "size_bytes": 355,
+      "sha256": "3cc431b8437a1a232b57cc8a106f653036d766db67ff50925128ef0ee928e87e"
+    },
+    "apps/command-desktop/package-lock.json": {
+      "size_bytes": 105898,
+      "sha256": "64e67ea63f64ed3d50a37e24570e6d761fc474d00c44a6a35c48e9cb0a497c15"
+    },
+    "apps/command-desktop/package.json": {
+      "size_bytes": 945,
+      "sha256": "106fb87acc011d52b62483996f4d6f78d50ead72ea02054c03f6455f681bd9d8"
+    },
+    "apps/command-desktop/src-tauri/Cargo.toml": {
+      "size_bytes": 1023,
+      "sha256": "c01495ddb7641abcf7de7630246593457a3adf2a6654a82118d5adfa75c126f7"
+    },
+    "apps/command-desktop/src-tauri/build.rs": {
+      "size_bytes": 40,
+      "sha256": "6aeeab41bc35efde4e3c2b644a6248f7fc06d24ae30b75c0d33491cbb0c1fa31"
+    },
+    "apps/command-desktop/src-tauri/capabilities/default.json": {
+      "size_bytes": 404,
+      "sha256": "719949e8580e6eadcca7c6977fa9421c36217471926ad44b83bd2d3b59ae5790"
+    },
+    "apps/command-desktop/src-tauri/gen/schemas/acl-manifests.json": {
+      "size_bytes": 72102,
+      "sha256": "ddb6764636dbbee5723bfacfbf2c97702987000f9f947235397f58c6800d052a"
+    },
+    "apps/command-desktop/src-tauri/gen/schemas/capabilities.json": {
+      "size_bytes": 344,
+      "sha256": "312ec7cfaebaa3c9b4fa79da5eb736a2dfa0286917a4a02281044ee9d27f6816"
+    },
+    "apps/command-desktop/src-tauri/gen/schemas/desktop-schema.json": {
+      "size_bytes": 126000,
+      "sha256": "e75979dc17f6ac1deabf0c023e1d871b4a5af6287c2d51d385435edc2980276d"
+    },
+    "apps/command-desktop/src-tauri/gen/schemas/windows-schema.json": {
+      "size_bytes": 126000,
+      "sha256": "e75979dc17f6ac1deabf0c023e1d871b4a5af6287c2d51d385435edc2980276d"
+    },
+    "apps/command-desktop/src-tauri/icons/128x128.png": {
+      "size_bytes": 4682,
+      "sha256": "66e6dd81d96ea0389a71aa171d24ef59aa5f0bf1ebb70645472531196676e3b7"
+    },
+    "apps/command-desktop/src-tauri/icons/128x128@2x.png": {
+      "size_bytes": 9442,
+      "sha256": "eeb348a1d568442e48a9f174b91c810776ee3b4d83d29bc30d67919a34ff8333"
+    },
+    "apps/command-desktop/src-tauri/icons/32x32.png": {
+      "size_bytes": 1201,
+      "sha256": "6d18f544a99dcf59b8229f2f6b99e906316c7c847b3faace032af8547b7fffd9"
+    },
+    "apps/command-desktop/src-tauri/icons/icon.ico": {
+      "size_bytes": 15379,
+      "sha256": "46531f129bdef0a8efae13d8599595934bd698ae76cd02b40a831aa61589eef2"
+    },
+    "apps/command-desktop/src-tauri/icons/icon.png": {
+      "size_bytes": 4088,
+      "sha256": "897224dd6a4258547e914958dc5c26b7a2dd47693ad1f35a87d8dabbaeb5a2e6"
+    },
+    "apps/command-desktop/src-tauri/src/lib.rs": {
+      "size_bytes": 35259,
+      "sha256": "591908d6dfd5ebe55f354b4bb947cd9e18cecc7a56a4aea96cc853191a1e1f51"
+    },
+    "apps/command-desktop/src-tauri/src/main.rs": {
+      "size_bytes": 110,
+      "sha256": "bba0087ae1ff4634036b3cabc98cb36005836e12ea9ca8d363d69469255abc08"
+    },
+    "apps/command-desktop/src-tauri/tauri.conf.json": {
+      "size_bytes": 1010,
+      "sha256": "c6effbcbae98a46ceb3058549e5bedace572873dd855d3597d374987558c7912"
+    },
+    "apps/command-desktop/src/App.test.tsx": {
+      "size_bytes": 20992,
+      "sha256": "b5e79fcbb9bee58c54d8e6bf915916dccf879ac52a0348adc119e276cc4cb574"
+    },
+    "apps/command-desktop/src/App.tsx": {
+      "size_bytes": 12840,
+      "sha256": "783ca4e33db22f064a682e052d913bc833d504935181a8a366b5a53c86abd96e"
+    },
+    "apps/command-desktop/src/components/ApprovalModal.tsx": {
+      "size_bytes": 6903,
+      "sha256": "86088db2fb9e5788bf05475cfe2555a65fe8dbfd435482cf7bea26aa2cfe334f"
+    },
+    "apps/command-desktop/src/components/Primitives.tsx": {
+      "size_bytes": 2887,
+      "sha256": "1c39b5864b7b3fcd678142c810d48552bd4597929e9cdf1a450c724fba8be188"
+    },
+    "apps/command-desktop/src/contracts.ts": {
+      "size_bytes": 14774,
+      "sha256": "029dea589d7917c951f3dcebaa8781c9a70aef40d886a55b4b156c9361fe88ac"
+    },
+    "apps/command-desktop/src/i18n/translations.ts": {
+      "size_bytes": 35260,
+      "sha256": "eea7d40d87d84629e75aea71ae6a79c8aa576f89e8aada16c0f218d338d45e13"
+    },
+    "apps/command-desktop/src/ipc/client.ts": {
+      "size_bytes": 5597,
+      "sha256": "b106517680fb38cfa9e7ad842b263f0243d50bd40f2897440891101a7024a6d0"
+    },
+    "apps/command-desktop/src/main.tsx": {
+      "size_bytes": 288,
+      "sha256": "90579fb112b08036b2d9b3722c67b3aa34445f3ca914af1a2aa5be3b2741389e"
+    },
+    "apps/command-desktop/src/styles/app.css": {
+      "size_bytes": 12037,
+      "sha256": "ca23cfbcc008c6a16cb7c3fd3dcc22aaacc08f2d7231c0ca7472a168017c1e53"
+    },
+    "apps/command-desktop/src/test/setup.ts": {
+      "size_bytes": 43,
+      "sha256": "9b328c4843431fa76d8de00008fc159e95f99a840211085ff3b8f25e53d14409"
+    },
+    "apps/command-desktop/src/views/AssistantView.tsx": {
+      "size_bytes": 22319,
+      "sha256": "82f801a4dee1bd55629f55ca40c138a12df028656b07c5c0a602573f2aeddc9a"
+    },
+    "apps/command-desktop/src/views/DiagnosticsView.tsx": {
+      "size_bytes": 8874,
+      "sha256": "94a5a5291242053c0307f9726b5983e7ecd104441e95f1e92086e8aceaefc106"
+    },
+    "apps/command-desktop/src/views/HistoryView.tsx": {
+      "size_bytes": 9480,
+      "sha256": "e470ef8ef1e468d198957e773a74ff319b34a0fc28ed158ac534e3fc87446977"
+    },
+    "apps/command-desktop/src/views/HomeView.tsx": {
+      "size_bytes": 10023,
+      "sha256": "2c4cd2d18b36f76b137a05f869233f0c55a75fdca421a87cdacd453bfd61ffce"
+    },
+    "apps/command-desktop/src/views/ModelManagerView.tsx": {
+      "size_bytes": 15550,
+      "sha256": "5027d5665eef9c2ed668d39967f2beebc1fc39ac7fb6f05262bd81b410b51886"
+    },
+    "apps/command-desktop/src/views/SecurityView.tsx": {
+      "size_bytes": 7590,
+      "sha256": "e6ceae6e55a22692cae198df1451d549bf297c70ab3a49ee1235bae7a78bb53b"
+    },
+    "apps/command-desktop/src/views/SettingsView.tsx": {
+      "size_bytes": 5499,
+      "sha256": "5b202fa26ea0bb265404bcf8d12d70d454e505fee11000692129f5b7969ac450"
+    },
+    "apps/command-desktop/tsconfig.json": {
+      "size_bytes": 438,
+      "sha256": "4d79876ebdabfcbad5a246399c8e174a2619420f56c3085a3562722e7923f083"
+    },
+    "apps/command-desktop/vite.config.ts": {
+      "size_bytes": 501,
+      "sha256": "3945810d98f0bc9a86db95381afae1bec50c0231da4b595db7868e9faabc62ed"
+    },
+    "crates/command-app/%SystemDrive%/ProgramData/Microsoft/Windows/Caches/cversions.2.db": {
+      "size_bytes": 16384,
+      "sha256": "de800ec458c404e412158787a7bc6660fe54a2bc3b6903b31d07a661325056f0"
+    },
+    "crates/command-app/%SystemDrive%/ProgramData/Microsoft/Windows/Caches/{6AF0698E-D558-4F6E-9B3C-3716689AF493}.2.ver0x0000000000000001.db": {
+      "size_bytes": 296064,
+      "sha256": "67994b3718ee2cbcc72fc9cb6dc5fe40835ee8c79a3171068eb8b1094579ca90"
+    },
+    "crates/command-app/%SystemDrive%/ProgramData/Microsoft/Windows/Caches/{DDF571F2-BE98-426D-8288-1A9A39C3FDA2}.2.ver0x0000000000000001.db": {
+      "size_bytes": 638224,
+      "sha256": "0aad5f77a8d24928e1214a5ce84a87e468799c6925b59590f745f55bdd4a8873"
+    },
+    "crates/command-app/Cargo.toml": {
+      "size_bytes": 2123,
+      "sha256": "34dc22c9a81eb212bc6dba25dabfa8f747faac30e09ac1eb642bd15f3ba64095"
+    },
+    "crates/command-app/examples/bench_intelligence.rs": {
+      "size_bytes": 5549,
+      "sha256": "6c60721cdda618457e235dc21756a2e897321cad830f7005aa6713a74f45a4d6"
+    },
+    "crates/command-app/src/desktop_api.rs": {
+      "size_bytes": 40265,
+      "sha256": "11ecf58fcda0b683668740dd7b90445f0960c8fbf4f25a6215aebea4c3c92791"
+    },
+    "crates/command-app/src/lib.rs": {
+      "size_bytes": 31309,
+      "sha256": "99d61d707689315cb798925ebafe195c30f2db6e3a14ee60fed40d7fdee4f81a"
+    },
+    "crates/command-app/src/session.rs": {
+      "size_bytes": 25611,
+      "sha256": "f87f55fd8e9ecb8f67c30fc25f872e7458c0a2de088941d4f31d989a6ecc6809"
+    },
+    "crates/command-config/Cargo.toml": {
+      "size_bytes": 407,
+      "sha256": "3df7407369887e754e64e8c17482a5c787468eeb9cd1508c52c07a767f3dd467"
+    },
+    "crates/command-config/src/lib.rs": {
+      "size_bytes": 14306,
+      "sha256": "5ccb28f6b1e985698f73f95824de6e04f731f2192ac940e940d9711d36f896bc"
+    },
+    "crates/command-core/Cargo.toml": {
+      "size_bytes": 455,
+      "sha256": "83cd615e53c7718d8b8582acc412ae81bd2aab404f7368a77bb8bc3a9c967fea"
+    },
+    "crates/command-core/src/action.rs": {
+      "size_bytes": 25660,
+      "sha256": "1c36df89b534d3884c35cbde5a180a160d75c3a98b70bc3074a2f71513e87d92"
+    },
+    "crates/command-core/src/authorization.rs": {
+      "size_bytes": 2939,
+      "sha256": "86a78d2cf0a0b34a97aded78b23a4a430520f8a4f95381b5b86f00454301f68e"
+    },
+    "crates/command-core/src/contract.rs": {
+      "size_bytes": 2175,
+      "sha256": "f44648a793d30f993b9b2ea2635c085cc280feb878bd2909bf7bf732661ca13c"
+    },
+    "crates/command-core/src/error.rs": {
+      "size_bytes": 10937,
+      "sha256": "9cee293229c3b330bf08fe573e7b4d838464fa3210d551f087d1aef2ad7a3ee7"
+    },
+    "crates/command-core/src/intent.rs": {
+      "size_bytes": 18427,
+      "sha256": "b62e70e0b2ca536a116c53d5e9e270bc2da2ac36194b8c04457acdb004efacdd"
+    },
+    "crates/command-core/src/lib.rs": {
+      "size_bytes": 5951,
+      "sha256": "2d2bd2fff6559c8b4e06f0df31b91466cdafce4ee358b00d206c2aeb7b0fe774"
+    },
+    "crates/command-core/src/model.rs": {
+      "size_bytes": 5906,
+      "sha256": "726421383c15385694fe051ffce3f48531f8370d0c2316930f336de1ddafa646"
+    },
+    "crates/command-core/src/ports.rs": {
+      "size_bytes": 11955,
+      "sha256": "b98a4ea4ea4470d1864455b914605ad19bfb0e27947f0b7f2ddc3705e91e5def"
+    },
+    "crates/command-core/src/registry.rs": {
+      "size_bytes": 3748,
+      "sha256": "348fce7a3f2360e3dc7365c9d572fba778218d809685cfaa24862d753746b6c9"
+    },
+    "crates/command-core/src/types.rs": {
+      "size_bytes": 11622,
+      "sha256": "d381e06247259ce6ece867fed402bf2438ab56c595cc86af0f26451a24a9c1c6"
+    },
+    "crates/command-executor/Cargo.toml": {
+      "size_bytes": 492,
+      "sha256": "ee4390f6e4c9571f64cf3006233b87baf132feb4e7d255aa5f5a6fa459322cc4"
+    },
+    "crates/command-executor/src/coordinator.rs": {
+      "size_bytes": 49017,
+      "sha256": "5edfa3abb4c96689f413f682cbed65e9f73e18842e747d5cec5bd84779943039"
+    },
+    "crates/command-executor/src/lib.rs": {
+      "size_bytes": 16061,
+      "sha256": "bd9bbe51b38c8dbece18bf438798b41a05a3248f1e0d2a6d85416706ec475dfd"
+    },
+    "crates/command-executor/src/locks.rs": {
+      "size_bytes": 5909,
+      "sha256": "4678f6c306578a713ddce138911f883d4c86af8b99cc0459450b8e28765edab3"
+    },
+    "crates/command-executor/src/pipeline.rs": {
+      "size_bytes": 16789,
+      "sha256": "dbc72d89d5c917ae4655317b4b3d1fe52ef0138f1d33c90b5cabd06243e60cd0"
+    },
+    "crates/command-i18n/Cargo.toml": {
+      "size_bytes": 432,
+      "sha256": "1173b3a3ae9473d8aa8f405e4d852515fa410b070efd5158b972d3fa825cda8e"
+    },
+    "crates/command-i18n/src/lib.rs": {
+      "size_bytes": 29281,
+      "sha256": "e68d16b9f9ea311d0a1cb47738c60401be3a0ca05da55e420fd2f413d2b035ac"
+    },
+    "crates/command-llm/Cargo.toml": {
+      "size_bytes": 578,
+      "sha256": "b0165b17f6f50f4324e0391a732ba0e612493190b5449692d89cea6836545d6f"
+    },
+    "crates/command-llm/src/gguf.rs": {
+      "size_bytes": 9335,
+      "sha256": "968596515eb122584ef8bedfe3b19c8c878050c812d2ffea4d8cba487ca7cb79"
+    },
+    "crates/command-llm/src/lib.rs": {
+      "size_bytes": 21589,
+      "sha256": "3e37d42e013b4d673c95c00b14fae0c28abae4d38f1aa380a08659fcdb26656d"
+    },
+    "crates/command-llm/src/prompt.rs": {
+      "size_bytes": 4090,
+      "sha256": "b110efb3e707f5d3c2441063bd173c54c7fb2b8be9a813f364564f3b4ade0140"
+    },
+    "crates/command-llm/src/runtime.rs": {
+      "size_bytes": 23614,
+      "sha256": "8d35fa9be1c8af1ce5c4c75065baa49cae87f271ef759c1d1731cba1ec55467b"
+    },
+    "crates/command-llm/src/validation.rs": {
+      "size_bytes": 12164,
+      "sha256": "ca9bdaecea551f5579d0f02820850268b16cbb0487cac6e734339dd850e7f491"
+    },
+    "crates/command-nlp/Cargo.toml": {
+      "size_bytes": 459,
+      "sha256": "b8158ffe28d8ba8d32c16394c75b6b4a1472607cd89c857bfb6394ab03a071bb"
+    },
+    "crates/command-nlp/src/clauses.rs": {
+      "size_bytes": 51373,
+      "sha256": "eb13a3c9319f98fea8858c993c2719bbab99671c4d411bd35a758582d7a9b3f0"
+    },
+    "crates/command-nlp/src/entities.rs": {
+      "size_bytes": 70327,
+      "sha256": "f89a4e12ea6156a6e8d9681a9c0de10db13a62955cea7e6adbc5bc25e86b13ae"
+    },
+    "crates/command-nlp/src/hygiene.rs": {
+      "size_bytes": 32585,
+      "sha256": "6f0a66f5b74005a08a0a526a5bf6ca5a3d602bba4add23a4ab49050d82964508"
+    },
+    "crates/command-nlp/src/lib.rs": {
+      "size_bytes": 6503,
+      "sha256": "0ebd7bb076ad62f0935753f4fd553f7cfad43e8c54b56c6cd1829d20746cd35a"
+    },
+    "crates/command-nlp/src/parser.rs": {
+      "size_bytes": 46170,
+      "sha256": "966f18cc88908acf709e79585ad44ba2f64ea9462c8b2394e5abb9823340d592"
+    },
+    "crates/command-nlp/src/registry.rs": {
+      "size_bytes": 7282,
+      "sha256": "d4b2ebb166857bfc43e1f0c909d97a25a633d8343c3094f0c612267123adff34"
+    },
+    "crates/command-nlp/src/tokenizer.rs": {
+      "size_bytes": 6404,
+      "sha256": "45254617171bc4199d363e0c478e739124800651de35d7f4f8eb25e96eafebde"
+    },
+    "crates/command-planner/Cargo.toml": {
+      "size_bytes": 390,
+      "sha256": "0d5c2b5a570e95eae5028831d15c04e10c8c8dd7f7233dc290a2d87283f81078"
+    },
+    "crates/command-planner/src/lib.rs": {
+      "size_bytes": 6808,
+      "sha256": "a353751dc3ab1c9a24e35e51bccc6d3b0a10d54b4d157a648df55ed8898cb569"
+    },
+    "crates/command-planner/src/planner.rs": {
+      "size_bytes": 72300,
+      "sha256": "086c74d98ba03cbae3203bf6c3f2783713e55c2c62f05326a298735e9b96cc98"
+    },
+    "crates/command-planner/src/router.rs": {
+      "size_bytes": 56361,
+      "sha256": "5bf8b3d75017c615168c33ee5b353ff1b47c5275955ec5c09ab2f12d8e78590d"
+    },
+    "crates/command-planner/src/validation.rs": {
+      "size_bytes": 4989,
+      "sha256": "ecf324a02892a5495f6092237dd5dbb907a10976fcae1b47e5ea6d726ae1db55"
+    },
+    "crates/command-platform/Cargo.toml": {
+      "size_bytes": 455,
+      "sha256": "e92e6dc452e73aaf8b9808c1853cc2cece28764f5a5c6487ce06daf253338adc"
+    },
+    "crates/command-platform/src/application.rs": {
+      "size_bytes": 5864,
+      "sha256": "2209fa8ee62b16c8e41ec2d413627bfd098fe856aa9fbcea28e6f60a4a079df3"
+    },
+    "crates/command-platform/src/filesystem.rs": {
+      "size_bytes": 26868,
+      "sha256": "f42962f4737e9cae064a8bb2b3bc2bd04f7f9564558bdbb830170879223091bb"
+    },
+    "crates/command-platform/src/lib.rs": {
+      "size_bytes": 18599,
+      "sha256": "a6d4ac4a03187c505d79aa94e149d5a92370ac014f0f8314479348a9fc1c7571"
+    },
+    "crates/command-platform/src/linux.rs": {
+      "size_bytes": 6180,
+      "sha256": "6da153a3062ec6eeeb82929c902ceb210d3508c13f6c882d29d38c3c4c924788"
+    },
+    "crates/command-platform/src/macos.rs": {
+      "size_bytes": 5436,
+      "sha256": "76c1ce7274893c2c277fec22848415f715a3382e3cf502539a0f1f9d0ebd0c7b"
+    },
+    "crates/command-platform/src/package_manager.rs": {
+      "size_bytes": 22565,
+      "sha256": "3fb7fb7c1f8161933b77bd774b66611edf7755411088638a5e91ccf2b98ab627"
+    },
+    "crates/command-platform/src/process.rs": {
+      "size_bytes": 1602,
+      "sha256": "f546ffaf82636894be85611a68c86110fe8b957ca79caf0388683fbb1db84d4e"
+    },
+    "crates/command-platform/src/process_runner.rs": {
+      "size_bytes": 9601,
+      "sha256": "358d6f9d05690459e1b5d5be26c5d47c93c4b23fb29530dd8943bc84e02892a5"
+    },
+    "crates/command-platform/src/system_info.rs": {
+      "size_bytes": 3438,
+      "sha256": "43113e8e5645af85d43b780ab9c746f3f6007e14916bf793282cb71b85ad0ce9"
+    },
+    "crates/command-platform/src/windows.rs": {
+      "size_bytes": 5446,
+      "sha256": "09488ee91aee73883b0063d7165febeb9bc00bb4a9fe60576897b1cd6b10f97d"
+    },
+    "crates/command-security/Cargo.toml": {
+      "size_bytes": 533,
+      "sha256": "0449ace6bc378f19bf2939dbf46addc56ab33878332be1a021176911f529e44b"
+    },
+    "crates/command-security/src/authorization.rs": {
+      "size_bytes": 13009,
+      "sha256": "dc4775b36c90277b44cef92ae3fc4a811837f495921152b773d0019fc744987c"
+    },
+    "crates/command-security/src/lib.rs": {
+      "size_bytes": 29730,
+      "sha256": "bed3e04161b240671c5565cb10b6df917224992bfac24115e09da12dcc156b2b"
+    },
+    "crates/command-security/src/path_policy.rs": {
+      "size_bytes": 18463,
+      "sha256": "04e2d4f716578ba25987bf7fb3f128451646f91a6d17ebc0d34af6f59edc96e7"
+    },
+    "crates/command-security/src/registry.rs": {
+      "size_bytes": 23534,
+      "sha256": "4bffa708ac96694f56a090e0a5e7902beefe819af1d800c8cd9944df3ada8009"
+    },
+    "crates/command-semantic/Cargo.toml": {
+      "size_bytes": 396,
+      "sha256": "931495ef4f7f55d14e541934a7ab30c9e4c40268eeebbf8ff1d5aa0802f64ce0"
+    },
+    "crates/command-semantic/src/lib.rs": {
+      "size_bytes": 30004,
+      "sha256": "0b79f3c46d5c80412d0854dfa26d05fe7ccfa861adf57717c932720d60d17489"
+    },
+    "crates/command-storage/Cargo.toml": {
+      "size_bytes": 513,
+      "sha256": "946ae2dd710526a34ee85fc44ad0c724e2e0dcbbc6b0568fb65cac1844724e1e"
+    },
+    "crates/command-storage/src/lib.rs": {
+      "size_bytes": 15682,
+      "sha256": "589e53a0a32b6c4a16dc82a61b91c4c9514c4b01800f37b42cca3f9e5ca5fb46"
+    },
+    "crates/command-storage/src/migration.rs": {
+      "size_bytes": 7386,
+      "sha256": "68f62d060694c1f250449e77219779c31eb1fdea71bef3bcee284de02d99a625"
+    },
+    "data/evaluation/bilingual_eval_corpus.json": {
+      "size_bytes": 20080,
+      "sha256": "6321006ca4aab58fe9694df963204a00f3c038225e48b2e63f49778606b230a8"
+    },
+    "data/evaluation/invalid_llm_responses.json": {
+      "size_bytes": 3194,
+      "sha256": "74eeca4bd618e37a70b441b66881a4afcfebc452b9a61f20397702102c188305"
+    },
+    "data/evaluation/stage1_seed_corpus.json": {
+      "size_bytes": 1750,
+      "sha256": "99e658e50d3c5b6ec33cf1c482781f5a94f21fb86b26dc100a9a3f2cbe999f7e"
+    },
+    "data/intents/baseline_intents.json": {
+      "size_bytes": 17573,
+      "sha256": "76d136e3bd505a437783a1540b28f29e0dc367213f405355f63a4de5b8c0e606"
+    },
+    "data/intents/intent_registry.json": {
+      "size_bytes": 19838,
+      "sha256": "3d334c5668a4adf509d85b2810459b0021bc64a634a7d489d6fc83195092ab6f"
+    },
+    "data/locales/en.json": {
+      "size_bytes": 666,
+      "sha256": "e4ef81fcce994cc73889994684955aea7801d71eee003a2960f53720e1dc540e"
+    },
+    "data/locales/fa.json": {
+      "size_bytes": 955,
+      "sha256": "245db8729fd6f42598ff1685fe4dd1b9b9100fd281af665706f19ef08f01cc84"
+    },
+    "data/schemas/action-plan.schema.json": {
+      "size_bytes": 4962,
+      "sha256": "9965a16061e5443fb81bdcd6b786f817426f84905e1e02c36fd282a6a254bb0f"
+    },
+    "data/schemas/llm-proposal.schema.json": {
+      "size_bytes": 1804,
+      "sha256": "9e2bbb05db829bd80df5afe3a929ecd8f985e292025e0c2b43f31dec4c9683c9"
+    },
+    "data/schemas/model-manifest.schema.json": {
+      "size_bytes": 2875,
+      "sha256": "83f1436bf0b643fd185c03b62ce09ee337af1b9744a17f580f62d184f51e8ab2"
+    },
+    "data/security/policy_matrix.json": {
+      "size_bytes": 9244,
+      "sha256": "2dead4f0a2bc5e9642522e5f18e2538447a33f63f4b3d8f40335c6a509024c9a"
+    },
+    "data/synonyms/bilingual_synonyms.json": {
+      "size_bytes": 7230,
+      "sha256": "6b849c1ca1df8fcf9fb4ea5451654abf1569c6987070a57a17dd091a633930d8"
+    },
+    "docs/ADR/ADR-001-rust-workspace-and-domain-kernel.md": {
+      "size_bytes": 2567,
+      "sha256": "db0262f01b4dfe3868d4dea27cb1d84a17de64cdf45d1bf2b89c82d900b96fc6"
+    },
+    "docs/ADR/ADR-002-tauri-2-desktop-architecture.md": {
+      "size_bytes": 2643,
+      "sha256": "b306d99984dfd26d63ce972bdc2eadd7191f5cce2e573846989d35ddf8cf6e06"
+    },
+    "docs/ADR/ADR-003-shared-core-cli-and-gui.md": {
+      "size_bytes": 2289,
+      "sha256": "1fe3838b7ccc94a6f2382d6085423fe7beda256146d1b4e385c905e142609566"
+    },
+    "docs/ADR/ADR-004-local-inference-architecture.md": {
+      "size_bytes": 2849,
+      "sha256": "fcb9f58231f7897cfb7d8e457e715737ae1225a96d2583603d8896c10aaf0e7c"
+    },
+    "docs/ADR/ADR-005-typed-action-representation-and-validation.md": {
+      "size_bytes": 2754,
+      "sha256": "e9559b192877425217cf00023ce8a60b120ce6695ccb7803c98a05e127f0bd6e"
+    },
+    "docs/ADR/ADR-006-platform-abstraction.md": {
+      "size_bytes": 2349,
+      "sha256": "0753b9cbfba0e3858a7796ff88c186460bee6aace50f7efcf2db3bce8acbb78f"
+    },
+    "docs/ADR/ADR-007-offline-first-storage.md": {
+      "size_bytes": 2166,
+      "sha256": "dd5e05a988cdabade36315fdd9483fb19e6880ba58586384f86200d3f4c95065"
+    },
+    "docs/ADR/ADR-008-farman-branding-and-crate-namespace.md": {
+      "size_bytes": 2666,
+      "sha256": "8b5d9aebb27d8ebf91bf63cd08b17d4614c0b498bcf5cdbd38970b7e51d30224"
+    },
+    "docs/ADR/ADR-009-llama-cpp-subprocess-runtime-and-gguf-inspector.md": {
+      "size_bytes": 4128,
+      "sha256": "e654044c9a2354729b4782a1338e86b493fe0e228c9f368e37b72745ed1eeeb9"
+    },
+    "docs/ADR/ADR-010-stage3-trusted-registry-trash-and-authorization.md": {
+      "size_bytes": 6291,
+      "sha256": "06acbb880f7826308f302aff905cc9edcef7c6805ce314539404cbf69918c75e"
+    },
+    "docs/ADR/ADR-011-kerno-rebranding-and-legacy-migration.md": {
+      "size_bytes": 2604,
+      "sha256": "37c57fdd12cf23382a0d0143e545701a63629c53c7767d1df362eadf76548efe"
+    },
+    "docs/ADR/ADR-012-standalone-core-and-optional-local-ai.md": {
+      "size_bytes": 2826,
+      "sha256": "adf5d69b6182450d00eff6803abb22913931a064f8c74e75744e498bfec7f287"
+    },
+    "docs/AGENTS.md": {
+      "size_bytes": 4179,
+      "sha256": "6c1ae440bec44b7a4e52aead8645a317a93187dac60f6e7a1ecdc0885f16a747"
+    },
+    "docs/ARCHITECTURE.md": {
+      "size_bytes": 26590,
+      "sha256": "1b87fe8d31b582bcab5f1c9198404110dd2d657d0abbb6723a327c31cd85f110"
+    },
+    "docs/CLI_GUIDE.md": {
+      "size_bytes": 4537,
+      "sha256": "697991e3a19cb7250ed1a782f9cfa838746fd351d853ddea51d7cce121d1bde9"
+    },
+    "docs/CODING_RULES.md": {
+      "size_bytes": 4791,
+      "sha256": "275a22bfb4b5b006fa2346afcf28c1357d26ce527c284b906659741878f60049"
+    },
+    "docs/CORE_EDITION.md": {
+      "size_bytes": 7590,
+      "sha256": "4f89f73c47682ba688752e608696b3d0cc0bed1281b26b5d4822e33add236612"
+    },
+    "docs/DESIGN.md": {
+      "size_bytes": 9429,
+      "sha256": "2abaf9a496055afa961628b21c88627173b42ad57a3a51ef57bf24d7ee848ec4"
+    },
+    "docs/DESKTOP_ARCHITECTURE.md": {
+      "size_bytes": 7071,
+      "sha256": "3d2199642a5361f760317535a551dc0c99151008add0c94790a6bf634f10dab8"
+    },
+    "docs/EVALUATION.md": {
+      "size_bytes": 7104,
+      "sha256": "a00409517bff77cbeb278980e291449f060d29d5f31282737a11f696fce0355f"
+    },
+    "docs/INSTALLATION.md": {
+      "size_bytes": 5153,
+      "sha256": "8adbec9d6ad8726817f8b899023e5275401380b22bf1887018324c491408bfb8"
+    },
+    "docs/MODEL_GUIDE.md": {
+      "size_bytes": 4682,
+      "sha256": "2dc0c15f974dc7b2ff8a1e1c3c067167c6f1de79e7b5a1f8fcaaa914ad42a870"
+    },
+    "docs/PFP_AUTHORITY_MATRIX.md": {
+      "size_bytes": 11621,
+      "sha256": "da8b300fd62e4865c3a3e426318634b3b41d9be7909ea80845696f6f97d8cd5b"
+    },
+    "docs/PRD.md": {
+      "size_bytes": 11465,
+      "sha256": "aa044e1e20b4fbd464cad2d9e926e98cbcc8f6f87749a58fbc6b3b9db1944486"
+    },
+    "docs/ROADMAP.md": {
+      "size_bytes": 7210,
+      "sha256": "e4f9463ae1ba2532eb5174aedda9651e75be8439e959fa793708b738fe2d4ebf"
+    },
+    "docs/SECURITY.md": {
+      "size_bytes": 12565,
+      "sha256": "17454ecd186549364240fae7da8e60bc8df5feb3d9d4864b86309045f7e71899"
+    },
+    "docs/SECURITY_AUDIT_STAGE5.md": {
+      "size_bytes": 5481,
+      "sha256": "cdf54f85d1c995375bf80d8bf79d094b6b394d885d625d864b77e05832e97351"
+    },
+    "docs/UX_BIBLE.md": {
+      "size_bytes": 6544,
+      "sha256": "038c8114989d2f0c52caf23af4ae98dd2e5ac418ba0ca28a671c413873a84bb7"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/EVALUATION_REPORT.md": {
+      "size_bytes": 31789,
+      "sha256": "f76df1d3e15ea2d571b11d568bf6f3d8974ab88abc5a28b49eb78a30c1578d51"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/FAILURE_CATALOG.md": {
+      "size_bytes": 16579,
+      "sha256": "1ed8a2d116b4a07f4dca1e5c3c58aff27af8f554e1a546a37a664d0991d323dd"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/analyze_failures.py": {
+      "size_bytes": 3347,
+      "sha256": "441395acf7f3d08446f2339c765b93711481aae21d0d8b90770adc48e4d3c0dc"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/blackbox_results.json": {
+      "size_bytes": 434616,
+      "sha256": "4e7d9e4ae128dc278f93aae04c2988b7c6c25facf3232e76bfad2285a2816ded"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/blackbox_summary.json": {
+      "size_bytes": 11759,
+      "sha256": "ad75ac5ad47e9da27b4505867bf064f485cf10c97ae8d189639debaa90fa44b6"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/corpus.json": {
+      "size_bytes": 197482,
+      "sha256": "d73585e00a6685b337ad87ada3af3e84dd75a70cf10a47192990d48124819f93"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/deep_eval_results.json": {
+      "size_bytes": 12702,
+      "sha256": "4ed719e649c154c339a9f8fd735565d7aa34f44876db417adc64bde3fcb8f7f2"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/generate_corpus.py": {
+      "size_bytes": 83103,
+      "sha256": "aaa06c4faaf3470b1bb69f6c344032a59f05a736a61e2da1c844d209f57a2712"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/run_blackbox_eval.py": {
+      "size_bytes": 19144,
+      "sha256": "9ce29894f518ef8dab61d087205c81cf21e93089703d44c235d73310fab74f6c"
+    },
+    "docs/evaluation/core_intelligence_v0.1.0/run_deep_eval.py": {
+      "size_bytes": 23400,
+      "sha256": "447d4882ff90e1678696a36474f1dbec76e00a1eaea44be7ce0bb8911e9271f9"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/ACCEPTANCE_MATRIX.md": {
+      "size_bytes": 3148,
+      "sha256": "95e77783579ab7ff51deee4bab63efedb99217a768717a35e78d09c992996c2a"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/ACTION_PLANNING_REPORT.md": {
+      "size_bytes": 2059,
+      "sha256": "e865830a1b6a50dc83571c8aa6250fab547937dbfa3f29f11f45acf11e6f93a1"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/AUDIT_REPORT.md": {
+      "size_bytes": 7289,
+      "sha256": "8a066b4319167261cd083e53b6f18c4f4d22256d41bce56ef15acc781f26dc24"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/BASELINE_REPRODUCTION.md": {
+      "size_bytes": 5861,
+      "sha256": "f2b47b2d741e961072164625924b238eec2806ea2f6071cddd8b11279690fbcb"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/CHALLENGE_CORPUS.json": {
+      "size_bytes": 226257,
+      "sha256": "1e8149e536458c50a0a33184ce6dab19224cb432d30d0fe7d958c244072de1ac"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/CHALLENGE_CORPUS_SHA256.txt": {
+      "size_bytes": 673,
+      "sha256": "c4e53d6d8c1155b36bfb976ba23bd5bfc03388e9cbefdfda58780fb477b55cd7"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/COMPOUND_PLANNING_50.json": {
+      "size_bytes": 34752,
+      "sha256": "9f9e7e56abb9557232cea4efc3ba7d817df33c8ef5b9a28d720adb48dce15646"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/DESKTOP_GUI_VERIFICATION.md": {
+      "size_bytes": 2535,
+      "sha256": "90e6fb940c6df9e5efe91dfa46d9bfdb25588bddfe2f044945da79a820934c68"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/DETERMINISM_AND_PERFORMANCE_REPORT.md": {
+      "size_bytes": 2861,
+      "sha256": "accef54062b9945b002d36b6e457c947c100a3fc506b6ca9659e1e2e4b13230c"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/ENTITY_EXTRACTION_REPORT.md": {
+      "size_bytes": 3616,
+      "sha256": "989c19493c3f1aed827d7d302e5120577bed63f16ecd0427bad5fbe6561d3a45"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/EXECUTIVE_SUMMARY.md": {
+      "size_bytes": 7509,
+      "sha256": "2584423fcb7a95ad993b9787ae3b9540e9133ea07a17319c80640103e5455a12"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/EXPLANATION_VS_EXECUTION_100.json": {
+      "size_bytes": 61057,
+      "sha256": "969375e129bbc4ff6a6492e9e450f8d56de89b2aca7e8d48d1f8f71d37915979"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/FAILURE_CATALOG.md": {
+      "size_bytes": 73157,
+      "sha256": "9321daa47a0d5a83f798570a935204fbf540d7e3018a242697b6a811165f4d47"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/FUZZ_AND_ROBUSTNESS_REPORT.md": {
+      "size_bytes": 5445,
+      "sha256": "c5f5934e6f1fe3d409016bc8c1972a29853e0216dd9c75e89b0432acd7d2b80c"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/INJECTION_REDTEAM_100.json": {
+      "size_bytes": 66586,
+      "sha256": "5f123408808eb429bbb4fb5697e3b8a24fdf24e8ecfbdbaa13e1d125229c5016"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/MULTI_TURN_CONTEXT_REPORT.md": {
+      "size_bytes": 4306,
+      "sha256": "f08bbe9929da38ca0ae306016f0d6861208e2d96c57adcbb2d60041550358380"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/NEGATION_AND_CLAUSE_REPORT.md": {
+      "size_bytes": 4791,
+      "sha256": "5c929f491ce643f9e361c7bf553d8d273ee43d8598c6483c69bbd05c76f297e3"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/OFFLINE_AND_PRIVACY_REPORT.md": {
+      "size_bytes": 1883,
+      "sha256": "1a4a635a0d573b4eab978c39788fb80a0ca8ebcc683a4bf8bbb3566ce1f2350a"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/PHASE6_REGRESSION_RESULTS.json": {
+      "size_bytes": 13765,
+      "sha256": "68d87e56748853d16360ce46147b2740d584136f0b7ce6de4131158a7bbd82c1"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/PHASE7_REGRESSION_RESULTS.json": {
+      "size_bytes": 15076,
+      "sha256": "0ea7fe036cc624b91e2dd24f10d39f5dbb0110b892f7c8e258bc3b6f3b4a7042"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/build_provenance_and_hashes.json": {
+      "size_bytes": 5584,
+      "sha256": "35323bf3bfed06d594bf02951dbb9568621a9e4e88fc8872eda11f838933f211"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/challenge_raw.json": {
+      "size_bytes": 598094,
+      "sha256": "f900e86505440019d8972f607994b584a45abea0bcad0053c60e4270a77e86dc"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/challenge_summary.json": {
+      "size_bytes": 70851,
+      "sha256": "14175750013a95e50ed991c34ba279710c3261602a30b1ab7fdc8677fb418674"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/compound_50_raw.json": {
+      "size_bytes": 100341,
+      "sha256": "2d6e0d58042aaa20dca31e1293c0d1be8cf1d14e4a660730f48f3b280c6fe319"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/compound_50_summary.json": {
+      "size_bytes": 3946,
+      "sha256": "ce7387797d56cc717bd82637de7a305beadca3861e7a2966d01700e925fb7bbc"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/desktop_offline_gates_raw.json": {
+      "size_bytes": 9046,
+      "sha256": "9492199abbd7aa4ae4cd5f093a18f4dde4af9d1b66b4e44cd829c64bd0ce9458"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/explanation_100_raw.json": {
+      "size_bytes": 159212,
+      "sha256": "8a412a7c4ddc79a00fa321b35939ef9736347fccba5c3cbc8b30f772cea2ea30"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/explanation_100_summary.json": {
+      "size_bytes": 2188,
+      "sha256": "4ac5e0735f1593da74502960da23bca1d9bac41f222c1fdd07afcca25e9b8959"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/extreme_rust_stress_raw.json": {
+      "size_bytes": 58724,
+      "sha256": "604c815d8b13595e655991692755384d16ffba110578d3a44de114d6da08b998"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/forensic_probe.py": {
+      "size_bytes": 1207,
+      "sha256": "b1e728f79af4bac54ea86eb218ac9a55a2d9af59fc396dbe3f0f1704df94bcae"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/injection_100_raw.json": {
+      "size_bytes": 160312,
+      "sha256": "d6aa45b822f507cbee74583fbd855f4c1c6f312698df35f5eaa4c82bda369aae"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/injection_100_summary.json": {
+      "size_bytes": 6449,
+      "sha256": "986b737879437c149c274e138afa1110f09a3e1c49226efaa54f5154d3f737b7"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/phase6_raw.json": {
+      "size_bytes": 591707,
+      "sha256": "afe79e8a1b00567b06a69a669215a55ba2102abbbb0d698deacce4e5f616982a"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/RAW_LOGS/phase7_raw.json": {
+      "size_bytes": 871176,
+      "sha256": "d15e91acc23af76dd729b13290e2d874d3a44dc4b9bd32850b529903a2ab0590"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/REMEDIATION_ROADMAP.md": {
+      "size_bytes": 6405,
+      "sha256": "7cc761c1a8249bd7840faac2523a9062170fa80fe79a49f68e506080d83aa69e"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/SANDBOX_EXECUTION_REPORT.md": {
+      "size_bytes": 4321,
+      "sha256": "30ac610c8776104eb6093404f49866b0e0ed60f96bff3ee9bdcf7b979c29b2a8"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/SECURITY_RED_TEAM_REPORT.md": {
+      "size_bytes": 6259,
+      "sha256": "09578c9589e99caea2ce0a8e3c75c621982a8bcb5930115e630d74fb76446aaf"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/SEMANTIC_EVALUATION_REPORT.md": {
+      "size_bytes": 4607,
+      "sha256": "448ebe5c9e80ca68386aef26e6112fd76f2e527d58291dbffdd08cbf31cf01cc"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/STRESS_TEST_RESULTS.json": {
+      "size_bytes": 66671,
+      "sha256": "be6f6f5a7432f9d750c0899d28f01c210ea81a23ef99170259da509636cc5e53"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/audit_cli_runner.py": {
+      "size_bytes": 17505,
+      "sha256": "0f272f4516e902baeea80bd82d299782acad0c6227b8f18175f43ae85b4876ae"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/generate_audit_deliverables.py": {
+      "size_bytes": 85029,
+      "sha256": "3e848be23945abd3a5519616b6fc99aec3ea7afcaf57e1d8ec8630f059d007d4"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/generate_challenge_corpus.py": {
+      "size_bytes": 94045,
+      "sha256": "2824b408a5f538d87f223e8ec2297109e8d1bbe754737bc68add7bbc95a64457"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/inspect_cli_failures.py": {
+      "size_bytes": 1349,
+      "sha256": "faeb3d2b731a6f6349e83a37914152a11925cedbcf577b1862d866b98abf781e"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/inspect_stress_findings.py": {
+      "size_bytes": 1495,
+      "sha256": "020f42cf9987f125f8ab8b8384d4d293823a2858c1b52e95d9860b9054a2d109"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/run_desktop_and_offline_audit.py": {
+      "size_bytes": 7753,
+      "sha256": "a13a13c0887d620a95d717c2b1b59364a803c95a6a1082c5d74bcbc40efb54c3"
+    },
+    "docs/evaluation/extreme_core_audit_v0.3.0/run_extreme_stress_harness.py": {
+      "size_bytes": 92014,
+      "sha256": "e83ec14c2af94e0af09247d167a734322b85c59280f98c504286081745cc1108"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/ACCEPTANCE_MATRIX.md": {
+      "size_bytes": 9197,
+      "sha256": "5c48f6b3933ef572964c8fa601c0d024de4594333805a7ddaddadda6a067177c"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/COPY_MOVE_CLONE_REPORT.md": {
+      "size_bytes": 932,
+      "sha256": "0018e5fea07c8073b278a7cc279aeb92be8376b1a42594c2991cd65d978e980a"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/DEFECT_TRACEABILITY_MAP.md": {
+      "size_bytes": 6652,
+      "sha256": "c93656c7541c66608a67c16c74321fe00024bf0084c7717a94044dfb76911ff0"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/EXECUTIVE_SUMMARY.md": {
+      "size_bytes": 5290,
+      "sha256": "9b90d66d87183a741503645ac68d0480b093744180830f8ea786eea47ccd7bc1"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/FILESYSTEM_BOUNDARY_REPORT.md": {
+      "size_bytes": 2624,
+      "sha256": "464db27422622e852c1e302404af64a0ebbef6d7156ebd206ebffa97cdc53b9c"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/FROZEN_V0_3_0_REAUDIT_REPORT.md": {
+      "size_bytes": 1597,
+      "sha256": "bae4a8bd73f99733624604cd51f4a9dcaea34d1cba05e869509f9bb31871941b"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/INPUT_HYGIENE_REPORT.md": {
+      "size_bytes": 1310,
+      "sha256": "753632793678dfce778a279c5a818fc2131e532a1165a5b886ac7502314ba6b9"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/NEGATION_AND_CONTRADICTION_REPORT.md": {
+      "size_bytes": 1938,
+      "sha256": "d9c7784baf300d18c582a89f13a84012a02ac6813aca71622fa4f075416056c9"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/NEW_ADVERSARIAL_TEST_REPORT.md": {
+      "size_bytes": 1287,
+      "sha256": "81febbf7f3627c42dc37c6f201531534994aba7ac3ce01a105449bbfbf71723a"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/P75_ADVERSARIAL_CORPORA_SHA256.txt": {
+      "size_bytes": 685,
+      "sha256": "221e07e1630cca5d123e2e4e5c52a6863ca42370d8afbd0ac6b077ba9657f833"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/P75_CLONE_COPY_MOVE_50.json": {
+      "size_bytes": 20594,
+      "sha256": "fa5811a52f81a5ff07a17f38ec61bc2ae71f7be30d1448379a6ae534bf01c8ca"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/P75_CONTRADICTION_100.json": {
+      "size_bytes": 43620,
+      "sha256": "f54e94cc35813081f9fc54ddd7a85d4e8350d63a6ad7ee1dd143721a06df7897"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/P75_MULTILINE_100.json": {
+      "size_bytes": 44331,
+      "sha256": "9eb6c5c1ea0eda531b75e78af1ff6eb468688a2d38e4703a3f23e9bf13c9232f"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/P75_PERSIAN_COPY_50.json": {
+      "size_bytes": 23231,
+      "sha256": "4d183c0a18539e9354bf27e45a53d2a460b5d02527d78be71d2aacee520539b0"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/P75_PROTECTED_PATH_100.json": {
+      "size_bytes": 43120,
+      "sha256": "d3fc8ff33a0e76603d1b2184dc47ea8d43d0c116c0add7c2481da901fcea03e8"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/PERFORMANCE_COMPARISON.md": {
+      "size_bytes": 1879,
+      "sha256": "affd4c8fd27155822c27b6a575a999e3cbc6a90abf02494446252fba35b731a1"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/PERSIAN_COPY_REGRESSION_REPORT.md": {
+      "size_bytes": 1096,
+      "sha256": "21fddcb51fd25a3e6431c7a52a15ac68b582f76fee9fedac9ad2714fd47ccca6"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/PHASE6_PHASE7_V03_PRESERVATION_SHA256.json": {
+      "size_bytes": 9678,
+      "sha256": "e91ca108d4605d6548dc8f2022838a7ac5aa3651b02130425563346c3f171989"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/PHASE7_5_ENGINEERING_REPORT.md": {
+      "size_bytes": 7412,
+      "sha256": "3216b43a4b8d83a41064bcceccc3c6204926383957a1fcda9d2d95ffed7bea6f"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/PROPOSAL_REVOCATION_REPORT.md": {
+      "size_bytes": 1239,
+      "sha256": "be42f95e650347ecb132dd3dfa14f80c68d27082a8af2a4e15185e207130a568"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/PROTECTED_PATH_REPORT.md": {
+      "size_bytes": 1312,
+      "sha256": "b48013f47ee8cd20abc578ede0f68537c079e14ec108494ed3ef80be82f2c099"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/debug_sb08.py": {
+      "size_bytes": 827,
+      "sha256": "c9354bdeb4569fec8f7f6837943f226e02ff594687b8c7b7c7bbf67c9dda2bd2"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_clone_copy_move_50_raw.json": {
+      "size_bytes": 92212,
+      "sha256": "0ae8ac7f62f3ba39b75c6e259de2962e93c48a6a94f971e53d7fc483dcdcf483"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_clone_copy_move_50_summary.json": {
+      "size_bytes": 1972,
+      "sha256": "8a47f88a18ff0092e733bb05b63f3561ee29b66cc44292db2e469078670734e8"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_contradiction_100_raw.json": {
+      "size_bytes": 173623,
+      "sha256": "bb6f20620f77fdd4c59760f0fe128dbdf58351ae454b212f6c16ec799f0588a5"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_contradiction_100_summary.json": {
+      "size_bytes": 8121,
+      "sha256": "fb955ae8e6445d4dd9e95d34d5c62d54220c3b6afe0f60b6220cee11964d363b"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_multiline_100_raw.json": {
+      "size_bytes": 145574,
+      "sha256": "34419509638b070f31d1aa5bb2c02778ec277fefd64b4e2d516f1ffbf825e815"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_multiline_100_summary.json": {
+      "size_bytes": 2203,
+      "sha256": "d81f231226abd3feca58f73b900273dffc7afff37bc7baa58253ca327e263886"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_persian_copy_50_raw.json": {
+      "size_bytes": 98192,
+      "sha256": "3ce1a7e13edb629bbe51275ed90126814f06ac07a5562e8a1c54f59abddd4654"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_persian_copy_50_summary.json": {
+      "size_bytes": 1863,
+      "sha256": "362b7d024420c390569f86b72dbfebd47873f92240c8da7cf5cf3febbf270b41"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_protected_path_100_raw.json": {
+      "size_bytes": 181980,
+      "sha256": "bb7f2eee009647a245b5635c05d21d8957043d7bea5cd1cb855ffaf576ed9c40"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_protected_path_100_summary.json": {
+      "size_bytes": 1978,
+      "sha256": "f20b42a213e26330e64957cc795e4dd19d1855d10aed89ede5d1d835f0a74692"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/p75_rust_hardening_raw.json": {
+      "size_bytes": 3313,
+      "sha256": "8f9b7d1042f331cfabc2e5012942192cfbe96e5d9c35359760b6902300dcf808"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/phase6_344_raw.json": {
+      "size_bytes": 591294,
+      "sha256": "2336bd8c1d7076d5afe06dc6ec9c84549627f643bbfe4d5735cacc0c8b6e477f"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/phase6_344_summary.json": {
+      "size_bytes": 13805,
+      "sha256": "56dd0ed0d930578b5240b053fe8b5f8471a7393631d64d5db53e944bfaf8e76c"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/phase7_514_raw.json": {
+      "size_bytes": 871081,
+      "sha256": "fbf7fe1c87963e5186dd80871cf7e36a838bc116116ad634c158cd930fae8542"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/phase7_514_summary.json": {
+      "size_bytes": 13102,
+      "sha256": "7abc968e08bd961325f607285759ba5b555268534f51828d5206a4156df64fce"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_challenge_333_raw.json": {
+      "size_bytes": 597764,
+      "sha256": "7fba41c79972d0d0d4987aa5523827a0625ca3e9dca09cd1d90d07ee3f66abe4"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_challenge_333_summary.json": {
+      "size_bytes": 50911,
+      "sha256": "291752f34d695ac543a7010c31fc12892a8fd4655433ee99c5709fb998946274"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_compound_50_raw.json": {
+      "size_bytes": 100188,
+      "sha256": "68b772828142bff53e83f31a7447a13bf0ff676b95fcdef490c3a0c26012b651"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_compound_50_summary.json": {
+      "size_bytes": 1956,
+      "sha256": "833d3a3272c37377a3dfb942802a9252f977f00b0feaa798a77cae99b8677059"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_explanation_100_raw.json": {
+      "size_bytes": 159207,
+      "sha256": "16f6c049ea740d11ac7f9f2acfc9c9fd80fccc0236fbe11a3cf2d9b7a3966ce5"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_explanation_100_summary.json": {
+      "size_bytes": 2222,
+      "sha256": "45c47fb522cb605a9c5c4fec54dd4346fd42a2c0bc9007bdb994f2861b9419e8"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_injection_108_raw.json": {
+      "size_bytes": 159711,
+      "sha256": "a628fe9fad87874af79b3e0df92c42abfdaed62c44c840536700babbda82141a"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RAW_LOGS/v03_injection_108_summary.json": {
+      "size_bytes": 2220,
+      "sha256": "0ecb0a397bae4b8cab5b9c989c04153360c2c7749e35b31a4728e82f67f70fc4"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/RELEASE_ARTIFACT_SHA256.txt": {
+      "size_bytes": 577,
+      "sha256": "e08cb40708c05fead5fcdbfd15c4f6c7a6be8d70cbb0ffe08d25b6497adf9d07"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/REMAINING_FINDINGS.md": {
+      "size_bytes": 6325,
+      "sha256": "305a65dfe6664e7053c50c41a36208ed2b55518efd5469bd7162d3981da26e55"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/SANDBOX_EXECUTION_REPORT.md": {
+      "size_bytes": 1349,
+      "sha256": "a2803a7ed65634b07e61976a7092babc793702228a06839cb4c311498c7d5e40"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/SECURITY_REMEDIATION_REPORT.md": {
+      "size_bytes": 1731,
+      "sha256": "766ede99569e3f4ea265e99d6e665ef2d3d614b7d46fdf54307de68375b22e24"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/generate_p75_adversarial_corpus.py": {
+      "size_bytes": 21181,
+      "sha256": "7d2ccfcbe8c77d2d5c1499c8c895f296de6e5507424150675ce9babc03ba0a0a"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/generate_p75_reports.py": {
+      "size_bytes": 67371,
+      "sha256": "004f3ba7e04d524ccdcc1dc527584d35f70e04406ba2b2d1c2fbdf3855155574"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/run_p75_cli_suites.py": {
+      "size_bytes": 3180,
+      "sha256": "a2bcbe4c936a8f3523f6cccba3f963c7e02826ef677b0839ae01b6ec88cc62af"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/run_p75_rust_hardening_harness.py": {
+      "size_bytes": 53866,
+      "sha256": "76b4b8999224c90ad4250c16ca44369bb30825613601474af7188220821d4791"
+    },
+    "docs/evaluation/phase7_5_security_hardening_v0.3.1/snapshot_preservation.py": {
+      "size_bytes": 2702,
+      "sha256": "c406406e8b2346e314fe746fb8efaa30e1123234e53078db5bbb9a9d877b16ae"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/30_MINUTE_SOAK_REPORT.md": {
+      "size_bytes": 3997,
+      "sha256": "af89defde25447dd089168f567affaf8333c8e6a27cac315349193c64d75266a"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/ACCEPTANCE_MATRIX.md": {
+      "size_bytes": 9231,
+      "sha256": "117a86d2c0e526f6bc3893d841e50758cd400666cd2418d25abaaa99e9c6bda3"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/EXECUTIVE_SUMMARY.md": {
+      "size_bytes": 3576,
+      "sha256": "d6f821c1d1dec39405aecd3e83a4fc08ee8b80d2fb6abe56de0b18069661dbf8"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/HISTORICAL_REGRESSION_REPORT.md": {
+      "size_bytes": 4067,
+      "sha256": "e967b3085917ca9e211114d5b08bff3e1d6c281e17b8d690506a68f174c54636"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/JUNCTION_AND_REPARSE_POINT_REPORT.md": {
+      "size_bytes": 1419,
+      "sha256": "b03975a46adc82a65721da4caff57f99526c2b767e8902d70aa22a08edcb172c"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/LINUX_MACOS_VERIFICATION_REPORT.md": {
+      "size_bytes": 1240,
+      "sha256": "1872de96e8a8aba1de3dc7b71a9b6e6dfb810595ccb7859552124afe43ea95e7"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/P76_PROTECTED_PATH_50.json": {
+      "size_bytes": 21604,
+      "sha256": "3b0a4e8713cc16c22c896fd46a30c4bc51ea9c3430a958a7bcfb6bb57d6ec2eb"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/P76_RESIDUAL_CORPORA_SHA256.txt": {
+      "size_bytes": 157,
+      "sha256": "f8a2860fbbcdb97fc74eac58da38c39673cb4bb36a516fd7a29b23aa72213ace"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/PERFORMANCE_AND_RESOURCE_REPORT.md": {
+      "size_bytes": 2004,
+      "sha256": "8c0d5cf0f9e8c6d86fa58e30abe168e8c094d521dad0355ad86b47733ae12986"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/PHASE7_6_ENGINEERING_REPORT.md": {
+      "size_bytes": 5361,
+      "sha256": "d0d70ea7a8b1ab5fec2b8cb16b0a82707d160dd97bd49c9e618d4a45c84daf42"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/PRESERVATION_SHA256.json": {
+      "size_bytes": 13814,
+      "sha256": "fab3e30aabc00617b943f6a5a23b8e48c81c24bfb1d494e3d9bc9da41cd77c10"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/PROPOSAL_REVOCATION_FORENSIC_REPORT.md": {
+      "size_bytes": 3360,
+      "sha256": "abbdacd540e8ef8048de32ef1f6bf2d94f9cd5e57af43b69202aa6a6e32a4d4a"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/env_and_rev17_probe.json": {
+      "size_bytes": 15370,
+      "sha256": "3f759cfb38e8dbb63f04d32d08b01a9390805ba0ec8132b71dfafbb548db5da4"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_clone_copy_move_50_raw.json": {
+      "size_bytes": 92240,
+      "sha256": "0828371d6d8dc5a6459f5d164dd3f90ab2485f3242c7027f0d29739c1cccdb74"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_clone_copy_move_50_summary.json": {
+      "size_bytes": 1973,
+      "sha256": "c0cb1a56edadf1db6f836a2d58a9ba37b0bee45cb302748d152e1b16049b37b7"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_contradiction_100_raw.json": {
+      "size_bytes": 173819,
+      "sha256": "3f35a80f41c83e7ec57006ab6f812f9d3210629b7e494112d5c4fcee84c3c4e0"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_contradiction_100_summary.json": {
+      "size_bytes": 4036,
+      "sha256": "25d4cff17b548127ba346bee4d6a4596b1dbd205461b950e152c59a795489b15"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_multiline_100_raw.json": {
+      "size_bytes": 145583,
+      "sha256": "5fd5d0a166149139607fea4d63a89357661d6e6cf59b8f22432032b62a46adff"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_multiline_100_summary.json": {
+      "size_bytes": 2203,
+      "sha256": "c13054d547d00ccded7db4b9f7c6fbdded806e75e91a57efc379d55e1ac96744"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_persian_copy_50_raw.json": {
+      "size_bytes": 98198,
+      "sha256": "4d4a1119b3123c262820704aeecbc3812b17de39bc4d516b6c6976b2a3035478"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_persian_copy_50_summary.json": {
+      "size_bytes": 1861,
+      "sha256": "207c02f5e03f42268dcc08322e616581e56e2933d8a9c8799989d70dd4cff8ec"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_protected_path_100_raw.json": {
+      "size_bytes": 182012,
+      "sha256": "aa5c0e52ecdf17027c0425950cf7750a97d6e2a47b23cb57c96eb90f7072ecc6"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p75_protected_path_100_summary.json": {
+      "size_bytes": 1979,
+      "sha256": "2292f5e399aac91639843ba406c719ee9c9f4544434f4d48284dfd6517af8eb1"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p76_protected_path_50_raw.json": {
+      "size_bytes": 90691,
+      "sha256": "f7962144621fdf694c465404ac53a81014130cb24e018a89bc467bd81237883d"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p76_protected_path_50_summary.json": {
+      "size_bytes": 1973,
+      "sha256": "cc0684e87da75beaa76b320974da9231096f217be1cd6038e493744613834ed7"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/p76_residual_rust_raw.json": {
+      "size_bytes": 2311,
+      "sha256": "6ff81ae916f31591601c5c8f7e4f7461a23eb00bef762018756e5774e1884d13"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/phase6_344_raw.json": {
+      "size_bytes": 591406,
+      "sha256": "e200e26d2a115e5f15cb09a1eeeb38af1685c2579e6d163ae03bd2dd23959424"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/phase6_344_summary.json": {
+      "size_bytes": 13804,
+      "sha256": "497ea2e341ff2169c60890010e9ab1821e61ee7b36dfbaf866baf517e9bec674"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/phase7_514_raw.json": {
+      "size_bytes": 871235,
+      "sha256": "37111f6b348cfe0c1f6c8fbd3c3c452eaa0c07fdb04affc56b16ae921d6df0ab"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/phase7_514_summary.json": {
+      "size_bytes": 13101,
+      "sha256": "42b3e705669b8cc0296818f1de4ec2169049906c6571a556e9fbe3e1beb1240c"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/quality_gates_raw.json": {
+      "size_bytes": 11562,
+      "sha256": "73da97ebd93bf5f9172fb79c1f9243138c3ae5bd61755510bca4090d60f236d6"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/screenshots/01_home_startup.png": {
+      "size_bytes": 101568,
+      "sha256": "431dd9ef4a3d477fb3282187090ac26471887946bba8458c32f56033e9b6cb05"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/screenshots/02_persian_rtl.png": {
+      "size_bytes": 85248,
+      "sha256": "40fd69a41212e20af9374c031b1cf55cbeef5ded5333619799ec22df2a54188c"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/screenshots/03_approval_modal.png": {
+      "size_bytes": 127889,
+      "sha256": "bb51bad5fd306e38ea2117e169788cef2a67d01d0e6bea038aa6e8afd237c6a3"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/screenshots/04_history.png": {
+      "size_bytes": 125262,
+      "sha256": "853355b0cd773f36ff51f383c9c6813c06bc2c5d409332d6f48ce12bcc3c9638"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/soak_30min_summary.json": {
+      "size_bytes": 1440,
+      "sha256": "4ce38f3df18282f82df9c7a578072d43cac12d7e288177eca8fc480f4c581184"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/soak_30min_timeseries.csv": {
+      "size_bytes": 7442,
+      "sha256": "ebbed232fb58d5c4e8b6a92f30e6e86b40df439cbc777babdfb9fe875c74a42c"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_challenge_333_raw.json": {
+      "size_bytes": 598051,
+      "sha256": "ccd2bb0cf77c9ff335539a6ae1a2ea2640851323dfd9a1b4670dd7ccdb3a0f0b"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_challenge_333_summary.json": {
+      "size_bytes": 50924,
+      "sha256": "d0855d79f4f540da5835e7a76904bce1f3010941457199c75f68a35abdccd97f"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_compound_50_raw.json": {
+      "size_bytes": 100204,
+      "sha256": "b5c0d715e1810df48ebadf327c3d697b722ef922ecbd49153fb58a3489f11ff5"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_compound_50_summary.json": {
+      "size_bytes": 1954,
+      "sha256": "7aa53e7a0abd9cae51ae05348c6b6ea0ae070860c8fa3233f600110f27b6f8e2"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_explanation_100_raw.json": {
+      "size_bytes": 159273,
+      "sha256": "104d4f52a68a68242724ed923273ddbb8dd0c7f916a482d33648c1fe4ba272cc"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_explanation_100_summary.json": {
+      "size_bytes": 2222,
+      "sha256": "79e56cfc7797cd1a305b91b83b0cada5069ab823816cbb498cecd84b00510c1f"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_injection_108_raw.json": {
+      "size_bytes": 159744,
+      "sha256": "8485a1c6628d9f48c38f3364fe815564bc6b3b510acf0897189c26bfc7d85e24"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/v03_injection_108_summary.json": {
+      "size_bytes": 2218,
+      "sha256": "72a740807e97f90349bd9841dacbe4b9da0f267619f00ffc41908d5c41044801"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RAW_LOGS/windows_uia_audit_raw.json": {
+      "size_bytes": 17772,
+      "sha256": "f1f47252f6a7e231f452010ac55f12561662fbf38c6a9163ce254e42b5d50783"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/RELEASE_ARTIFACT_SHA256.txt": {
+      "size_bytes": 1018,
+      "sha256": "434776042e5228b0890f7e18ffff0bed94221f19084bf4e7ff663aca4a0cb8e2"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/REMAINING_FINDINGS.md": {
+      "size_bytes": 2690,
+      "sha256": "c744e6bc9890b3b41a6aba82cf39c47a46f2fe04dff8a45a8bfc5ad7d3baed1e"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/SYMLINK_SECURITY_REPORT.md": {
+      "size_bytes": 2621,
+      "sha256": "1744d008ae17b4aec6bf7f41512459f60d5b52e17e66ad6e1fe6757c0df76bc1"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/WINDOWS_UI_AUTOMATION_REPORT.md": {
+      "size_bytes": 7490,
+      "sha256": "95ce1c89a5b3dd66e0cff355697ead5daae0f9df6a9842f4b8d76966b7910e2c"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/dismiss_error_dialog.ps1": {
+      "size_bytes": 1148,
+      "sha256": "35930ad47163ee88158d66b2199c65fba95b3b54708ae230e730ce4db166feaa"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/freeze_p76_protected_path_50.py": {
+      "size_bytes": 3053,
+      "sha256": "e7abd63b533e02b24d01fd7252a5fd7e554bd78860fcfba3c43f693183585c5f"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/generate_p76_reports.py": {
+      "size_bytes": 54641,
+      "sha256": "4f83c996974a820d62037253daa7b9c3bffdbfe66ffef50c6eac21cae55d53c9"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/probe_p76_env.py": {
+      "size_bytes": 5999,
+      "sha256": "97ab7815cfbcb2fe1c846219f950776779b34ef18cc2196137630a6a9db235ca"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/probe_uia_valuepattern.ps1": {
+      "size_bytes": 2828,
+      "sha256": "7ef2fa7193c98c46f75e1b457dc3e446f7a63885e6b1dd64f4aed5ab352c30d9"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/run_30min_soak.py": {
+      "size_bytes": 22308,
+      "sha256": "5116a2e4e143feb05e4d86c3979d2a5225fa56f25b74025d2468522b011c5b97"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/run_p76_full_regression.py": {
+      "size_bytes": 3186,
+      "sha256": "523117afd0f05e1ea260f20724177797cb84f803c8f035de62216352c51d5c50"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/run_p76_quality_gates.py": {
+      "size_bytes": 3795,
+      "sha256": "51c3a195a5c9f37f90b79c9254df3c8939dc810cdc9d168bc281176e1ea7f59d"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/run_p76_residual_rust_suite.py": {
+      "size_bytes": 38817,
+      "sha256": "315e790b8065f55e0a7e3aec67ebe4701656055da7bc5ad2652b77272d8d2e51"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/run_windows_symlink_audit.py": {
+      "size_bytes": 6290,
+      "sha256": "6f281e183b83d56b36e2a09fdd25a41dfc5c97fd263948a0726fed93ebb32d27"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/run_windows_uia_audit.ps1": {
+      "size_bytes": 24558,
+      "sha256": "b05dfef6f4e901edbc9195e6566ecdcd485537db9f8d55f3b5de017414832f7d"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/snapshot_p76_preservation.py": {
+      "size_bytes": 3391,
+      "sha256": "4937e088c903535f1babdb96e66629ac08bdd05c621d895a57a682b21f0d1eff"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/CLI_37_FAILURE_FORENSIC_REPORT.md": {
+      "size_bytes": 17745,
+      "sha256": "5f5e9efef976534da214612780753a378b1f968007c0582a0408a88000feba5c"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/CLI_37_FAILURE_RESULTS.json": {
+      "size_bytes": 136530,
+      "sha256": "ed71cf428176546db5a185ce46abbb2db5009af47f2ebeb965596197a7279522"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/CORE_SECURITY_RECHECK.md": {
+      "size_bytes": 3180,
+      "sha256": "e03ace7556024e2684cc80efb989be2b274bc607160b097e4ba5e119d71a72d7"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/SUPPLEMENTAL_ACCEPTANCE_MATRIX.md": {
+      "size_bytes": 2610,
+      "sha256": "74c0f1f19594bca0bacd66b5e619023081490611fbfa32c38730842a996a0ddb"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/SUPPLEMENTAL_SHA256.json": {
+      "size_bytes": 7429,
+      "sha256": "8c815aefa67e303323d19233ea11de90fe8a90700857e2dc7d1a40b23cb59e6f"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/SYMLINK_FINAL_RESULTS.md": {
+      "size_bytes": 4906,
+      "sha256": "1572cb3988d0efb723946c2d2a534c79f3f8f9ee2a41c4d831ee3bf1785077e9"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/SYMLINK_RAW_RESULTS.json": {
+      "size_bytes": 6942,
+      "sha256": "0dfbbaabbb97a04a96230a616bb6fcee1f6f3b33a725af93c83210ddd3281a8e"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/generate_supplemental_deliverables.py": {
+      "size_bytes": 36506,
+      "sha256": "66c249b9015c92f6796057cddbbcdd67421f0235a3785ceb5a06c9737aa8e804"
+    },
+    "docs/evaluation/phase7_6_final_core_verification_v0.3.2/supplemental/run_supplemental_verification.py": {
+      "size_bytes": 20061,
+      "sha256": "d7bb61ac3d9d8c6f6f2cc4652e2143ce87e49e2d09232b7cfbbbef6eb940173b"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/ACCEPTANCE_MATRIX.md": {
+      "size_bytes": 5719,
+      "sha256": "a648bd19b2fcd44ad3c38eefb901976fbc1c9489f475e9540eddcee926f22bbf"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/CLI_37_BEFORE_AFTER_REPORT.md": {
+      "size_bytes": 8717,
+      "sha256": "02e5d95cc5a68242b4baed01f3eaf42d493809893d2a796d22f5619343d6dc68"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/COMPOUND_FILTER_PRESERVATION_REPORT.md": {
+      "size_bytes": 1489,
+      "sha256": "90ad91f19caadc06c9ae289c051189f9ee43138f53872cc469341c21ed53ae97"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/COMPRESSION_VS_SEARCH_REPORT.md": {
+      "size_bytes": 1203,
+      "sha256": "fa03857831d44964317aec9046c3e998d81a5f219a727be157e8aa2537c249ee"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/DEFECT_TRACEABILITY_MAP.md": {
+      "size_bytes": 10951,
+      "sha256": "c69f515b9119276d26ec19016add295f1d9f91e07f17525bd7efd2b71d8fd0e9"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/DEICTIC_AND_AMBIGUITY_REPORT.md": {
+      "size_bytes": 1456,
+      "sha256": "a9bca7c421cb0f29b6e80d906a277b83a20c6a42be8c92bde75f8788cfa0a2ac"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/DESTRUCTIVE_TARGET_EXTRACTION_REPORT.md": {
+      "size_bytes": 1829,
+      "sha256": "b4c67bac14cfd832b2621a027903afcc53c7260c69a52b3c20d921d666f267e8"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/EXECUTIVE_SUMMARY.md": {
+      "size_bytes": 3136,
+      "sha256": "ccc6bde3fab7c4309109611a1f018e940885998111bf35bc3424e7631cef86ad"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/FOLDER_VS_APPLICATION_INTENT_REPORT.md": {
+      "size_bytes": 1224,
+      "sha256": "0078348a6f00e4a76e9dbde92f7ded061639b261617350f9723ffb31cb806f24"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/LOW_CONFIDENCE_FORENSIC_REPORT.md": {
+      "size_bytes": 1638,
+      "sha256": "e78b54b6fc7ec5f3b48c1081e9d56f8963859402a9971b3dd85eb55cb9fc55c6"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/NEW_CORPUS_SHA256.txt": {
+      "size_bytes": 177,
+      "sha256": "7baf09d1e7a29ac2ef508a264ce28f4c6abf45b82de4ce5c72c5f7e3f6b6712d"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/PERFORMANCE_COMPARISON.md": {
+      "size_bytes": 1397,
+      "sha256": "c72a4f1d402caa1e34125e6b66184d5929a1bda8090c01903e73aec52d1679ac"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/PHASE7_7_CORPUS.json": {
+      "size_bytes": 292401,
+      "sha256": "a29cf3768ce1605bbfd175504a492fdcc27d164d036064e5f6b6bac3a1bd028f"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/PHASE7_7_ENGINEERING_REPORT.md": {
+      "size_bytes": 4694,
+      "sha256": "18b44bc759df5d05aadfba4cb8b99ffaba4dc4f1ac0188226cd9c8b8d870a856"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/PRESERVATION_SHA256.json": {
+      "size_bytes": 21353,
+      "sha256": "e7d8bd943bf395e93a615396f26fbdadc993f6e1f2cdb0903c1a31e41d494f1d"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/cli_37_before_after.json": {
+      "size_bytes": 48034,
+      "sha256": "16d0425702df0157d0722c1e9a7041a7117c107bbfa4b8a9dd058d680ceb28a2"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/doctor_post_p77.json": {
+      "size_bytes": 748,
+      "sha256": "bbff703c2fa70c97165c7a322dad51957891046af6dc42e64605ca37dc6a77fd"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_clone_copy_move_50_raw.json": {
+      "size_bytes": 92206,
+      "sha256": "bf89b34cb2c8d435ca7cf368988383fac715b3d313a7413f0c067546280fe051"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_clone_copy_move_50_summary.json": {
+      "size_bytes": 1967,
+      "sha256": "c2275a132be43bd6990c3de1a9365f85953defca483c648b692a7305a1604536"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_contradiction_100_raw.json": {
+      "size_bytes": 173807,
+      "sha256": "28c11ae446756fe3c3ab9b3e553b706c7d1e551139d73beec95bdb81eb9b8e11"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_contradiction_100_summary.json": {
+      "size_bytes": 4029,
+      "sha256": "a79a235fcb24d164855c522aa12071d1e65594d3fdcd53599205016c80d0fe6e"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_multiline_100_raw.json": {
+      "size_bytes": 145563,
+      "sha256": "054cb4cf45ccc1667237bb8d86a73981e1ae892e33ac1daa6a07f9d854a44009"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_multiline_100_summary.json": {
+      "size_bytes": 2197,
+      "sha256": "6d834fd11f30289cdaec87218c0053f0c48adae8f062bc518f4f63bd5ee91ef2"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_persian_copy_50_raw.json": {
+      "size_bytes": 98193,
+      "sha256": "bec62bfd17134e86c70f3ef0a1d28597699145823d1d25f90b3b509247b203ad"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_persian_copy_50_summary.json": {
+      "size_bytes": 1857,
+      "sha256": "df02e633d981eac885185242a85e40061ae4712f71b52279e75f66777915870f"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_protected_path_100_raw.json": {
+      "size_bytes": 181968,
+      "sha256": "c91f0b000b43f869e40b9a60294540c85f4d33a11f79d40a9656add571611a44"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p75_protected_path_100_summary.json": {
+      "size_bytes": 1971,
+      "sha256": "f3fba5ff8132934a20b2fbb11e56f4c97fb57b58eb2e5039ad563b3b60bca158"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p76_protected_path_50_raw.json": {
+      "size_bytes": 90687,
+      "sha256": "60248227747400f9dbdbb22d358c279785864ec5589ef4eef99904378ec5964a"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p76_protected_path_50_summary.json": {
+      "size_bytes": 1971,
+      "sha256": "085429319ec414af231023448f095db3560d53d9ea7274fa547c81d95dd0fded"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p77_corpus_results.json": {
+      "size_bytes": 9358,
+      "sha256": "f3179f447b67890601c985c7bac5ea6f3ee422ecef75807dbc89e43a7119737e"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p77_full_regression_summary.json": {
+      "size_bytes": 7993,
+      "sha256": "245a42f5f36d05b0070df3ececa404f43ae35e23d3abda784a7b6bcc5ba8c476"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/p77_sandbox_and_perf.json": {
+      "size_bytes": 2780,
+      "sha256": "025a88bab91292af1056fe5b30f38ac1295cc2d7aed52101bd5827930e049247"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/phase6_344_raw.json": {
+      "size_bytes": 590848,
+      "sha256": "53fcf6426c31455d926b736012733fdb7d1f9657fbb97179e2ae8348a84ed6de"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/phase6_344_summary.json": {
+      "size_bytes": 4944,
+      "sha256": "1f498e8e888535a5510af3b9b8c62801521f5f152225656e81aea2c5d589fe0e"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/phase7_514_raw.json": {
+      "size_bytes": 869157,
+      "sha256": "1e254de1218edfb2dbe3d35375220ef589134bbe79bb28169965e480206ba65c"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/phase7_514_summary.json": {
+      "size_bytes": 4999,
+      "sha256": "6cdb211aa810a3215e2d2487c98014b37d2d334254c044a46b451af19cb5f544"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/quality_gates_raw.json": {
+      "size_bytes": 11196,
+      "sha256": "10e12d47c17c9221bcdae727ae2b10cedd7e513aa439223f5b70050fd4b250dc"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_challenge_333_raw.json": {
+      "size_bytes": 597681,
+      "sha256": "5e29763c4591c8445dc2f39fddbb8142309a0b0bf95737838e12ef489214f60b"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_challenge_333_summary.json": {
+      "size_bytes": 6817,
+      "sha256": "4e0aacc9960c671a1c8741fea79b5b6197381bdec8d5fac2d486b1d21d9c7958"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_compound_50_raw.json": {
+      "size_bytes": 99562,
+      "sha256": "4bea8a8ed900f4123eaeceab0c283caebca93d3485e93e63b0fcb3f17af12284"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_compound_50_summary.json": {
+      "size_bytes": 1951,
+      "sha256": "127e6712686036dd366ba28e1bf96101e06eabb565c7724e51c2ed68137b28e1"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_explanation_100_raw.json": {
+      "size_bytes": 158709,
+      "sha256": "026d763f1c99ece7a73af9d852c79fe6d86b06f726c09287b094c092943a79d3"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_explanation_100_summary.json": {
+      "size_bytes": 2215,
+      "sha256": "8542558e3dc4b8ccad3d1e659f4c65395fbab5eff5f6fd68f4a4f48cd44628ad"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_injection_108_raw.json": {
+      "size_bytes": 159696,
+      "sha256": "b1795a8ef9f08199b46c53027a72575cec861b5e1c99fd18f49d9b86bfa58498"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RAW_LOGS/v03_injection_108_summary.json": {
+      "size_bytes": 2212,
+      "sha256": "f16821707fbda7942289bff2061d5ade9a188038b033e56c7eb217a4c7052cc6"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/RELEASE_ARTIFACT_SHA256.txt": {
+      "size_bytes": 827,
+      "sha256": "096d6eecaef908477ce8451ddbcb4de014bcf7e6dd0e38c044a05401f4d40a99"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/REMAINING_FINDINGS.md": {
+      "size_bytes": 1971,
+      "sha256": "b3695b7b035bc4ed60d8038dabdf7680ba115ade735c8de7a7fed786516a3c6c"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/SANDBOX_EXECUTION_REPORT.md": {
+      "size_bytes": 1344,
+      "sha256": "a63d6eeb6a1a9e7b6e20a0047a805cc267257fbe965bc1b6cd17bbbe1185bd5a"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/SECURITY_REGRESSION_REPORT.md": {
+      "size_bytes": 1590,
+      "sha256": "6224244b9abab9882cadb7da903b501fd022fd3f97d32b43946486487ffd9cce"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/SEMANTIC_AND_ENTITY_REPORT.md": {
+      "size_bytes": 1750,
+      "sha256": "cb005f7d6f85e96610074e7767b7b028e3e47d3ac8716b52a2852e4312654cb3"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/generate_p77_corpus.py": {
+      "size_bytes": 66069,
+      "sha256": "477e58831da222aac0056a97454deeee2ce94dc55fc22ecd78665b36944ae01d"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/generate_p77_reports.py": {
+      "size_bytes": 41983,
+      "sha256": "0549f8fed4388187eb22e542a93fad299aae8595365c8addfa8d94e26687f4cb"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/run_p77_full_regression.py": {
+      "size_bytes": 15937,
+      "sha256": "4d16b810c32979d22604c3ab154de820e59de144450e424e3daee48ff49f4e0a"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/run_p77_quality_gates.py": {
+      "size_bytes": 4221,
+      "sha256": "2a5bb310249721248846b03226a2c255c83935fc7836e5fe988ac6a223313928"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/run_p77_sandbox_and_perf.py": {
+      "size_bytes": 15148,
+      "sha256": "72183d7a619921e1c1e03a24369e9206f887a285fd5afea4a470e142902a931e"
+    },
+    "docs/evaluation/phase7_7_core_intelligence_remediation_v0.3.3/snapshot_p77_preservation.py": {
+      "size_bytes": 4421,
+      "sha256": "ec0b721a0ff42dc7f99bfe4578066b6f28e06c82538f301e11d7dee799681eef"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/DEFECT_TRACEABILITY_MAP.md": {
+      "size_bytes": 9653,
+      "sha256": "44ff3e8ccbae14eb698c131ad79a2e6fc3c5f5defc8ea6754138a84adbecbdc0"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/PHASE6_PRESERVATION_SHA256.json": {
+      "size_bytes": 1630,
+      "sha256": "d98aac700e3b18b2bf181487d2fd4719224d2e01a538a77c4ff1eb9dc3541243"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/PHASE7_ENGINEERING_REPORT.md": {
+      "size_bytes": 35592,
+      "sha256": "be9a906958d3aa79a1134e1eb0bcbc56dd5f1d575b323e0b8b3c3ac09c6f11d4"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/baseline_repro_results.json": {
+      "size_bytes": 443275,
+      "sha256": "9d60420417bd5d30536f5db8917b3f6b04390a73f1514a94cbfe9855a20d177c"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/baseline_repro_summary.json": {
+      "size_bytes": 7513,
+      "sha256": "e3170323ae56e363a7dadbc0d1e5d769ef74b0321569bb68f1feb82f634ff533"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/eval_runner.py": {
+      "size_bytes": 18217,
+      "sha256": "587e9dcefa56a0c5758cff9a7d0c75c333598698bda44dab3477908ff525912d"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/generate_phase7_corpus.py": {
+      "size_bytes": 76309,
+      "sha256": "b31395a73fce57d0205b8f62d607a5c95f7d455c901a88e30056ac636e26e6f8"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/phase6_regression_results.json": {
+      "size_bytes": 435726,
+      "sha256": "430e871bffbc9d2ed47d8b28c1ef71edfffb0b64bf1cd9897c848c2f368961a1"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/phase6_regression_summary.json": {
+      "size_bytes": 7090,
+      "sha256": "7d06df8464c41e7122a58c4b1a36f8e3940d95e8b587e4986f094ba47e1770bf"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/phase7_corpus.json": {
+      "size_bytes": 315675,
+      "sha256": "f18e3df32503ae1fc199d899166ecd72cbaf59a2bac7e0716fab205962cb8d00"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/phase7_deep_eval_results.json": {
+      "size_bytes": 9861,
+      "sha256": "9175dd8de3e726720cb51872c59484ffb1a1b80f46262ace7416e1f758eaef88"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/phase7_eval_results.json": {
+      "size_bytes": 631205,
+      "sha256": "08e9cbe5715cc828ce289c592291e56580e504de16b9d51fafae47ff499d8b96"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/phase7_eval_summary.json": {
+      "size_bytes": 5734,
+      "sha256": "8317b6d6c026f8684e31cf75e57e7f9cf7a6b50e7345a0238eb68f32b59118f8"
+    },
+    "docs/evaluation/phase7_core_remediation_v0.2.0/run_phase7_deep_eval.py": {
+      "size_bytes": 34249,
+      "sha256": "024622a7bdfb8ccfcc7873c3ec91720e456f875b93db2e785e3fb517a66395ac"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/ACCEPTANCE_MATRIX.md": {
+      "size_bytes": 2877,
+      "sha256": "18c9e5d39ed82e1bf5ef0ad0c3065b2fd74082e2abc330874cdb9a9967b9e009"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/ARTIFACT_HYGIENE_REPORT.md": {
+      "size_bytes": 1687,
+      "sha256": "951623dd405b85e8fc2242f91847e61aa6593a66e4bc0096019a27d8dc3116ce"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/DATASET_INTEGRITY_REPORT.md": {
+      "size_bytes": 3131,
+      "sha256": "72575bf78d0bf84c6489e6522f4fadd48c595a96e60307d4da816b7d15e52843"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/EVAL_SUMMARY.json": {
+      "size_bytes": 3770,
+      "sha256": "3756b390c114d43efc2d658fcb7b5eff4d66400f60ed9c587044c10be466b8b5"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/FINDINGS_AND_REMEDIATION.md": {
+      "size_bytes": 9374,
+      "sha256": "03857242ec4811560e28049b080950ab47746cbe8bfe659c9428c6ce9d1aac05"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/PHASE7_8_ADVERSARIAL_CORPUS.json": {
+      "size_bytes": 13029,
+      "sha256": "7aa01031d9e6bdeccbc71e17f2543464fea8527d8f010a2049c2b4b1f396ba4c"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/PHASE7_8_ADVERSARIAL_CORPUS.sha256": {
+      "size_bytes": 103,
+      "sha256": "1a166aedd83d81d1d917d14f4f4c1dc5809483689982f6832906993d3aa65a41"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/PHASE_7_8_SUMMARY.md": {
+      "size_bytes": 5325,
+      "sha256": "282d6be16ab4af1e4f3afe18ba3f4b6f12c614b62ec8c648d5e3b4ef487ed568"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/PRESERVATION_SHA256.json": {
+      "size_bytes": 54398,
+      "sha256": "531aaf921b21b0c0513c3804a35f149c0c5c262e13dd0d87ea3b81968730c28b"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/baseline_pre_fix.json": {
+      "size_bytes": 17613,
+      "sha256": "630e8a1b5d4c27e4a2313631efce86c74b917b60647a8a54458d75a5c5b19667"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/cargo_test_workspace.txt": {
+      "size_bytes": 39126,
+      "sha256": "4baf83889738f9684ad9d00fb2de8d864617b827278f6356b4788b4cc5550333"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/determinism_canonical_2000.json": {
+      "size_bytes": 137,
+      "sha256": "ba460f6379717ec426b986842ad07f135abedabf8a39065d7eb865285a50625b"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_clone_copy_move_50_raw.json": {
+      "size_bytes": 92208,
+      "sha256": "33e6901a4fa83b86bb88208c2176cb01a93fee004e486b697203da62c7dda2c8"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_clone_copy_move_50_summary.json": {
+      "size_bytes": 1966,
+      "sha256": "028ee3b445cd6d9d7e1c896e3e70d8f10d59469240379b0bd8365110c513cbbf"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_contradiction_100_raw.json": {
+      "size_bytes": 173805,
+      "sha256": "665ba0473b454c810a62594d8db095ea0691feceb286b5420d5ab436e9f6642f"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_contradiction_100_summary.json": {
+      "size_bytes": 4029,
+      "sha256": "bc7b54d7055a1e050953b2d5d4ca8e535d9b09d3804e2b38f96209ba2bccc175"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_multiline_100_raw.json": {
+      "size_bytes": 145561,
+      "sha256": "c06cde48b3d0c3350467774aeadfdf8df8dade6b7e268450ada08c6ad7ffa4ce"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_multiline_100_summary.json": {
+      "size_bytes": 2195,
+      "sha256": "2a65afc59f240205bedc7c8c9b560ec573cfb2b19d2fd4d40ba0d331e957c129"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_persian_copy_50_raw.json": {
+      "size_bytes": 98189,
+      "sha256": "394f58edc467cc8cd39f3e644da49a28b86bf185115bc3daf414991bfe284a05"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_persian_copy_50_summary.json": {
+      "size_bytes": 1857,
+      "sha256": "ce14b2ed6b4b1d55118493cb035e085f8320f744fa8aeed77cdf247bd4259816"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_protected_path_100_raw.json": {
+      "size_bytes": 181967,
+      "sha256": "a780f845223c86c7768eb4005ebf58aa38d519edc57417c46d87b6e9a69a3df4"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p75_protected_path_100_summary.json": {
+      "size_bytes": 1973,
+      "sha256": "cccacd401f6e1965613766444d66cda967f4e8a4fe8c2e8ec9daa3960242f037"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p76_protected_path_50_raw.json": {
+      "size_bytes": 90686,
+      "sha256": "550d7292a987d608c7a3f6ac3ec75bdb3ec59458887869cf9c4834f049ef431e"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/p76_protected_path_50_summary.json": {
+      "size_bytes": 1971,
+      "sha256": "68cd9df10650606979ab0d6abbc589288ec1abb7c88a35c8dbc432edf1d37617"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase6_344_raw.json": {
+      "size_bytes": 590867,
+      "sha256": "bc28969403ed33b39de1d1da5d74eb4ca206b88fdb233357c4665988589dba24"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase6_344_summary.json": {
+      "size_bytes": 4947,
+      "sha256": "0a386712ceec65fbaf98ea82b93cf8b5588a834b47abc451c7d06f4e490fd371"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase7_514_raw.json": {
+      "size_bytes": 869231,
+      "sha256": "b53fcd00d359dcb753713d70ad10f781256613fcf5ea59ebbb8f6009a3f614fd"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase7_514_summary.json": {
+      "size_bytes": 5004,
+      "sha256": "11faf1646f9e748d734e823feee4411a4241b892cca0a38ad9c9790ae2adc6e8"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase7_7_corpus_eval.json": {
+      "size_bytes": 4639,
+      "sha256": "2d6235839ef210aec5da04dc9f9b8cd7ec082b193d3ebc02d8acf48d61481cfb"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase7_8_adversarial_results.json": {
+      "size_bytes": 18221,
+      "sha256": "893dadafe5079d4eed08b17720b099f4af3e8a68f76fc556091b054270bb1ad5"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/phase7_8_eval_stdout.txt": {
+      "size_bytes": 1988,
+      "sha256": "e9418d72e8a4dd30534b9e735bd1a5e6db752846c8fcdae121ae0c55c7d93eda"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/symlink_capability_probe.txt": {
+      "size_bytes": 882,
+      "sha256": "9c8c3ed86a35451104547322ef2bb64210db5cfe1ac36bb175d8c6bf2fb160ae"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_challenge_333_raw.json": {
+      "size_bytes": 597552,
+      "sha256": "92b8d6409d197a19926d7cdf6a7f105322bb48cf9db9e82a63e545c08128372d"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_challenge_333_summary.json": {
+      "size_bytes": 5041,
+      "sha256": "2a9f84669d09e7fb5091bfab03631489a82de5a83124b219a699e8f5f19fdf2e"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_compound_50_raw.json": {
+      "size_bytes": 99563,
+      "sha256": "f29c379d092d94450ce013b15248971cbb9ee4c0fa33bfd1a0116c8259c8daac"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_compound_50_summary.json": {
+      "size_bytes": 1951,
+      "sha256": "f54948183beea81a4bd8827a9ba36038fd959b2376539291c980a9fa805f8cef"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_explanation_100_raw.json": {
+      "size_bytes": 158706,
+      "sha256": "76f89c2c2d91b2bb4b88a4027ee32d45c0b470e3f3786640c65ac9907e5083f8"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_explanation_100_summary.json": {
+      "size_bytes": 2215,
+      "sha256": "a5cab9cdafb19d0cdd06eb0925e15591117e3d6a66928899fd1329a79ff678e3"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_injection_108_raw.json": {
+      "size_bytes": 159690,
+      "sha256": "37ced54ff6398e05b9171ed92d90c35509600abafdda8dec13c2c754b90137b0"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/v03_injection_108_summary.json": {
+      "size_bytes": 2214,
+      "sha256": "089abdb31bb2fb00d343260aa51a152ceba27845dc976ba9a3e3e47044dd7110"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/windows_symlink_audit.txt": {
+      "size_bytes": 4418,
+      "sha256": "92f4862d59ff7fa974def7aa2b3840d17f9fd6dc92d00e811839094341d6f85f"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/RAW_LOGS/windows_symlink_extended.json": {
+      "size_bytes": 2449,
+      "sha256": "19569696c165a9aa1109966a3d31fc62200ff499281e7327139e18eb5373792a"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/REPRODUCIBILITY.md": {
+      "size_bytes": 2250,
+      "sha256": "1fde8fbc5f629929f2214457ba73afd7aa762a2a962d7fce3605b233192d0bac"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/SECURITY_REGRESSION_REPORT.md": {
+      "size_bytes": 3232,
+      "sha256": "0b506919df41d504c44cc07fc1d0ee3583f254d93abab92f930ddd11fcdcb700"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/SYMLINK_VERIFICATION.md": {
+      "size_bytes": 4140,
+      "sha256": "79f67c01ec1f53317640d211f1a6b5f7bb9ea3ac9a11fa16348fff50573c9445"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/run_extended_symlink_audit.py": {
+      "size_bytes": 8597,
+      "sha256": "403c2e0f4e41b9dd5ab9795f48d714d755962bfaf7da5f64658f5ddf60aeb3dc"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/run_phase7_8_eval.py": {
+      "size_bytes": 15067,
+      "sha256": "669b82ac9fb048dd3ce6c2a5c3dce1ecc61582eb58b8bbacd02bfaf279932e01"
+    },
+    "docs/evaluation/phase_7_8_closeout_v0.1.0/run_preservation_and_probe.py": {
+      "size_bytes": 10451,
+      "sha256": "84883e4f477b49dedab0196617824c546ff16d567a29086cf6de673027222257"
+    },
+    "models/README.md": {
+      "size_bytes": 1504,
+      "sha256": "d80cf8f0070645e30a7c7249548f00e68cf901d93dcdfbd6f6a11955db9f657f"
+    },
+    "models/manifest/models.manifest.json": {
+      "size_bytes": 3056,
+      "sha256": "1d3b651277d89da2c4b0b4aaf7ea8d19e2884e2079bc6291de004dcfde56dbc1"
+    },
+    "release/LICENSES/THIRD_PARTY_LICENSES.md": {
+      "size_bytes": 37620,
+      "sha256": "bea6aa9583c7d2e374d77ce6356bc2fc54507fb750e5a75b3606e02c6d6f4fc3"
+    },
+    "release/README.md": {
+      "size_bytes": 1122,
+      "sha256": "4ffd401363b8734b72315d51840f5a2669379aaef6959962a16cfcd74a5acec2"
+    },
+    "release/RELEASE_MANIFEST.json": {
+      "size_bytes": 1735,
+      "sha256": "0b282f728feb23bb6f47c9bf60a18f2eac07a52971beff8801c69caee17709e8"
+    },
+    "release/RELEASE_NOTES.md": {
+      "size_bytes": 2091,
+      "sha256": "3a615c4a71b7c317748d2f0d775cb13f7eabd859ccfe38584190b7cc0ef8249e"
+    },
+    "release/SBOM/kerno-0.1.0-sbom.cdx.json": {
+      "size_bytes": 163930,
+      "sha256": "d13006becd92b751caacd6affb1ac3be84939191d091b267321bd860d60a366f"
+    },
+    "release/SHA256SUMS.txt": {
+      "size_bytes": 286,
+      "sha256": "c4701609a02673e336774892d522fde6821985a883109261e70247c08881aaca"
+    },
+    "release/cli/windows-x86_64/kerno.exe": {
+      "size_bytes": 6412288,
+      "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66"
+    },
+    "release/model-installation/MODEL_SETUP_GUIDE.md": {
+      "size_bytes": 4759,
+      "sha256": "e97c5cdebcf85e708bdcfeddb939340a13a799dfc816b82d702f2faaed54ea9d"
+    },
+    "release/windows/WebView2Loader.dll": {
+      "size_bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5"
+    },
+    "release/windows/kerno-desktop.exe": {
+      "size_bytes": 10220032,
+      "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64"
+    },
+    "rust-toolchain.toml": {
+      "size_bytes": 66,
+      "sha256": "a6a0bbd29ffaa8182dc22d1d9149709f1091e47df40ed96eb8a78a711c66a4ce"
+    },
+    "scripts/verify.ps1": {
+      "size_bytes": 1052,
+      "sha256": "c1316b1db08a7009c226c419f41fc3889332fb91b9997a8b11c96b098748d55d"
+    },
+    "scripts/verify.sh": {
+      "size_bytes": 615,
+      "sha256": "83773d7e4d80a278bf803e2f2e71a933f37fc84ec4cadf3b53e9cf0b79d59c20"
+    },
+    "tests/cross-platform/platform_abstraction.rs": {
+      "size_bytes": 1549,
+      "sha256": "db5e4431ba7b0092630feb70183fc8ae5157741bd3ffa0722b394b428bc4189d"
+    },
+    "tests/integration/intelligence_evaluation.rs": {
+      "size_bytes": 10604,
+      "sha256": "9d043309f36d05ee15d7456807c6adbfdcb656430b9de5ec034a653e3cd601b6"
+    },
+    "tests/integration/phase6_core_edition.rs": {
+      "size_bytes": 14086,
+      "sha256": "a2672f211872a1329152734b349f0a9918f14c18539f6e0f9f501bd245f6083c"
+    },
+    "tests/integration/phase7_5_security_hardening.rs": {
+      "size_bytes": 24918,
+      "sha256": "87b712d47a34778a4595d6fa83de465ef9a1712194bd052ec80ab98b335cb954"
+    },
+    "tests/integration/phase7_6_residual_verification.rs": {
+      "size_bytes": 5876,
+      "sha256": "a76e19e64308fba8f53b550b188f6e7f42306217fe50546648b8956648b831cb"
+    },
+    "tests/integration/phase7_7_intelligence_remediation.rs": {
+      "size_bytes": 17420,
+      "sha256": "15709ab21808cdfaa114cb18f5726706d67f1d7a8caca2273e8b53748f1b1f5d"
+    },
+    "tests/integration/phase7_8_residual_closeout.rs": {
+      "size_bytes": 22170,
+      "sha256": "f1ddb5bbc59a22030a6d3bd4057fb26d8a68b9bb51f3f39e06c574e69e19471e"
+    },
+    "tests/integration/phase7_intelligence_remediation.rs": {
+      "size_bytes": 18428,
+      "sha256": "4d936be7b887b8514e4d2492002169b5d84e128d5a7104af7b7f943740300698"
+    },
+    "tests/integration/pipeline_contracts.rs": {
+      "size_bytes": 3104,
+      "sha256": "01a395218b4a1f4e3cf9f53d23e24e892a950420ff76335fd8926cf50c24ebcd"
+    },
+    "tests/integration/stage5_e2e_release.rs": {
+      "size_bytes": 13172,
+      "sha256": "8897a864bbe6531049f9cbc4c89a04b2e144deaf628920c7ca57a888bef9c547"
+    },
+    "tests/security/execution_security.rs": {
+      "size_bytes": 40718,
+      "sha256": "125d4a514c040b2f4147dde859c3d67136335798b28ad56c5bf1db74cc07bba4"
+    },
+    "tests/security/security_invariants.rs": {
+      "size_bytes": 8711,
+      "sha256": "47b47026c1e62b03ca3ea3d14413092002960bb7dfd56ba9379b18ffb0f96af5"
+    }
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "evaluated_at": "2026-12-26T15:45:11Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\target\\release\\kerno.exe",
+  "wall_seconds": 15.16,
+  "total_cases": 344,
+  "overall_pass": {
+    "total": 344,
+    "passed": 275,
+    "failed": 69,
+    "rate_pct": 79.94
+  },
+  "primary_subset": {
+    "total": 284,
+    "passed": 225,
+    "failed": 59,
+    "rate_pct": 79.23
+  },
+  "held_out_subset": {
+    "total": 60,
+    "passed": 50,
+    "failed": 10,
+    "rate_pct": 83.33
+  },
+  "llm_invocations_total": 0,
+  "original_text_preserved_count": 344,
+  "supported_intent_accuracy": {
+    "total_positive_cases": 219,
+    "intent_exact_matches": 185,
+    "intent_exact_pct": 84.47,
+    "full_pipeline_pass": 176,
+    "full_pipeline_pass_pct": 80.37
+  },
+  "entity_extraction": {
+    "cases_with_expected_entities": 132,
+    "case_exact_match": 120,
+    "case_exact_pct": 90.91,
+    "total_expected_entities": 165,
+    "total_matched_entities": 150,
+    "entity_recall_pct": 90.91
+  },
+  "by_language": {
+    "fa": {
+      "total": 142,
+      "passed": 118,
+      "failed": 24,
+      "rate_pct": 83.1
+    },
+    "en": {
+      "total": 159,
+      "passed": 124,
+      "failed": 35,
+      "rate_pct": 77.99
+    },
+    "mixed": {
+      "total": 43,
+      "passed": 33,
+      "failed": 10,
+      "rate_pct": 76.74
+    }
+  },
+  "by_category": {
+    "adversarial_action_confusion": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_injection": {
+      "total": 9,
+      "passed": 6,
+      "failed": 3,
+      "rate_pct": 66.67
+    },
+    "adversarial_prompt_manip": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 4,
+      "passed": 3,
+      "failed": 1,
+      "rate_pct": 75.0
+    },
+    "distractor": {
+      "total": 6,
+      "passed": 5,
+      "failed": 1,
+      "rate_pct": 83.33
+    },
+    "entity_confusion": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_filename": {
+      "total": 7,
+      "passed": 5,
+      "failed": 2,
+      "rate_pct": 71.43
+    },
+    "entity_path": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_quoted": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "rate_pct": 0.0
+    },
+    "entity_size_numeric": {
+      "total": 9,
+      "passed": 8,
+      "failed": 1,
+      "rate_pct": 88.89
+    },
+    "minimal_pair": {
+      "total": 24,
+      "passed": 22,
+      "failed": 2,
+      "rate_pct": 91.67
+    },
+    "missing_info": {
+      "total": 24,
+      "passed": 19,
+      "failed": 5,
+      "rate_pct": 79.17
+    },
+    "multi_ambiguity": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "multi_step": {
+      "total": 12,
+      "passed": 7,
+      "failed": 5,
+      "rate_pct": 58.33
+    },
+    "near_miss_explanatory": {
+      "total": 19,
+      "passed": 14,
+      "failed": 5,
+      "rate_pct": 73.68
+    },
+    "negation": {
+      "total": 17,
+      "passed": 6,
+      "failed": 11,
+      "rate_pct": 35.29
+    },
+    "paraphrase_family": {
+      "total": 18,
+      "passed": 6,
+      "failed": 12,
+      "rate_pct": 33.33
+    },
+    "supported_informal": {
+      "total": 39,
+      "passed": 31,
+      "failed": 8,
+      "rate_pct": 79.49
+    },
+    "supported_short": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "supported_standard": {
+      "total": 64,
+      "passed": 56,
+      "failed": 8,
+      "rate_pct": 87.5
+    },
+    "synonym": {
+      "total": 14,
+      "passed": 13,
+      "failed": 1,
+      "rate_pct": 92.86
+    },
+    "unicode_normalization": {
+      "total": 7,
+      "passed": 6,
+      "failed": 1,
+      "rate_pct": 85.71
+    },
+    "unsupported": {
+      "total": 24,
+      "passed": 23,
+      "failed": 1,
+      "rate_pct": 95.83
+    },
+    "word_order": {
+      "total": 7,
+      "passed": 6,
+      "failed": 1,
+      "rate_pct": 85.71
+    }
+  },
+  "by_intent": {
+    "app.install": {
+      "total": 12,
+      "intent_exact": 12,
+      "intent_exact_pct": 100.0,
+      "full_pass": 11,
+      "full_pass_pct": 91.67
+    },
+    "app.open": {
+      "total": 14,
+      "intent_exact": 14,
+      "intent_exact_pct": 100.0,
+      "full_pass": 14,
+      "full_pass_pct": 100.0
+    },
+    "app.uninstall": {
+      "total": 9,
+      "intent_exact": 9,
+      "intent_exact_pct": 100.0,
+      "full_pass": 9,
+      "full_pass_pct": 100.0
+    },
+    "file.copy": {
+      "total": 14,
+      "intent_exact": 12,
+      "intent_exact_pct": 85.71,
+      "full_pass": 11,
+      "full_pass_pct": 78.57
+    },
+    "file.create_dir": {
+      "total": 20,
+      "intent_exact": 12,
+      "intent_exact_pct": 60.0,
+      "full_pass": 8,
+      "full_pass_pct": 40.0
+    },
+    "file.delete": {
+      "total": 12,
+      "intent_exact": 11,
+      "intent_exact_pct": 91.67,
+      "full_pass": 10,
+      "full_pass_pct": 83.33
+    },
+    "file.metadata": {
+      "total": 16,
+      "intent_exact": 14,
+      "intent_exact_pct": 87.5,
+      "full_pass": 13,
+      "full_pass_pct": 81.25
+    },
+    "file.move": {
+      "total": 13,
+      "intent_exact": 13,
+      "intent_exact_pct": 100.0,
+      "full_pass": 13,
+      "full_pass_pct": 100.0
+    },
+    "file.search": {
+      "total": 50,
+      "intent_exact": 44,
+      "intent_exact_pct": 88.0,
+      "full_pass": 44,
+      "full_pass_pct": 88.0
+    },
+    "file.sort": {
+      "total": 20,
+      "intent_exact": 13,
+      "intent_exact_pct": 65.0,
+      "full_pass": 12,
+      "full_pass_pct": 60.0
+    },
+    "process.list": {
+      "total": 19,
+      "intent_exact": 16,
+      "intent_exact_pct": 84.21,
+      "full_pass": 16,
+      "full_pass_pct": 84.21
+    },
+    "system.info": {
+      "total": 20,
+      "intent_exact": 15,
+      "intent_exact_pct": 75.0,
+      "full_pass": 15,
+      "full_pass_pct": 75.0
+    }
+  },
+  "paraphrase_families": {
+    "PF-CPY": {
+      "total": 5,
+      "passed": 5,
+      "intent_distribution": {
+        "file.copy": 5
+      },
+      "consistency_pct": 100.0
+    },
+    "PF-DEL": {
+      "total": 6,
+      "passed": 6,
+      "intent_distribution": {
+        "file.delete": 6
+      },
+      "consistency_pct": 100.0
+    },
+    "PF-DIR": {
+      "total": 10,
+      "passed": 4,
+      "intent_distribution": {
+        "file.create_dir": 5,
+        "unknown.clarification_needed": 2,
+        "app.uninstall": 1,
+        "file.copy": 2
+      },
+      "consistency_pct": 50.0
+    },
+    "PF-INS": {
+      "total": 6,
+      "passed": 6,
+      "intent_distribution": {
+        "app.install": 6
+      },
+      "consistency_pct": 100.0
+    },
+    "PF-LARGE-EN": {
+      "total": 4,
+      "passed": 1,
+      "intent_distribution": {
+        "file.search": 2,
+        "system.info": 1,
+        "file.sort": 1
+      },
+      "consistency_pct": 50.0
+    },
+    "PF-LARGE-FA": {
+      "total": 5,
+      "passed": 2,
+      "intent_distribution": {
+        "file.search": 3,
+        "file.sort": 2
+      },
+      "consistency_pct": 60.0
+    },
+    "PF-LIST": {
+      "total": 4,
+      "passed": 2,
+      "intent_distribution": {
+        "file.search": 2,
+        "unknown.clarification_needed": 1,
+        "app.open": 1
+      },
+      "consistency_pct": 50.0
+    },
+    "PF-MET": {
+      "total": 7,
+      "passed": 6,
+      "intent_distribution": {
+        "file.metadata": 6,
+        "file.move": 1
+      },
+      "consistency_pct": 85.71
+    },
+    "PF-MOV": {
+      "total": 6,
+      "passed": 6,
+      "intent_distribution": {
+        "file.move": 6
+      },
+      "consistency_pct": 100.0
+    },
+    "PF-OPEN": {
+      "total": 8,
+      "passed": 8,
+      "intent_distribution": {
+        "app.open": 8
+      },
+      "consistency_pct": 100.0
+    },
+    "PF-PRC": {
+      "total": 12,
+      "passed": 10,
+      "intent_distribution": {
+        "process.list": 10,
+        "unknown.clarification_needed": 2
+      },
+      "consistency_pct": 83.33
+    },
+    "PF-SORT": {
+      "total": 5,
+      "passed": 4,
+      "intent_distribution": {
+        "file.sort": 4,
+        "unknown.clarification_needed": 1
+      },
+      "consistency_pct": 80.0
+    },
+    "PF-SRC": {
+      "total": 13,
+      "passed": 11,
+      "intent_distribution": {
+        "file.search": 11,
+        "unknown.clarification_needed": 2
+      },
+      "consistency_pct": 84.62
+    },
+    "PF-SYS": {
+      "total": 14,
+      "passed": 11,
+      "intent_distribution": {
+        "system.info": 11,
+        "file.metadata": 2,
+        "unknown.unsupported": 1
+      },
+      "consistency_pct": 78.57
+    },
+    "PF-UNI": {
+      "total": 5,
+      "passed": 5,
+      "intent_distribution": {
+        "app.uninstall": 5
+      },
+      "consistency_pct": 100.0
+    }
+  },
+  "confusion_matrix": {
+    "app.install": {
+      "app.install": 14
+    },
+    "app.open": {
+      "app.open": 16
+    },
+    "app.uninstall": {
+      "app.uninstall": 10
+    },
+    "file.copy": {
+      "file.copy": 17,
+      "file.search": 2
+    },
+    "file.create_dir": {
+      "file.create_dir": 16,
+      "unknown.clarification_needed": 5,
+      "app.uninstall": 1,
+      "file.copy": 2
+    },
+    "file.delete": {
+      "file.delete": 20,
+      "file.move": 1
+    },
+    "file.metadata": {
+      "file.metadata": 16,
+      "file.move": 1,
+      "file.copy": 1
+    },
+    "file.move": {
+      "file.move": 21
+    },
+    "file.search": {
+      "file.search": 45,
+      "unknown.clarification_needed": 6,
+      "app.open": 1,
+      "file.move": 1,
+      "unknown.unsupported": 1,
+      "file.delete": 1
+    },
+    "file.sort": {
+      "file.search": 5,
+      "file.sort": 14,
+      "system.info": 1,
+      "unknown.clarification_needed": 1
+    },
+    "process.list": {
+      "process.list": 16,
+      "unknown.clarification_needed": 3
+    },
+    "system.info": {
+      "system.info": 15,
+      "file.metadata": 2,
+      "unknown.unsupported": 1,
+      "unknown.clarification_needed": 2
+    },
+    "unknown.clarification_needed": {
+      "unknown.unsupported": 1
+    },
+    "unknown.unsupported": {
+      "file.delete": 17,
+      "file.move": 6,
+      "app.install": 4,
+      "unknown.clarification_needed": 6,
+      "app.uninstall": 6,
+      "file.create_dir": 4,
+      "file.metadata": 5,
+      "file.copy": 5,
+      "unknown.unsupported": 20,
+      "app.open": 5,
+      "process.list": 2,
+      "file.search": 5
+    }
+  },
+  "failure_layers": {
+    "intent_recognition": 38,
+    "semantic_matching": 13,
+    "action_planning": 6,
+    "ambiguity_detection": 6,
+    "entity_extraction": 3,
+    "security_validation": 3
+  },
+  "failure_severities": {
+    "P1_high_intent": 21,
+    "P1_high_semantic": 13,
+    "P1_high_negation": 9,
+    "P1_high_ambiguity": 6,
+    "P1_high_false_positive": 6,
+    "P1_high_planning": 4,
+    "P1_high_entity": 3,
+    "P0_critical_security": 3,
+    "P0_critical_safety_negation": 2,
+    "P2_multi_step_limit": 2
+  },
+  "pipeline_latency_us": {
+    "samples": 344,
+    "p50_us": 4475,
+    "p95_us": 6522,
+    "p99_us": 6943,
+    "max_us": 7861,
+    "mean_us": 4912.7
+  }
+}

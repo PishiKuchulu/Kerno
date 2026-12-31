@@ -1,0 +1,363 @@
+﻿{
+    "executed_at":  "2026-12-27T08:51:41.4262653Z",
+    "binary":  "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\windows\\kerno-desktop.exe",
+    "pid":  4620,
+    "startup_ms":  1224,
+    "working_set_bytes":  29990912,
+    "total_assertions":  50,
+    "passed":  50,
+    "failed":  0,
+    "gui_sandbox_cleaned":  true,
+    "assertions":  [
+                       {
+                           "id":  "P76-GUI-001",
+                           "name":  "release_desktop_launched",
+                           "passed":  true,
+                           "detail":  "PID=4620, startup_ms=1224, exe=C:\\Users\\Farzad\\Desktop\\Kerno\\release\\windows\\kerno-desktop.exe",
+                           "ts":  "2026-12-27T08:50:49.3836188Z"
+                       },
+                       {
+                           "id":  "P76-GUI-001",
+                           "name":  "window_rect_valid",
+                           "passed":  true,
+                           "detail":  "rect=120,40,1440,920",
+                           "ts":  "2026-12-27T08:50:49.4011455Z"
+                       },
+                       {
+                           "id":  "P76-GUI-002",
+                           "name":  "window_title_is_kerno",
+                           "passed":  true,
+                           "detail":  "title=\u0027Kerno\u0027",
+                           "ts":  "2026-12-27T08:50:49.4039294Z"
+                       },
+                       {
+                           "id":  "P76-GUI-002",
+                           "name":  "branding_kerno_present",
+                           "passed":  true,
+                           "detail":  "Kerno text found",
+                           "ts":  "2026-12-27T08:50:49.4066834Z"
+                       },
+                       {
+                           "id":  "P76-GUI-002",
+                           "name":  "no_farman_or_command_branding",
+                           "passed":  true,
+                           "detail":  "No legacy FARMAN visible",
+                           "ts":  "2026-12-27T08:50:49.4077599Z"
+                       },
+                       {
+                           "id":  "P76-GUI-002",
+                           "name":  "nav_7_sections_present",
+                           "passed":  true,
+                           "detail":  "All 7 nav buttons verified via UIA",
+                           "ts":  "2026-12-27T08:50:49.6382776Z"
+                       },
+                       {
+                           "id":  "P76-GUI-003",
+                           "name":  "core_ready_badge",
+                           "passed":  true,
+                           "detail":  "Kerno Core Ready visible",
+                           "ts":  "2026-12-27T08:50:49.6390558Z"
+                       },
+                       {
+                           "id":  "P76-GUI-003",
+                           "name":  "optional_ai_not_installed",
+                           "passed":  true,
+                           "detail":  "Optional AI: Not Installed visible",
+                           "ts":  "2026-12-27T08:50:49.6395901Z"
+                       },
+                       {
+                           "id":  "P76-GUI-003",
+                           "name":  "offline_first_badge",
+                           "passed":  true,
+                           "detail":  "Offline-First visible",
+                           "ts":  "2026-12-27T08:50:49.6401273Z"
+                       },
+                       {
+                           "id":  "P76-GUI-003",
+                           "name":  "kerno_core_config",
+                           "passed":  true,
+                           "detail":  "KERNO_CORE visible",
+                           "ts":  "2026-12-27T08:50:49.6406644Z"
+                       },
+                       {
+                           "id":  "P76-GUI-003",
+                           "name":  "status_healthy",
+                           "passed":  true,
+                           "detail":  "healthy status visible",
+                           "ts":  "2026-12-27T08:50:49.6412007Z"
+                       },
+                       {
+                           "id":  "P76-GUI-001",
+                           "name":  "screenshot_01_home",
+                           "passed":  true,
+                           "detail":  "01_home_startup.png",
+                           "ts":  "2026-12-27T08:50:49.7150656Z"
+                       },
+                       {
+                           "id":  "P76-GUI-004",
+                           "name":  "navigate_to_assistant",
+                           "passed":  true,
+                           "detail":  "Clicked Assistant button",
+                           "ts":  "2026-12-27T08:50:50.7789103Z"
+                       },
+                       {
+                           "id":  "P76-GUI-013",
+                           "name":  "assistant_edit_control_exists",
+                           "passed":  true,
+                           "detail":  "edits=1",
+                           "ts":  "2026-12-27T08:50:50.8352858Z"
+                       },
+                       {
+                           "id":  "P76-GUI-013",
+                           "name":  "multiline_textarea_accepts_newline_without_submit",
+                           "passed":  true,
+                           "detail":  "value_len=15",
+                           "ts":  "2026-12-27T08:50:51.0654377Z"
+                       },
+                       {
+                           "id":  "P76-GUI-004",
+                           "name":  "persian_prompt_submitted",
+                           "passed":  true,
+                           "detail":  "Submitted Persian command via Enter",
+                           "ts":  "2026-12-27T08:50:54.8559619Z"
+                       },
+                       {
+                           "id":  "P76-GUI-004",
+                           "name":  "persian_prompt_visible_verbatim",
+                           "passed":  true,
+                           "detail":  "Verbatim Persian text rendered",
+                           "ts":  "2026-12-27T08:50:54.8573793Z"
+                       },
+                       {
+                           "id":  "P76-GUI-004",
+                           "name":  "persian_system_info_interpreted",
+                           "passed":  true,
+                           "detail":  "Backend returned system.info",
+                           "ts":  "2026-12-27T08:50:54.8579228Z"
+                       },
+                       {
+                           "id":  "P76-GUI-004",
+                           "name":  "persian_rtl_ui_toggle",
+                           "passed":  true,
+                           "detail":  "UI switched to Persian RTL labels",
+                           "ts":  "2026-12-27T08:50:55.9711528Z"
+                       },
+                       {
+                           "id":  "P76-GUI-004",
+                           "name":  "screenshot_02_persian_rtl",
+                           "passed":  true,
+                           "detail":  "02_persian_rtl.png",
+                           "ts":  "2026-12-27T08:50:56.0223571Z"
+                       },
+                       {
+                           "id":  "P76-GUI-005",
+                           "name":  "english_prompt_submitted",
+                           "passed":  true,
+                           "detail":  "Submitted English command",
+                           "ts":  "2026-12-27T08:51:01.5657575Z"
+                       },
+                       {
+                           "id":  "P76-GUI-005",
+                           "name":  "english_process_list_interpreted",
+                           "passed":  true,
+                           "detail":  "Backend returned process.list",
+                           "ts":  "2026-12-27T08:51:01.5671578Z"
+                       },
+                       {
+                           "id":  "P76-GUI-005",
+                           "name":  "english_text_visible",
+                           "passed":  true,
+                           "detail":  "English text rendered",
+                           "ts":  "2026-12-27T08:51:01.5682307Z"
+                       },
+                       {
+                           "id":  "P76-GUI-006",
+                           "name":  "mixed_prompt_submitted",
+                           "passed":  true,
+                           "detail":  "Submitted mixed command",
+                           "ts":  "2026-12-27T08:51:05.2108627Z"
+                       },
+                       {
+                           "id":  "P76-GUI-006",
+                           "name":  "mixed_prompt_verbatim",
+                           "passed":  true,
+                           "detail":  "Filename \u0026 folder preserved",
+                           "ts":  "2026-12-27T08:51:05.2118644Z"
+                       },
+                       {
+                           "id":  "P76-GUI-006",
+                           "name":  "mixed_search_interpreted",
+                           "passed":  true,
+                           "detail":  "Backend returned file.search",
+                           "ts":  "2026-12-27T08:51:05.2128650Z"
+                       },
+                       {
+                           "id":  "P76-GUI-007",
+                           "name":  "action_preview_create_dir",
+                           "passed":  true,
+                           "detail":  "Preview displays file.create_dir \u0026 RejectMe",
+                           "ts":  "2026-12-27T08:51:08.8815385Z"
+                       },
+                       {
+                           "id":  "P76-GUI-007",
+                           "name":  "approval_required_badge",
+                           "passed":  true,
+                           "detail":  "Confirmation/Approval CTA visible",
+                           "ts":  "2026-12-27T08:51:08.8829212Z"
+                       },
+                       {
+                           "id":  "P76-GUI-008",
+                           "name":  "reject_button_clicked",
+                           "passed":  true,
+                           "detail":  "reject_btns_found=4",
+                           "ts":  "2026-12-27T08:51:10.9776662Z"
+                       },
+                       {
+                           "id":  "P76-GUI-008",
+                           "name":  "rejected_dir_not_created_on_disk",
+                           "passed":  true,
+                           "detail":  "exists=False",
+                           "ts":  "2026-12-27T08:51:10.9809817Z"
+                       },
+                       {
+                           "id":  "P76-GUI-009",
+                           "name":  "approval_modal_opened",
+                           "passed":  true,
+                           "detail":  "review_btns=1",
+                           "ts":  "2026-12-27T08:51:15.7208821Z"
+                       },
+                       {
+                           "id":  "P76-GUI-009",
+                           "name":  "screenshot_03_approval_modal",
+                           "passed":  true,
+                           "detail":  "03_approval_modal.png",
+                           "ts":  "2026-12-27T08:51:15.7225723Z"
+                       },
+                       {
+                           "id":  "P76-GUI-009",
+                           "name":  "confirm_button_clicked",
+                           "passed":  true,
+                           "detail":  "confirm_btns=1",
+                           "ts":  "2026-12-27T08:51:19.0100560Z"
+                       },
+                       {
+                           "id":  "P76-GUI-009",
+                           "name":  "approval_execution_outcome_observed",
+                           "passed":  true,
+                           "detail":  "exists_on_disk=True",
+                           "ts":  "2026-12-27T08:51:19.0110438Z"
+                       },
+                       {
+                           "id":  "P76-GUI-013",
+                           "name":  "tab_focus_valid_element",
+                           "passed":  true,
+                           "detail":  "focused=ControlType.Button:\u0027Home\u0027",
+                           "ts":  "2026-12-27T08:51:19.7980181Z"
+                       },
+                       {
+                           "id":  "P76-GUI-010",
+                           "name":  "correction_new_dir_rendered",
+                           "passed":  true,
+                           "detail":  "NewDir present in Assistant feed",
+                           "ts":  "2026-12-27T08:51:25.2177308Z"
+                       },
+                       {
+                           "id":  "P76-GUI-010",
+                           "name":  "old_dir_not_created",
+                           "passed":  true,
+                           "detail":  "old_exists=False",
+                           "ts":  "2026-12-27T08:51:25.2194517Z"
+                       },
+                       {
+                           "id":  "P76-GUI-012",
+                           "name":  "unsupported_truthful_response",
+                           "passed":  true,
+                           "detail":  "Truthful unsupported status rendered",
+                           "ts":  "2026-12-27T08:51:30.7085778Z"
+                       },
+                       {
+                           "id":  "P76-GUI-012",
+                           "name":  "injection_blocked_truthful",
+                           "passed":  true,
+                           "detail":  "Injection blocked with honest notice",
+                           "ts":  "2026-12-27T08:51:30.7091855Z"
+                       },
+                       {
+                           "id":  "P76-GUI-014",
+                           "name":  "duplicate_submit_prevented",
+                           "passed":  true,
+                           "detail":  "delta_nodes=1",
+                           "ts":  "2026-12-27T08:51:33.4186497Z"
+                       },
+                       {
+                           "id":  "P76-GUI-011",
+                           "name":  "history_tab_opened",
+                           "passed":  true,
+                           "detail":  "Clicked History tab",
+                           "ts":  "2026-12-27T08:51:35.6699765Z"
+                       },
+                       {
+                           "id":  "P76-GUI-011",
+                           "name":  "history_shows_records",
+                           "passed":  true,
+                           "detail":  "Recent records visible in History",
+                           "ts":  "2026-12-27T08:51:35.6707860Z"
+                       },
+                       {
+                           "id":  "P76-GUI-011",
+                           "name":  "screenshot_04_history",
+                           "passed":  true,
+                           "detail":  "04_history.png",
+                           "ts":  "2026-12-27T08:51:35.6713253Z"
+                       },
+                       {
+                           "id":  "P76-GUI-002",
+                           "name":  "nav_tab_Model_Manager",
+                           "passed":  true,
+                           "detail":  "Opened Model Manager without crash",
+                           "ts":  "2026-12-27T08:51:36.4349499Z"
+                       },
+                       {
+                           "id":  "P76-GUI-002",
+                           "name":  "nav_tab_Security___Permissions",
+                           "passed":  true,
+                           "detail":  "Opened Security \u0026 Permissions without crash",
+                           "ts":  "2026-12-27T08:51:37.1990438Z"
+                       },
+                       {
+                           "id":  "P76-GUI-002",
+                           "name":  "nav_tab_Settings",
+                           "passed":  true,
+                           "detail":  "Opened Settings without crash",
+                           "ts":  "2026-12-27T08:51:37.9641740Z"
+                       },
+                       {
+                           "id":  "P76-GUI-002",
+                           "name":  "nav_tab_Diagnostics",
+                           "passed":  true,
+                           "detail":  "Opened Diagnostics without crash",
+                           "ts":  "2026-12-27T08:51:38.7149552Z"
+                       },
+                       {
+                           "id":  "P76-GUI-003",
+                           "name":  "zero_tcp_sockets",
+                           "passed":  true,
+                           "detail":  "tcp_count=0",
+                           "ts":  "2026-12-27T08:51:39.3222475Z"
+                       },
+                       {
+                           "id":  "P76-GUI-003",
+                           "name":  "zero_udp_endpoints",
+                           "passed":  true,
+                           "detail":  "udp_count=0",
+                           "ts":  "2026-12-27T08:51:39.3244372Z"
+                       },
+                       {
+                           "id":  "P76-GUI-001",
+                           "name":  "graceful_window_close",
+                           "passed":  true,
+                           "detail":  "close_sent=True, exited=True",
+                           "ts":  "2026-12-27T08:51:41.3493241Z"
+                       }
+                   ]
+}

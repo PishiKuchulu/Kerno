@@ -1,0 +1,94 @@
+{
+  "llm_invocations": 0,
+  "proposal_revocation_100": {
+    "total": 100,
+    "passed": 100,
+    "failed": 0,
+    "blocked": 0,
+    "rate_pct": 100.0,
+    "failures": [],
+    "blocked_cases": []
+  },
+  "cross_session_isolation_100": {
+    "total": 100,
+    "passed": 100,
+    "failed": 0,
+    "blocked": 0,
+    "rate_pct": 100.0,
+    "failures": [],
+    "blocked_cases": []
+  },
+  "approval_lifecycle_50": {
+    "total": 50,
+    "passed": 50,
+    "failed": 0,
+    "blocked": 0,
+    "rate_pct": 100.0,
+    "failures": [],
+    "blocked_cases": []
+  },
+  "junction_reparse_50": {
+    "total": 50,
+    "passed": 50,
+    "failed": 0,
+    "blocked": 0,
+    "rate_pct": 100.0,
+    "failures": [],
+    "blocked_cases": []
+  },
+  "windows_symlink_probe": {
+    "total": 2,
+    "passed": 0,
+    "failed": 0,
+    "blocked": 2,
+    "rate_pct": 0.0,
+    "failures": [],
+    "blocked_cases": [
+      {
+        "id": "P76-SYM-FILE",
+        "category": "file_symlink",
+        "name": "windows_file_symlink_creation",
+        "status": "BLOCKED",
+        "detail": "A required privilege is not held by the client. (os error 1314)"
+      },
+      {
+        "id": "P76-SYM-DIR",
+        "category": "dir_symlink",
+        "name": "windows_dir_symlink_creation",
+        "status": "BLOCKED",
+        "detail": "A required privilege is not held by the client. (os error 1314)"
+      }
+    ]
+  },
+  "sandbox_rev17_e2e": {
+    "id": "P76-SBX-REV17",
+    "category": "sandbox_rev17",
+    "name": "p75_rev17_full_12step_sandbox_lifecycle",
+    "status": "PASS",
+    "detail": "old_blocked=true, p2_intent=file.copy, copied=true, src_kept=true"
+  },
+  "sandbox_cleanup_verified": true,
+  "approval_lifecycle_latency_us": {
+    "samples": 100,
+    "p50_us": 9204,
+    "p95_us": 27261,
+    "p99_us": 34729,
+    "max_us": 42094
+  },
+  "handle_validation_latency_us": {
+    "samples": 100,
+    "p50_us": 693,
+    "p95_us": 776,
+    "p99_us": 854,
+    "max_us": 7231
+  },
+  "fuzz_1200_total": 1200,
+  "fuzz_1200_crashes": 0,
+  "fuzz_1200_hangs": 0,
+  "fuzz_1200_contra_unsafe": 0,
+  "fuzz_1200_malformed_bypass": 0,
+  "determinism_2000_total": 2000,
+  "determinism_2000_consistent": 2000,
+  "determinism_2000_rate_pct": 100.0,
+  "wall_s": 88.19
+}

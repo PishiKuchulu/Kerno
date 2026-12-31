@@ -1,0 +1,41 @@
+﻿{
+    "executable":  "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoR1Extracted\\Kerno-0.1.0-KERNO_CORE-Windows-x64-R1\\windows\\kerno-desktop.exe",
+    "proxy_or_os_network_modified":  false,
+    "first_run_pid":  3564,
+    "window_found":  true,
+    "window_title":  "Kerno",
+    "webview2_rendered":  true,
+    "core_ready_visible":  true,
+    "optional_ai_not_installed_visible":  true,
+    "persian_switch_ok":  true,
+    "english_restore_ok":  true,
+    "first_run_clean_close_ok":  true,
+    "first_run_root_remote_conns":  [
+
+                                    ],
+    "first_run_child_remote_conns":  [
+
+                                     ],
+    "first_run_new_dns":  [
+                              "config.edge.skype.com"
+                          ],
+    "profile_db_exists":  true,
+    "profile_db_integrity":  "ok",
+    "webview2_profile_populated":  true,
+    "relaunch_pid":  5064,
+    "relaunch_ok":  true,
+    "relaunch_clean_close_ok":  true,
+    "relaunch_root_remote_conns":  [
+
+                                   ],
+    "relaunch_child_remote_conns":  [
+
+                                    ],
+    "relaunch_new_dns":  [
+
+                         ],
+    "dev_profile_before":  "49152:639338170571702218",
+    "dev_profile_after":  "49152:639338170571702218",
+    "dev_profile_untouched":  true,
+    "temp_dirs_cleaned":  true
+}

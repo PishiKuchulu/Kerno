@@ -1,0 +1,19 @@
+[package]
+name = "command-platform"
+description = "Cross-platform operating-system capability adapters isolating Windows, Linux, and macOS execution for FARMAN."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+command-core.workspace = true
+dirs.workspace = true
+sysinfo.workspace = true
+trash.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

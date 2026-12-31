@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Least-privilege Tauri 2 capability manifest for Kerno Desktop. Grants core window APIs and read-only file picker dialog for local GGUF/runtime selection only — NO shell, NO unrestricted filesystem, NO HTTP.","local":true,"windows":["main"],"permissions":["core:default","dialog:allow-open"]}}

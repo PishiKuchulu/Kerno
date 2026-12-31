@@ -1,0 +1,130 @@
+{
+  "timestamp": "2026-12-29T11:33:29Z",
+  "original_zip_verified": true,
+  "original_dist_files": {
+    "Kerno-0.1.0-KERNO_CORE-Windows-x64.zip": {
+      "size_bytes": 7695026,
+      "sha256": "2b4d2cb3a15ef25ea1b82818e0875fc68842b2a941db6ac7d7adea6f81d52035"
+    },
+    "PACKAGE_BUILD_PROVENANCE.md": {
+      "size_bytes": 2237,
+      "sha256": "0873f3393f20efbc24cf0a3cb20acb3d3ecac871c96f633406692fe56c011fdf"
+    },
+    "PACKAGE_CONTENTS.md": {
+      "size_bytes": 2359,
+      "sha256": "1f7311b3978a408506d623bc3c5741f6a3945caa04c5e593523ef2063f4b033d"
+    },
+    "PACKAGE_MANIFEST.json": {
+      "size_bytes": 6567,
+      "sha256": "60ffb96ece589ce7784861a4389e2bf78eb0184ccc04b56710851583a2309cba"
+    },
+    "PACKAGE_SHA256SUMS.txt": {
+      "size_bytes": 105,
+      "sha256": "19d9a1e06aa833a2baeb3fa246637893ff3054ea60b2b41321e0f476655b8b2a"
+    }
+  },
+  "release_dir_files": {
+    "README.md": {
+      "size_bytes": 3819,
+      "sha256": "d9245cebd2c975b6328a6a3d072331e31b01c1a8d87252dbd41034ffa2189adb"
+    },
+    "RELEASE_MANIFEST.json": {
+      "size_bytes": 3612,
+      "sha256": "efdb630577e9253dc71437686a5d04ef466fac4b0ff719d09610037163227423"
+    },
+    "RELEASE_NOTES.md": {
+      "size_bytes": 4403,
+      "sha256": "9048c4be620881be7a033c982bd4f83257891024aa0aa71524abe9ba311628b3"
+    },
+    "SHA256SUMS.txt": {
+      "size_bytes": 286,
+      "sha256": "c4701609a02673e336774892d522fde6821985a883109261e70247c08881aaca"
+    },
+    "cli/windows-x86_64/kerno.exe": {
+      "size_bytes": 6412288,
+      "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66"
+    },
+    "LICENSES/THIRD_PARTY_LICENSES.md": {
+      "size_bytes": 37620,
+      "sha256": "bea6aa9583c7d2e374d77ce6356bc2fc54507fb750e5a75b3606e02c6d6f4fc3"
+    },
+    "model-installation/MODEL_SETUP_GUIDE.md": {
+      "size_bytes": 4759,
+      "sha256": "e97c5cdebcf85e708bdcfeddb939340a13a799dfc816b82d702f2faaed54ea9d"
+    },
+    "SBOM/kerno-0.1.0-sbom.cdx.json": {
+      "size_bytes": 163930,
+      "sha256": "d13006becd92b751caacd6affb1ac3be84939191d091b267321bd860d60a366f"
+    },
+    "windows/WebView2Loader.dll": {
+      "size_bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5"
+    },
+    "windows/kerno-desktop.exe": {
+      "size_bytes": 10220032,
+      "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64"
+    }
+  },
+  "phase_7_10_evidence_files": {
+    "CLEAN_PROFILE_AND_DATA_ISOLATION.md": {
+      "size_bytes": 2389,
+      "sha256": "c0b35c871ba51cd4e423b25c9a1a804708292139d50bcba12c5aee91c5da6df5"
+    },
+    "CLI_FIRST_RUN_REPORT.md": {
+      "size_bytes": 2774,
+      "sha256": "358ff79d55dbd8a41b2935ab6cf83363fed62b2fed829a23287f425c6fd5b607"
+    },
+    "DESKTOP_FIRST_RUN_REPORT.md": {
+      "size_bytes": 2552,
+      "sha256": "56157caf9354a34ab76a04f2364e3223f85359628abf4d786d96eb7340326b28"
+    },
+    "EXTRACTED_PACKAGE_VERIFICATION.md": {
+      "size_bytes": 1152,
+      "sha256": "5651c34be0969ad2014e6d7344e09aca64d2a65d02e7d7557602076648dd0525"
+    },
+    "FINAL_PORTABLE_RELEASE_DECISION.md": {
+      "size_bytes": 5292,
+      "sha256": "2cab416a903ba1506857861f9d179a11073871bdd6fa2d5f7bdca74890ceebc9"
+    },
+    "OFFLINE_BEHAVIOR_DISCLOSURE.md": {
+      "size_bytes": 2215,
+      "sha256": "9889c922f7649b9fefeaba8679604d8d0b7511c1b4b443fa70de3b122b90cf15"
+    },
+    "PACKAGE_BUILD_PROVENANCE.md": {
+      "size_bytes": 2237,
+      "sha256": "0873f3393f20efbc24cf0a3cb20acb3d3ecac871c96f633406692fe56c011fdf"
+    },
+    "PACKAGE_CONTENTS.md": {
+      "size_bytes": 2359,
+      "sha256": "1f7311b3978a408506d623bc3c5741f6a3945caa04c5e593523ef2063f4b033d"
+    },
+    "PACKAGE_INTEGRITY_REPORT.md": {
+      "size_bytes": 2034,
+      "sha256": "8bb86e94563a4ebe720f91971635ab8fe78fcc280ec46e08140be9d482bd51a7"
+    },
+    "PHASE_7_10_SUMMARY.md": {
+      "size_bytes": 3624,
+      "sha256": "59405b9d0bcc1673bf1384d64d3577cf993131b2426e49481b57cececcc424ce"
+    },
+    "REGRESSION_TEST_REPORT.md": {
+      "size_bytes": 2526,
+      "sha256": "01b0a15f64d55a8cde9ba9d184cbc7cab49e57d9741c948fca771448be8ea8fe"
+    },
+    "RELEASE_DOCUMENTATION.md": {
+      "size_bytes": 9650,
+      "sha256": "1fd16aa4e3b15216a5067753c0ccce863360af8b49fd0323f19d78c4296f1982"
+    },
+    "RAW_LOGS/p710_desktop_first_run.json": {
+      "size_bytes": 1986,
+      "sha256": "f658695a3ebf62d3062b90feb980b760e9330d5c998f43eba5dd8dc7d9e404e0"
+    },
+    "RAW_LOGS/p710_extract_and_cli.json": {
+      "size_bytes": 10590,
+      "sha256": "70ae152536c8568077f7b9b2d0e22f9b44b999b87c697c9818675392e0795cb0"
+    },
+    "RAW_LOGS/p710_package_build.json": {
+      "size_bytes": 6567,
+      "sha256": "60ffb96ece589ce7784861a4389e2bf78eb0184ccc04b56710851583a2309cba"
+    }
+  }
+}

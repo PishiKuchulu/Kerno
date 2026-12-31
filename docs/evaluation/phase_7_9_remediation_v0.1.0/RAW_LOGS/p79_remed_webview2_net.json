@@ -1,0 +1,225 @@
+﻿{
+    "timestamp":  "2026-12-28T11:53:01.3279850Z",
+    "sessions":  [
+                     {
+                         "session":  "Profile1_FirstRun",
+                         "root_pid":  9844,
+                         "ui_ready_ms":  495,
+                         "clean_close":  true,
+                         "duration_sec":  18,
+                         "remote_connections":  [
+                                                    {
+                                                        "pid":  2648,
+                                                        "process_name":  "msedgewebview2.exe",
+                                                        "is_kerno_root_pid":  false,
+                                                        "remote_address":  "150.171.22.17",
+                                                        "remote_port":  443,
+                                                        "state":  "Established",
+                                                        "observed_at_ms":  495,
+                                                        "phase":  "post_ui_ready",
+                                                        "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Te"
+                                                    }
+                                                ],
+                         "kerno_root_remote_connections":  0,
+                         "webview2_child_remote_connections":  1,
+                         "new_dns_entries":  [
+                                                 "config.edge.skype.com"
+                                             ],
+                         "child_processes":  [
+                                                 {
+                                                     "pid":  7928,
+                                                     "parent_pid":  9844,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  495,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --embedded-browser-webview=1 --webview-exe-name=kerno-desktop.exe --webview-exe-version=0.1.0 --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\Ke"
+                                                 },
+                                                 {
+                                                     "pid":  11124,
+                                                     "parent_pid":  7928,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  495,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=crashpad-handler --user-data-dir=C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile1\\WebView2Data\\EBWebView /prefetch:4 --monitor"
+                                                 },
+                                                 {
+                                                     "pid":  2648,
+                                                     "parent_pid":  7928,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  495,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-data-dir=\"C:\\Users\\Far"
+                                                 },
+                                                 {
+                                                     "pid":  6308,
+                                                     "parent_pid":  7928,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  495,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=gpu-process --gpu-recent-crash-count=0 --noerrdialogs --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile1\\WebVie"
+                                                 },
+                                                 {
+                                                     "pid":  8572,
+                                                     "parent_pid":  7928,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  495,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --noerrdialogs --user-data-dir=\"C:\\Users\\"
+                                                 },
+                                                 {
+                                                     "pid":  6752,
+                                                     "parent_pid":  7928,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  495,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile1\\WebView2Data\\EBWebView\" --webview-ex"
+                                                 },
+                                                 {
+                                                     "pid":  10624,
+                                                     "parent_pid":  9844,
+                                                     "name":  "winget.exe",
+                                                     "first_seen_ms":  495,
+                                                     "cmdline_prefix":  "\"C:\\Users\\Farzad\\AppData\\Local\\Microsoft\\WindowsApps\\winget.exe\" --version"
+                                                 },
+                                                 {
+                                                     "pid":  4224,
+                                                     "parent_pid":  10624,
+                                                     "name":  "conhost.exe",
+                                                     "first_seen_ms":  495,
+                                                     "cmdline_prefix":  "\\??\\C:\\Windows\\system32\\conhost.exe 0x4"
+                                                 }
+                                             ]
+                     },
+                     {
+                         "session":  "Profile1_SecondRun_Relaunch",
+                         "root_pid":  11564,
+                         "ui_ready_ms":  1414,
+                         "clean_close":  true,
+                         "duration_sec":  14,
+                         "remote_connections":  [
+
+                                                ],
+                         "kerno_root_remote_connections":  0,
+                         "webview2_child_remote_connections":  0,
+                         "new_dns_entries":  [
+
+                                             ],
+                         "child_processes":  [
+                                                 {
+                                                     "pid":  11572,
+                                                     "parent_pid":  11564,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  1414,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --embedded-browser-webview=1 --webview-exe-name=kerno-desktop.exe --webview-exe-version=0.1.0 --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\Ke"
+                                                 },
+                                                 {
+                                                     "pid":  11480,
+                                                     "parent_pid":  11572,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  1414,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=crashpad-handler --user-data-dir=C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile1\\WebView2Data\\EBWebView /prefetch:4 --monitor"
+                                                 },
+                                                 {
+                                                     "pid":  11692,
+                                                     "parent_pid":  11572,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  1414,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=gpu-process --gpu-recent-crash-count=0 --noerrdialogs --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile1\\WebVie"
+                                                 },
+                                                 {
+                                                     "pid":  11684,
+                                                     "parent_pid":  11572,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  1414,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-data-dir=\"C:\\Users\\Far"
+                                                 },
+                                                 {
+                                                     "pid":  11772,
+                                                     "parent_pid":  11572,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  1414,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --noerrdialogs --user-data-dir=\"C:\\Users\\"
+                                                 },
+                                                 {
+                                                     "pid":  11736,
+                                                     "parent_pid":  11572,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  1414,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile1\\WebView2Data\\EBWebView\" --webview-ex"
+                                                 },
+                                                 {
+                                                     "pid":  996,
+                                                     "parent_pid":  11564,
+                                                     "name":  "winget.exe",
+                                                     "first_seen_ms":  1414,
+                                                     "cmdline_prefix":  "\"C:\\Users\\Farzad\\AppData\\Local\\Microsoft\\WindowsApps\\winget.exe\" --version"
+                                                 },
+                                                 {
+                                                     "pid":  9084,
+                                                     "parent_pid":  996,
+                                                     "name":  "conhost.exe",
+                                                     "first_seen_ms":  1414,
+                                                     "cmdline_prefix":  "\\??\\C:\\Windows\\system32\\conhost.exe 0x4"
+                                                 }
+                                             ]
+                     },
+                     {
+                         "session":  "Profile2_FirstRun",
+                         "root_pid":  8864,
+                         "ui_ready_ms":  3884,
+                         "clean_close":  true,
+                         "duration_sec":  18,
+                         "remote_connections":  [
+
+                                                ],
+                         "kerno_root_remote_connections":  0,
+                         "webview2_child_remote_connections":  0,
+                         "new_dns_entries":  [
+                                                 "c.pki.goog",
+                                                 "clientservices.googleapis.com",
+                                                 "ctldl.windowsupdate.com",
+                                                 "x1.c.lencr.org",
+                                                 "x2.c.lencr.org",
+                                                 "ye.c.lencr.org"
+                                             ],
+                         "child_processes":  [
+                                                 {
+                                                     "pid":  9856,
+                                                     "parent_pid":  8864,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  3884,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --embedded-browser-webview=1 --webview-exe-name=kerno-desktop.exe --webview-exe-version=0.1.0 --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\Ke"
+                                                 },
+                                                 {
+                                                     "pid":  508,
+                                                     "parent_pid":  9856,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  3884,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=crashpad-handler --user-data-dir=C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile2\\WebView2Data\\EBWebView /prefetch:4 --monitor"
+                                                 },
+                                                 {
+                                                     "pid":  10220,
+                                                     "parent_pid":  9856,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  3884,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=gpu-process --gpu-recent-crash-count=0 --noerrdialogs --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile2\\WebVie"
+                                                 },
+                                                 {
+                                                     "pid":  8088,
+                                                     "parent_pid":  9856,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  3884,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-data-dir=\"C:\\Users\\Far"
+                                                 },
+                                                 {
+                                                     "pid":  8372,
+                                                     "parent_pid":  9856,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  3884,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --noerrdialogs --user-data-dir=\"C:\\Users\\"
+                                                 },
+                                                 {
+                                                     "pid":  6340,
+                                                     "parent_pid":  9856,
+                                                     "name":  "msedgewebview2.exe",
+                                                     "first_seen_ms":  3884,
+                                                     "cmdline_prefix":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.33\\msedgewebview2.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoP79RemWebView2\\Profile2\\WebView2Data\\EBWebView\" --webview-ex"
+                                                 }
+                                             ]
+                     }
+                 ]
+}

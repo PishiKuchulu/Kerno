@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://command.local/schemas/model-manifest/1.0.0",
+  "title": "COMMAND Local Model Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["manifest_version", "contract_compatibility", "default_model_id", "models"],
+  "properties": {
+    "manifest_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "contract_compatibility": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "default_model_id": { "type": ["string", "null"] },
+    "notes": { "type": ["string", "null"] },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "version",
+          "family",
+          "parameter_count",
+          "quantization",
+          "format",
+          "file_name",
+          "sha256",
+          "size_bytes",
+          "min_ram_bytes",
+          "context_length",
+          "supported_languages",
+          "schema_compatibility",
+          "license",
+          "recommended_tier",
+          "selection_status",
+          "benchmark_status"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "version": { "type": "string", "minLength": 1 },
+          "family": { "type": "string", "minLength": 1 },
+          "parameter_count": { "type": "string", "minLength": 1 },
+          "quantization": { "type": "string", "minLength": 1 },
+          "format": { "type": "string", "enum": ["gguf"] },
+          "file_name": { "type": "string", "pattern": "^[A-Za-z0-9._-]+\\.gguf$" },
+          "sha256": {
+            "oneOf": [
+              { "type": "null" },
+              { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+            ]
+          },
+          "size_bytes": { "type": "integer", "minimum": 1 },
+          "min_ram_bytes": { "type": "integer", "minimum": 1 },
+          "context_length": { "type": "integer", "minimum": 256 },
+          "supported_languages": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "enum": ["en", "fa", "mixed", "unknown"] }
+          },
+          "schema_compatibility": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+          "license": { "type": "string", "minLength": 1 },
+          "recommended_tier": { "type": "string", "enum": ["compact", "balanced", "quality"] },
+          "selection_status": {
+            "type": "string",
+            "enum": ["candidate_unbenchmarked", "verified_release", "deprecated"]
+          },
+          "benchmark_status": {
+            "type": "string",
+            "enum": ["not_yet_evaluated", "in_progress", "evaluated"]
+          }
+        }
+      }
+    }
+  }
+}

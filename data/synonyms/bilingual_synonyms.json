@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "status": "stage2_bilingual_registry",
+  "verb_groups": [
+    {
+      "canonical": "open",
+      "en": ["open", "launch", "start", "run"],
+      "fa": ["باز کن", "اجرا کن", "شروع کن", "برام باز کن"]
+    },
+    {
+      "canonical": "search",
+      "en": ["find", "search", "locate", "list", "show", "display", "enumerate", "ls"],
+      "fa": ["پیدا کن", "جستجو کن", "لیست", "نشان بده", "نمایش بده", "فهرست کن", "نشون بده"]
+    },
+    {
+      "canonical": "sort",
+      "en": ["sort", "order", "rank", "arrange"],
+      "fa": ["مرتب کن", "مرتب‌سازی کن", "مرتب سازی", "بچین"]
+    },
+    {
+      "canonical": "install",
+      "en": ["install", "setup", "add package"],
+      "fa": ["نصب کن", "نصب", "نصب کردن", "نصبش کن"]
+    },
+    {
+      "canonical": "uninstall",
+      "en": ["uninstall", "remove app", "remove package", "purge"],
+      "fa": ["حذف نصب", "آن‌اینستال", "انینستال", "حذف برنامه"]
+    },
+    {
+      "canonical": "copy",
+      "en": ["copy", "duplicate", "cp", "clone"],
+      "fa": ["کپی کن", "کپی بگیر", "رونوشت بگیر"]
+    },
+    {
+      "canonical": "move",
+      "en": ["move", "relocate", "transfer", "mv"],
+      "fa": ["منتقل کن", "انتقال بده", "جابجا کن", "جابه‌جا کن", "ببر به"]
+    },
+    {
+      "canonical": "delete",
+      "en": ["delete", "remove", "erase", "rm", "trash"],
+      "fa": ["حذف کن", "پاک کن", "پاکش کن", "برش دار"]
+    }
+  ],
+  "applications": [
+    { "canonical": "firefox", "aliases": ["firefox", "mozilla firefox", "فایرفاکس", "فايرفاکس"] },
+    { "canonical": "chrome", "aliases": ["chrome", "google chrome", "کروم", "گوگل کروم"] },
+    { "canonical": "edge", "aliases": ["edge", "microsoft edge", "اج", "مایکروسافت اج"] },
+    { "canonical": "vscode", "aliases": ["vscode", "vs code", "visual studio code", "وی‌اس‌کد", "وی اس کد"] },
+    { "canonical": "vlc", "aliases": ["vlc", "vlc media player", "وی‌ال‌سی"] },
+    { "canonical": "notepad", "aliases": ["notepad", "نوت‌پد", "نوت پد", "دفترچه یادداشت"] },
+    { "canonical": "calculator", "aliases": ["calculator", "calc", "ماشین حساب", "ماشین‌حساب"] },
+    { "canonical": "terminal", "aliases": ["terminal", "ترمینال"] },
+    { "canonical": "git", "aliases": ["git", "گیت"] },
+    { "canonical": "python", "aliases": ["python", "python3", "پایتون"] },
+    { "canonical": "telegram", "aliases": ["telegram", "تلگرام"] },
+    { "canonical": "spotify", "aliases": ["spotify", "اسپاتیفای"] },
+    { "canonical": "obsidian", "aliases": ["obsidian", "ابسیدین"] },
+    { "canonical": "docker", "aliases": ["docker", "داکر"] },
+    { "canonical": "7zip", "aliases": ["7zip", "7-zip", "سون زیپ", "سون‌زیپ"] },
+    { "canonical": "discord", "aliases": ["discord", "دیسکورد"] },
+    { "canonical": "obs", "aliases": ["obs", "obs studio", "او‌بی‌اس", "اوب‌اس", "اوب اس", "او بی اس"] },
+    { "canonical": "notepad++", "aliases": ["notepad++", "نوت‌پد پلاس پلاس"] },
+    { "canonical": "brave", "aliases": ["brave", "بریو"] },
+    { "canonical": "zoom", "aliases": ["zoom", "زوم"] },
+    { "canonical": "slack", "aliases": ["slack", "اسلک"] },
+    { "canonical": "postman", "aliases": ["postman", "پست‌من"] },
+    { "canonical": "winrar", "aliases": ["winrar", "وین‌رر"] },
+    { "canonical": "gimp", "aliases": ["gimp", "گیمپ"] },
+    { "canonical": "blender", "aliases": ["blender", "بلندر"] },
+    { "canonical": "ffmpeg", "aliases": ["ffmpeg"] },
+    { "canonical": "nodejs", "aliases": ["nodejs", "node.js", "نود جی‌اس"] },
+    { "canonical": "libreoffice", "aliases": ["libreoffice", "لیبره‌آفیس"] },
+    { "canonical": "thunderbird", "aliases": ["thunderbird", "تاندربرد"] },
+    { "canonical": "steam", "aliases": ["steam", "استیم"] }
+  ],
+  "known_directories": [
+    { "canonical": "downloads", "aliases": ["downloads", "download", "دانلود", "دانلودها", "دانلودام", "دانلودهام", "پوشه دانلود", "پوشه دانلودها", "پوشه دانلودام", "پوشه دانلودهام"] },
+    { "canonical": "documents", "aliases": ["documents", "docs folder", "اسناد", "پوشه اسناد", "داکیومنت", "داکیومنتس"] },
+    { "canonical": "desktop", "aliases": ["desktop", "دسکتاپ", "میزکار", "میز کار", "صفحه دسکتاپ"] },
+    { "canonical": "pictures", "aliases": ["pictures", "photos", "تصاویر", "عکس‌ها", "عکس ها"] },
+    { "canonical": "music", "aliases": ["music", "موسیقی", "آهنگ‌ها"] },
+    { "canonical": "videos", "aliases": ["videos", "ویدیوها", "فیلم‌ها"] },
+    { "canonical": "home", "aliases": ["home", "home folder", "خانه", "پوشه خانه"] }
+  ],
+  "sort_fields": [
+    { "canonical": "size", "aliases": ["size", "largest", "biggest", "smallest", "heaviest", "large", "consume the most", "most space", "most disk space", "حجم", "اندازه", "بزرگ", "بزرگ‌ترین", "بزرگترین", "بزرگ‌تر", "بزرگتر", "کوچک‌ترین", "کوچکترین", "حجیم", "حجیم‌ترین", "حجیمترین", "سنگین", "سنگین‌ترین", "سنگینترین", "بیشترین فضا", "بیشترین حجم", "فضای زیادی"] },
+    { "canonical": "modified_date", "aliases": ["date", "modified", "modification date", "modified date", "newest", "oldest", "recent", "latest", "تاریخ", "جدیدترین", "قدیمی‌ترین", "تغییر"] },
+    { "canonical": "name", "aliases": ["name", "alphabetical", "نام", "اسم", "الفبا"] },
+    { "canonical": "extension", "aliases": ["extension", "type", "پسوند", "نوع"] }
+  ],
+  "file_extensions": [
+    { "canonical": "pdf", "aliases": ["pdf", "pdfs", ".pdf", "پی‌دی‌اف", "پی دی اف"] },
+    { "canonical": "docx", "aliases": ["docx", ".docx", "word", "ورد"] },
+    { "canonical": "xlsx", "aliases": ["xlsx", ".xlsx", "excel", "اکسل"] },
+    { "canonical": "txt", "aliases": ["txt", "txts", ".txt", "text", "متنی"] },
+    { "canonical": "md", "aliases": ["md", ".md", "markdown", "مارک‌داون", "مارک داون"] },
+    { "canonical": "jpg", "aliases": ["jpg", "jpgs", "jpeg", "jpegs", ".jpg", ".jpeg"] },
+    { "canonical": "png", "aliases": ["png", "pngs", ".png"] },
+    { "canonical": "mp4", "aliases": ["mp4", "mp4s", ".mp4"] },
+    { "canonical": "mp3", "aliases": ["mp3", "mp3s", ".mp3"] },
+    { "canonical": "zip", "aliases": ["zip", "zips", ".zip", "فشرده", "زیپ‌شده", "زیپ شده"] },
+    { "canonical": "log", "aliases": ["log", "logs", ".log", "لاگ"] },
+    { "canonical": "rs", "aliases": ["rs", ".rs", "rust"] },
+    { "canonical": "py", "aliases": ["py", ".py"] },
+    { "canonical": "json", "aliases": ["json", ".json"] }
+  ]
+}

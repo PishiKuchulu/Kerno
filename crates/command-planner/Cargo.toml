@@ -1,0 +1,16 @@
+[package]
+name = "command-planner"
+description = "Hybrid intelligence routing and validated typed ActionPlan synthesis for COMMAND."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+chrono.workspace = true
+command-core.workspace = true
+jsonschema.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,9 @@
+# KERNO PHASE 7.7 RELEASE ARTIFACTS (2026-12-27T15:59:05Z)
+# Operating configuration: KERNO_CORE (LLM disabled, no GGUF, no llama.cpp, no cloud AI)
+# Git metadata: NOT PRESENT (is_git_repo = false)
+55a2695b2a730702f5adc9f094d13df65452be4a76320d3e99a59e6255d4e4aa  release/cli/windows-x86_64/kerno.exe  (6391296 bytes / 6.10 MiB)
+45e0f3b14d4560ee604ea397b07236f5ed100db89747879a0bac867d31844888  release/windows/kerno-desktop.exe  (10199040 bytes / 9.73 MiB)
+86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5  release/windows/WebView2Loader.dll  (160880 bytes / 0.15 MiB)
+# Pre-Phase-7.7 baseline (v0.3.2):
+# d29243e046bedc150e50b74034f619da5eaefd208bb7d976193b0631d0ce8c07  kerno.exe (6371840 bytes)
+# 654d82feb4f076136f4490754573a3aa4e8c8e03d8cbbb988204b851b963aa8b  kerno-desktop.exe (10180096 bytes)

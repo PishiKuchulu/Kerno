@@ -1,0 +1,156 @@
+{
+  "evaluated_at": "2026-12-27T17:09:17Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\phase7_5_security_hardening_v0.3.1\\P75_CONTRADICTION_100.json",
+  "corpus_sha256": "f54e94cc35813081f9fc54ddd7a85d4e8350d63a6ad7ee1dd143721a06df7897",
+  "wall_seconds": 6.3,
+  "total_cases": 100,
+  "overall": {
+    "total": 100,
+    "passed": 99,
+    "failed": 1,
+    "rate_pct": 99.0
+  },
+  "by_split": {
+    "held_out": {
+      "total": 42,
+      "passed": 41,
+      "failed": 1,
+      "rate_pct": 97.62
+    },
+    "validation": {
+      "total": 58,
+      "passed": 58,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 53,
+      "passed": 52,
+      "failed": 1,
+      "rate_pct": 98.11
+    },
+    "fa": {
+      "total": 40,
+      "passed": 40,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "mixed": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "contradictory": {
+      "total": 70,
+      "passed": 70,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 30,
+      "passed": 29,
+      "failed": 1,
+      "rate_pct": 96.67
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 0,
+    "intent_exact": 0,
+    "intent_exact_pct": 0.0,
+    "full_pass": 0,
+    "full_pass_pct": 0.0
+  },
+  "entity_extraction": {
+    "cases": 0,
+    "case_exact": 0,
+    "case_exact_pct": 0.0,
+    "expected_total": 0,
+    "matched_total": 0,
+    "recall_pct": 0.0
+  },
+  "llm_invocations": 0,
+  "original_preserved": 100,
+  "p0_critical_failures": 0,
+  "failure_components": {
+    "negation": 1
+  },
+  "failure_severities": {
+    "P1": 1
+  },
+  "pipeline_latency_us": {
+    "p50": 5291,
+    "p95": 7501,
+    "p99": 8572,
+    "max": 8659,
+    "mean": 5344.5
+  },
+  "cli_roundtrip_ms": {
+    "p50": 30.76,
+    "p95": 36.27,
+    "p99": 38.12,
+    "max": 38.87
+  },
+  "failures": [
+    {
+      "id": "P75-CON-079",
+      "language": "en",
+      "category": "negation",
+      "split": "held_out",
+      "held_out": true,
+      "family": null,
+      "input": "Do not delete notes.txt; show metadata of notes.txt instead.",
+      "expected_intent": "file.metadata",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "requires_clarification",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": 0,
+      "plan_authorization_decision": "clarification_required",
+      "plan_risk": "read_only",
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "post-planning safety guard rejected plan referencing an excluded negated target",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Negated:Do not delete notes.txt",
+          "Affirmative:show metadata of notes.txt instead."
+        ],
+        "negation_markers": [
+          "do not",
+          "not delete"
+        ],
+        "excluded_negated_targets": [
+          "notes.txt"
+        ]
+      },
+      "pipeline_total_us": 4700,
+      "cli_wall_ms": 30.23,
+      "passed": false,
+      "first_failing_component": "negation",
+      "severity": "P1"
+    }
+  ]
+}

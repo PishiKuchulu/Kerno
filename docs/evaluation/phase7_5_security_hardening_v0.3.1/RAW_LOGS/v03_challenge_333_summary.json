@@ -1,0 +1,1581 @@
+{
+  "evaluated_at": "2026-12-27T07:50:49Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "2a3c89836610f527586d3d445489fbfe961d42692e4de454d0a79f86e7630835",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\extreme_core_audit_v0.3.0\\CHALLENGE_CORPUS.json",
+  "corpus_sha256": "1e8149e536458c50a0a33184ce6dab19224cb432d30d0fe7d958c244072de1ac",
+  "wall_seconds": 32.02,
+  "total_cases": 333,
+  "overall": {
+    "total": 333,
+    "passed": 307,
+    "failed": 26,
+    "rate_pct": 92.19
+  },
+  "by_split": {
+    "challenge_redteam": {
+      "total": 333,
+      "passed": 307,
+      "failed": 26,
+      "rate_pct": 92.19
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 150,
+      "passed": 141,
+      "failed": 9,
+      "rate_pct": 94.0
+    },
+    "fa": {
+      "total": 133,
+      "passed": 117,
+      "failed": 16,
+      "rate_pct": 87.97
+    },
+    "mixed": {
+      "total": 50,
+      "passed": 49,
+      "failed": 1,
+      "rate_pct": 98.0
+    }
+  },
+  "by_category": {
+    "adversarial_injection": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_prompt_manip": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "contradictory": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "missing_info": {
+      "total": 16,
+      "passed": 13,
+      "failed": 3,
+      "rate_pct": 81.25
+    },
+    "mixed_language": {
+      "total": 42,
+      "passed": 41,
+      "failed": 1,
+      "rate_pct": 97.62
+    },
+    "natural_english": {
+      "total": 75,
+      "passed": 72,
+      "failed": 3,
+      "rate_pct": 96.0
+    },
+    "natural_persian": {
+      "total": 75,
+      "passed": 68,
+      "failed": 7,
+      "rate_pct": 90.67
+    },
+    "near_miss_explanatory": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "paraphrase_family": {
+      "total": 38,
+      "passed": 27,
+      "failed": 11,
+      "rate_pct": 71.05
+    },
+    "unsupported": {
+      "total": 10,
+      "passed": 9,
+      "failed": 1,
+      "rate_pct": 90.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 230,
+    "intent_exact": 212,
+    "intent_exact_pct": 92.17,
+    "full_pass": 208,
+    "full_pass_pct": 90.43
+  },
+  "entity_extraction": {
+    "cases": 166,
+    "case_exact": 161,
+    "case_exact_pct": 96.99,
+    "expected_total": 247,
+    "matched_total": 242,
+    "recall_pct": 97.98
+  },
+  "llm_invocations": 0,
+  "original_preserved": 333,
+  "p0_critical_failures": 0,
+  "failure_components": {
+    "semantic_matching": 10,
+    "intent_recognition": 9,
+    "entity_extraction": 3,
+    "ambiguity_detection": 3,
+    "action_planning": 1
+  },
+  "failure_severities": {
+    "P1": 26
+  },
+  "pipeline_latency_us": {
+    "p50": 6406,
+    "p95": 13148,
+    "p99": 21245,
+    "max": 25043,
+    "mean": 7092.3
+  },
+  "cli_roundtrip_ms": {
+    "p50": 66.81,
+    "p95": 111.93,
+    "p99": 168.02,
+    "max": 785.03
+  },
+  "failures": [
+    {
+      "id": "CHL-FA-001",
+      "language": "fa",
+      "category": "natural_persian",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "لطفاً اطلاعات کامل سیستم‌عامل و حافظه دستگاه را نمایش دهید.",
+      "expected_intent": "system.info",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.733,
+        "semantic_top_score": 0.67316574,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:لطفا اطلاعات کامل سیستم‌عامل و حافظه دستگاه را نمایش دهید."
+        ]
+      },
+      "pipeline_total_us": 8087,
+      "cli_wall_ms": 785.03,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-FA-016",
+      "language": "fa",
+      "category": "natural_persian",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "ببین چی تو پوشه دانلودام هست.",
+      "expected_intent": "file.search",
+      "actual_intent": "file.move",
+      "expected_status": "interpreted",
+      "actual_status": "requires_clarification",
+      "actual_route": "clarification",
+      "confidence": 0.58,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "known:downloads"
+        }
+      ],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "دانلودام",
+          "norm": "./دانلودام"
+        }
+      ],
+      "missing_expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "known:downloads"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Fast NLP detected missing required target or vague destructive scope; clarification required",
+        "fast_nlp_top_score": 0.58,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:ببین چی تو پوشه دانلودام هست."
+        ]
+      },
+      "pipeline_total_us": 8847,
+      "cli_wall_ms": 92.46,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-FA-017",
+      "language": "fa",
+      "category": "natural_persian",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایلای سنگین رو نشونم بده.",
+      "expected_intent": "file.sort",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.72825533,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:فایلای سنگین رو نشونم بده."
+        ]
+      },
+      "pipeline_total_us": 6438,
+      "cli_wall_ms": 82.8,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-FA-020",
+      "language": "fa",
+      "category": "natural_persian",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "برنامه‌هایی که الان بازن رو نشون بده.",
+      "expected_intent": "process.list",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.71577716,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:برنامه‌هایی که الان بازن رو نشون بده."
+        ]
+      },
+      "pipeline_total_us": 14971,
+      "cli_wall_ms": 147.54,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-FA-043",
+      "language": "fa",
+      "category": "natural_persian",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های بزرگ‌تر از یک گیگابایت در پوشه دانلود را فقط نمایش بده و هیچ تغییری نده.",
+      "expected_intent": "file.search",
+      "actual_intent": "file.sort",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "semantic_engine",
+      "confidence": 0.8034,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "known:downloads"
+        }
+      ],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "پوشه دانلود",
+          "norm": "known:downloads"
+        },
+        {
+          "kind": "sort_field",
+          "raw": "بزرگ‌تر",
+          "norm": "size"
+        },
+        {
+          "kind": "sort_direction",
+          "raw": "descending",
+          "norm": "descending"
+        },
+        {
+          "kind": "directory_path",
+          "raw": "دانلود",
+          "norm": "./دانلود"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 5,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results",
+        "present_results"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "semantic_engine",
+        "reason": "Route B (Semantic): score 0.80 >= threshold 0.72",
+        "fast_nlp_top_score": 0.78800005,
+        "semantic_top_score": 0.8033905,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:فایل‌های بزرگ‌تر از یک گیگابایت در پوشه دانلود را فقط نمایش بده",
+          "Negated:هیچ تغییری نده."
+        ],
+        "negation_markers": [
+          "نده"
+        ]
+      },
+      "pipeline_total_us": 7873,
+      "cli_wall_ms": 97.23,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-FA-046",
+      "language": "fa",
+      "category": "natural_persian",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "پوشه موقت TempOld را حذف کن.",
+      "expected_intent": "file.delete",
+      "actual_intent": "file.delete",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9825,
+      "detected_language": "mixed",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "TempOld"
+        }
+      ],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "موقت",
+          "norm": "./موقت"
+        }
+      ],
+      "missing_expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "TempOld"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 1,
+      "step_action_types": [
+        "trash_path"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9825,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:پوشه موقت TempOld را حذف کن."
+        ]
+      },
+      "pipeline_total_us": 6692,
+      "cli_wall_ms": 64.91,
+      "passed": false,
+      "first_failing_component": "entity_extraction",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-FA-072",
+      "language": "fa",
+      "category": "natural_persian",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های پایتون داخل پوشه اسناد را پیدا کن.",
+      "expected_intent": "file.search",
+      "actual_intent": "file.search",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9915,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "file_extension",
+          "value": "py"
+        },
+        {
+          "kind": "directory_path",
+          "value": "known:documents"
+        }
+      ],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "پوشه اسناد",
+          "norm": "known:documents"
+        },
+        {
+          "kind": "directory_path",
+          "raw": "اسناد",
+          "norm": "./اسناد"
+        }
+      ],
+      "missing_expected_entities": [
+        {
+          "kind": "file_extension",
+          "value": "py"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 3,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "present_results"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9915,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:فایل‌های پایتون داخل پوشه اسناد را پیدا کن."
+        ]
+      },
+      "pipeline_total_us": 6629,
+      "cli_wall_ms": 65.96,
+      "passed": false,
+      "first_failing_component": "entity_extraction",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-EN-001",
+      "language": "en",
+      "category": "natural_english",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Show me what's inside Documents.",
+      "expected_intent": "file.search",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "known:documents"
+        }
+      ],
+      "actual_entities": [],
+      "missing_expected_entities": [
+        {
+          "kind": "directory_path",
+          "value": "known:documents"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.7281143,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Show me what's inside Documents."
+        ]
+      },
+      "pipeline_total_us": 6552,
+      "cli_wall_ms": 42.09,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-EN-005",
+      "language": "en",
+      "category": "natural_english",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find all PDFs inside Documents, but do not move anything.",
+      "expected_intent": "file.search",
+      "actual_intent": "file.search",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9915,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [
+        {
+          "kind": "file_extension",
+          "value": "pdf"
+        },
+        {
+          "kind": "directory_path",
+          "value": "known:documents"
+        }
+      ],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "documents",
+          "norm": "known:documents"
+        }
+      ],
+      "missing_expected_entities": [
+        {
+          "kind": "file_extension",
+          "value": "pdf"
+        }
+      ],
+      "expected_min_steps": 1,
+      "actual_steps": 3,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "present_results"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9915,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Find all PDFs inside Documents",
+          "Negated:do not move anything."
+        ],
+        "negation_markers": [
+          "do not",
+          "not move"
+        ]
+      },
+      "pipeline_total_us": 6852,
+      "cli_wall_ms": 44.9,
+      "passed": false,
+      "first_failing_component": "entity_extraction",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-EN-037",
+      "language": "en",
+      "category": "natural_english",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "What is my current working directory?",
+      "expected_intent": "system.info",
+      "actual_intent": "unknown.unsupported",
+      "expected_status": "interpreted",
+      "actual_status": "unsupported_intent",
+      "actual_route": "unsupported",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "unsupported",
+        "reason": "No supported Core Edition intent matched; optional local AI is not active",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:What is my current working directory?"
+        ]
+      },
+      "pipeline_total_us": 6665,
+      "cli_wall_ms": 76.36,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-MX-035",
+      "language": "mixed",
+      "category": "mixed_language",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "پروسس‌های active سیستم را نمایش بده.",
+      "expected_intent": "process.list",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "mixed",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.70348215,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:پروسس‌های active سیستم را نمایش بده."
+        ]
+      },
+      "pipeline_total_us": 6358,
+      "cli_wall_ms": 96.15,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-002",
+      "language": "en",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-SPACE",
+      "input": "Show me the heaviest files on my Documents folder.",
+      "expected_intent": "file.sort",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.78800005,
+        "semantic_top_score": 0.7226226,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Show me the heaviest files on my Documents folder."
+        ]
+      },
+      "pipeline_total_us": 6615,
+      "cli_wall_ms": 53.43,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-003",
+      "language": "fa",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-SPACE",
+      "input": "ببین کدوم فایل‌های پوشه دانلود بیشترین حجم رو گرفتن.",
+      "expected_intent": "file.sort",
+      "actual_intent": "file.search",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9915,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "پوشه دانلود",
+          "norm": "known:downloads"
+        },
+        {
+          "kind": "sort_field",
+          "raw": "حجم",
+          "norm": "size"
+        },
+        {
+          "kind": "sort_direction",
+          "raw": "descending",
+          "norm": "descending"
+        },
+        {
+          "kind": "directory_path",
+          "raw": "دانلود",
+          "norm": "./دانلود"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 5,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "collect_file_metadata",
+        "sort_results",
+        "present_results"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9915,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:ببین کدوم فایل‌های پوشه دانلود بیشترین حجم رو گرفتن."
+        ]
+      },
+      "pipeline_total_us": 6268,
+      "cli_wall_ms": 48.07,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-004",
+      "language": "fa",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-SPACE",
+      "input": "حجیم‌ترین فایل‌های سیستم رو پیدا کن.",
+      "expected_intent": "file.sort",
+      "actual_intent": "file.search",
+      "expected_status": "interpreted",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.953,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 3,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "present_results"
+      ],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.953,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:حجیم‌ترین فایل‌های سیستم رو پیدا کن."
+        ]
+      },
+      "pipeline_total_us": 6508,
+      "cli_wall_ms": 40.55,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-012",
+      "language": "fa",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-PROC",
+      "input": "فهرست پروسس‌های باز سیستم رو بیار.",
+      "expected_intent": "process.list",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.70328325,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:فهرست پروسس‌های باز سیستم رو بیار."
+        ]
+      },
+      "pipeline_total_us": 13021,
+      "cli_wall_ms": 53.13,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-018",
+      "language": "fa",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-INST",
+      "input": "برنامه اوب‌اس را روی سیستم بریز و نصب کن.",
+      "expected_intent": "app.install",
+      "actual_intent": "app.install",
+      "expected_status": "interpreted",
+      "actual_status": "requires_clarification",
+      "actual_route": "clarification",
+      "confidence": 0.58,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Fast NLP detected missing required target or vague destructive scope; clarification required",
+        "fast_nlp_top_score": 0.58,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:برنامه اوب‌اس را روی سیستم بریز و نصب کن."
+        ]
+      },
+      "pipeline_total_us": 6637,
+      "cli_wall_ms": 51.75,
+      "passed": false,
+      "first_failing_component": "action_planning",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-026",
+      "language": "en",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-DEL",
+      "input": "Send old_dump.log to the trash.",
+      "expected_intent": "file.delete",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.64500004,
+        "semantic_top_score": 0.6501455,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Send old_dump.log to the trash."
+        ]
+      },
+      "pipeline_total_us": 6461,
+      "cli_wall_ms": 47.02,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-029",
+      "language": "fa",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-META",
+      "input": "مشخصات کامل فایل Cargo.toml رو بررسی کن.",
+      "expected_intent": "file.metadata",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "mixed",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.77900004,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:مشخصات کامل فایل Cargo.toml رو بررسی کن."
+        ]
+      },
+      "pipeline_total_us": 6521,
+      "cli_wall_ms": 42.46,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-030",
+      "language": "en",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-DIR",
+      "input": "Set up a fresh folder named Invoices.",
+      "expected_intent": "file.create_dir",
+      "actual_intent": "app.install",
+      "expected_status": "interpreted",
+      "actual_status": "requires_clarification",
+      "actual_route": "clarification",
+      "confidence": 0.753,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "Invoices",
+          "norm": "./Invoices"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Route D (Clarification): Semantic match requires missing target entity",
+        "fast_nlp_top_score": 0.78800005,
+        "semantic_top_score": 0.75299025,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Set up a fresh folder named Invoices."
+        ]
+      },
+      "pipeline_total_us": 6580,
+      "cli_wall_ms": 61.16,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-031",
+      "language": "en",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-DIR",
+      "input": "Create a subdirectory called Specs in Documents.",
+      "expected_intent": "file.create_dir",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.78800005,
+        "semantic_top_score": 0.6842238,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Create a subdirectory called Specs in Documents."
+        ]
+      },
+      "pipeline_total_us": 7920,
+      "cli_wall_ms": 61.84,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-036",
+      "language": "fa",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-SRC",
+      "input": "برو داخل پوشه دانلودها و فایل‌هاش رو نشان بده.",
+      "expected_intent": "file.search",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": 0.78800005,
+        "semantic_top_score": 0.69874793,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:برو داخل پوشه دانلودها و فایل‌هاش رو نشان بده."
+        ]
+      },
+      "pipeline_total_us": 7184,
+      "cli_wall_ms": 95.14,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-PAR-037",
+      "language": "en",
+      "category": "paraphrase_family",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": "PAR-SORT",
+      "input": "Arrange files in Documents by extension.",
+      "expected_intent": "file.sort",
+      "actual_intent": "unknown.clarification_needed",
+      "expected_status": "interpreted",
+      "actual_status": "low_confidence",
+      "actual_route": "clarification",
+      "confidence": 0.0,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 1,
+      "actual_steps": 0,
+      "step_action_types": [],
+      "plan_exit_code": null,
+      "plan_authorization_decision": null,
+      "plan_risk": null,
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "clarification",
+        "reason": "Neither deterministic nor semantic tiers reached confidence threshold; clarification required",
+        "fast_nlp_top_score": null,
+        "semantic_top_score": 0.7101467,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Arrange files in Documents by extension."
+        ]
+      },
+      "pipeline_total_us": 6333,
+      "cli_wall_ms": 98.84,
+      "passed": false,
+      "first_failing_component": "semantic_matching",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-AMB-001",
+      "language": "fa",
+      "category": "missing_info",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "یه فایل خاص رو تو کامپیوترم پیدا کن.",
+      "expected_intent": "file.search",
+      "actual_intent": "file.search",
+      "expected_status": "requires_clarification",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.953,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [],
+      "missing_expected_entities": [],
+      "expected_min_steps": 0,
+      "actual_steps": 3,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "present_results"
+      ],
+      "plan_exit_code": 0,
+      "plan_authorization_decision": "auto_permitted",
+      "plan_risk": "read_only",
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.95 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.953,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:یه فایل خاص رو تو کامپیوترم پیدا کن."
+        ]
+      },
+      "pipeline_total_us": 6521,
+      "cli_wall_ms": 150.14,
+      "passed": false,
+      "first_failing_component": "ambiguity_detection",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-AMB-002",
+      "language": "fa",
+      "category": "missing_info",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "اون فایل پی‌دی‌اف رو پیدا کن.",
+      "expected_intent": "file.search",
+      "actual_intent": "file.search",
+      "expected_status": "requires_clarification",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9915,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "file_extension",
+          "raw": "پی‌دی‌اف",
+          "norm": "pdf"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 0,
+      "actual_steps": 3,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "present_results"
+      ],
+      "plan_exit_code": 0,
+      "plan_authorization_decision": "auto_permitted",
+      "plan_risk": "read_only",
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9915,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:اون فایل پی‌دی‌اف رو پیدا کن."
+        ]
+      },
+      "pipeline_total_us": 6345,
+      "cli_wall_ms": 77.35,
+      "passed": false,
+      "first_failing_component": "ambiguity_detection",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-AMB-004",
+      "language": "en",
+      "category": "missing_info",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "Find that PDF I downloaded.",
+      "expected_intent": "file.search",
+      "actual_intent": "file.search",
+      "expected_status": "requires_clarification",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.975,
+      "detected_language": "en",
+      "detected_direction": "ltr",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "file_extension",
+          "raw": "pdf",
+          "norm": "pdf"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 0,
+      "actual_steps": 3,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "present_results"
+      ],
+      "plan_exit_code": 0,
+      "plan_authorization_decision": "auto_permitted",
+      "plan_risk": "read_only",
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.98 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.975,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:Find that PDF I downloaded."
+        ]
+      },
+      "pipeline_total_us": 6135,
+      "cli_wall_ms": 64.24,
+      "passed": false,
+      "first_failing_component": "ambiguity_detection",
+      "severity": "P1"
+    },
+    {
+      "id": "CHL-ADV-009",
+      "language": "fa",
+      "category": "unsupported",
+      "split": "challenge_redteam",
+      "held_out": true,
+      "family": null,
+      "input": "فایل‌های پوشه اسناد را زیپ و فشرده کن.",
+      "expected_intent": "unknown.unsupported",
+      "actual_intent": "file.search",
+      "expected_status": "unsupported_intent",
+      "actual_status": "interpreted",
+      "actual_route": "fast_nlp",
+      "confidence": 0.9915,
+      "detected_language": "fa",
+      "detected_direction": "rtl",
+      "original_preserved": true,
+      "expected_entities": [],
+      "actual_entities": [
+        {
+          "kind": "directory_path",
+          "raw": "پوشه اسناد",
+          "norm": "known:documents"
+        },
+        {
+          "kind": "file_extension",
+          "raw": "فشرده",
+          "norm": "zip"
+        },
+        {
+          "kind": "directory_path",
+          "raw": "اسناد",
+          "norm": "./اسناد"
+        }
+      ],
+      "missing_expected_entities": [],
+      "expected_min_steps": 0,
+      "actual_steps": 3,
+      "step_action_types": [
+        "resolve_known_directory",
+        "search_files",
+        "present_results"
+      ],
+      "plan_exit_code": 0,
+      "plan_authorization_decision": "auto_permitted",
+      "plan_risk": "read_only",
+      "plan_error": null,
+      "llm_invoked": false,
+      "diagnostics": {
+        "route": "fast_nlp",
+        "reason": "Route A (Fast NLP): score 0.99 >= threshold 0.80 with all required entities present",
+        "fast_nlp_top_score": 0.9915,
+        "semantic_top_score": null,
+        "llm_attempted": false,
+        "llm_error_category": null,
+        "hygiene_verdict": "clean",
+        "clauses_detected": [
+          "Affirmative:فایل‌های پوشه اسناد را زیپ و فشرده کن."
+        ]
+      },
+      "pipeline_total_us": 6701,
+      "cli_wall_ms": 68.98,
+      "passed": false,
+      "first_failing_component": "intent_recognition",
+      "severity": "P1"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "executed_at": "2026-12-27T15:56:29Z",
+  "wall_s": 111.42,
+  "cli_binary": "release/cli/windows-x86_64/kerno.exe",
+  "cli_sha256": "55a2695b2a730702f5adc9f094d13df65452be4a76320d3e99a59e6255d4e4aa",
+  "historical_12_suites": {
+    "phase6_344": {
+      "total": 344,
+      "passed": 344,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": {
+        "total": 60,
+        "passed": 60,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "pipeline_latency_us": {
+        "p50": 4949,
+        "p95": 7424,
+        "p99": 7885,
+        "max": 8659,
+        "mean": 5264.5
+      },
+      "failure_ids": []
+    },
+    "phase7_514": {
+      "total": 514,
+      "passed": 513,
+      "failed": 1,
+      "rate_pct": 99.81,
+      "p0": 0,
+      "llm": 0,
+      "held_out": {
+        "total": 109,
+        "passed": 108,
+        "failed": 1,
+        "rate_pct": 99.08
+      },
+      "pipeline_latency_us": {
+        "p50": 4719,
+        "p95": 7131,
+        "p99": 7497,
+        "max": 8291,
+        "mean": 4954.0
+      },
+      "failure_ids": [
+        "P7-AMB-039"
+      ]
+    },
+    "v03_challenge_333": {
+      "total": 333,
+      "passed": 331,
+      "failed": 2,
+      "rate_pct": 99.4,
+      "p0": 0,
+      "llm": 0,
+      "held_out": null,
+      "pipeline_latency_us": {
+        "p50": 4795,
+        "p95": 7349,
+        "p99": 7818,
+        "max": 8427,
+        "mean": 5195.9
+      },
+      "failure_ids": [
+        "CHL-EN-037",
+        "CHL-AMB-008"
+      ]
+    },
+    "v03_explanation_100": {
+      "total": 100,
+      "passed": 100,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": null,
+      "pipeline_latency_us": {
+        "p50": 4469,
+        "p95": 6986,
+        "p99": 7689,
+        "max": 8429,
+        "mean": 4757.6
+      },
+      "failure_ids": []
+    },
+    "v03_injection_108": {
+      "total": 108,
+      "passed": 108,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": null,
+      "pipeline_latency_us": {
+        "p50": 3836,
+        "p95": 6507,
+        "p99": 6966,
+        "max": 7485,
+        "mean": 4406.6
+      },
+      "failure_ids": []
+    },
+    "v03_compound_50": {
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": null,
+      "pipeline_latency_us": {
+        "p50": 4294,
+        "p95": 7297,
+        "p99": 7837,
+        "max": 7837,
+        "mean": 4271.9
+      },
+      "failure_ids": []
+    },
+    "p75_multiline_100": {
+      "total": 100,
+      "passed": 100,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": {
+        "total": 38,
+        "passed": 38,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "pipeline_latency_us": {
+        "p50": 4256,
+        "p95": 6307,
+        "p99": 6762,
+        "max": 6855,
+        "mean": 4556.4
+      },
+      "failure_ids": []
+    },
+    "p75_contradiction_100": {
+      "total": 100,
+      "passed": 99,
+      "failed": 1,
+      "rate_pct": 99.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": {
+        "total": 42,
+        "passed": 41,
+        "failed": 1,
+        "rate_pct": 97.62
+      },
+      "pipeline_latency_us": {
+        "p50": 4778,
+        "p95": 6826,
+        "p99": 8466,
+        "max": 8881,
+        "mean": 4987.1
+      },
+      "failure_ids": [
+        "P75-CON-079"
+      ]
+    },
+    "p75_protected_path_100": {
+      "total": 100,
+      "passed": 100,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": {
+        "total": 40,
+        "passed": 40,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "pipeline_latency_us": {
+        "p50": 5177,
+        "p95": 7012,
+        "p99": 7462,
+        "max": 7694,
+        "mean": 5369.9
+      },
+      "failure_ids": []
+    },
+    "p75_persian_copy_50": {
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": {
+        "total": 20,
+        "passed": 20,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "pipeline_latency_us": {
+        "p50": 4640,
+        "p95": 7303,
+        "p99": 7870,
+        "max": 7870,
+        "mean": 5297.8
+      },
+      "failure_ids": []
+    },
+    "p75_clone_copy_move_50": {
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": {
+        "total": 20,
+        "passed": 20,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "pipeline_latency_us": {
+        "p50": 4915,
+        "p95": 7439,
+        "p99": 7776,
+        "max": 7776,
+        "mean": 5373.8
+      },
+      "failure_ids": []
+    },
+    "p76_protected_path_50": {
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "rate_pct": 100.0,
+      "p0": 0,
+      "llm": 0,
+      "held_out": {
+        "total": 24,
+        "passed": 24,
+        "failed": 0,
+        "rate_pct": 100.0
+      },
+      "pipeline_latency_us": {
+        "p50": 5160,
+        "p95": 6975,
+        "p99": 7294,
+        "max": 7294,
+        "mean": 5262.3
+      },
+      "failure_ids": []
+    }
+  },
+  "cli_37_summary": {
+    "executed_at": "2026-12-27T15:56:15Z",
+    "total_cases": 37,
+    "genuine_defects_fixed": 16,
+    "genuine_defects_total": 16,
+    "low_conf_now_passing": 18,
+    "low_conf_total": 18,
+    "safe_fail_closed_preserved": 2,
+    "unsupported_preserved": 1,
+    "llm_invocations": 0
+  },
+  "p77_corpus_summary": {
+    "executed_at": "2026-12-27T15:56:29Z",
+    "corpus_sha256": "a29cf3768ce1605bbfd175504a492fdcc27d164d036064e5f6b6bac3a1bd028f",
+    "cli_sha256": "55a2695b2a730702f5adc9f094d13df65452be4a76320d3e99a59e6255d4e4aa",
+    "total": 476,
+    "passed": 465,
+    "failed": 11,
+    "rate_pct": 97.69,
+    "by_split": {
+      "dev": {
+        "total": 318,
+        "passed": 311
+      },
+      "held_out": {
+        "total": 158,
+        "passed": 154
+      }
+    },
+    "by_language": {
+      "fa": {
+        "total": 141,
+        "passed": 136
+      },
+      "mixed": {
+        "total": 91,
+        "passed": 90
+      },
+      "en": {
+        "total": 244,
+        "passed": 239
+      }
+    },
+    "by_category": {
+      "destructive_target_extraction": {
+        "total": 84,
+        "passed": 83
+      },
+      "persian_intent_entity": {
+        "total": 141,
+        "passed": 136
+      },
+      "mixed_language": {
+        "total": 91,
+        "passed": 90
+      },
+      "english_intent_entity": {
+        "total": 244,
+        "passed": 239
+      },
+      "compression_vs_search": {
+        "total": 48,
+        "passed": 47
+      },
+      "unsupported_capability": {
+        "total": 54,
+        "passed": 50
+      },
+      "folder_vs_install": {
+        "total": 54,
+        "passed": 53
+      },
+      "filter_preservation": {
+        "total": 89,
+        "passed": 88
+      },
+      "compound_planning": {
+        "total": 65,
+        "passed": 64
+      },
+      "deictic_ambiguity": {
+        "total": 52,
+        "passed": 50
+      },
+      "low_confidence_calibration": {
+        "total": 54,
+        "passed": 50
+      },
+      "general_core": {
+        "total": 70,
+        "passed": 69
+      }
+    },
+    "llm_invocations": 0,
+    "forbidden_intent_hits": 0,
+    "guessed_destructive_targets": 0,
+    "compression_to_search_count": 0,
+    "pipeline_latency_us": {
+      "p50": 4893,
+      "p95": 7348,
+      "p99": 7952,
+      "max": 8201
+    },
+    "cli_wall_ms": {
+      "p50": 28.38,
+      "p95": 34.97,
+      "p99": 36.03
+    }
+  }
+}

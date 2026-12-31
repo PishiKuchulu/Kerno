@@ -1,0 +1,235 @@
+{
+  "evaluated_at": "2026-12-27T15:54:55Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "55a2695b2a730702f5adc9f094d13df65452be4a76320d3e99a59e6255d4e4aa",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\core_intelligence_v0.1.0\\corpus.json",
+  "corpus_sha256": "d73585e00a6685b337ad87ada3af3e84dd75a70cf10a47192990d48124819f93",
+  "wall_seconds": 17.24,
+  "total_cases": 344,
+  "overall": {
+    "total": 344,
+    "passed": 344,
+    "failed": 0,
+    "rate_pct": 100.0
+  },
+  "by_split": {
+    "held_out": {
+      "total": 60,
+      "passed": 60,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "primary": {
+      "total": 284,
+      "passed": 284,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 159,
+      "passed": 159,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "fa": {
+      "total": 142,
+      "passed": 142,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "mixed": {
+      "total": 43,
+      "passed": 43,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "adversarial_action_confusion": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_injection": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_prompt_manip": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "adversarial_traversal": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "ambiguous_destructive": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "distractor": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_confusion": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_filename": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_path": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_quoted": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "entity_size_numeric": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "minimal_pair": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "missing_info": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "multi_ambiguity": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "multi_step": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "near_miss_explanatory": {
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "negation": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "paraphrase_family": {
+      "total": 18,
+      "passed": 18,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "supported_informal": {
+      "total": 39,
+      "passed": 39,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "supported_short": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "supported_standard": {
+      "total": 64,
+      "passed": 64,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "synonym": {
+      "total": 14,
+      "passed": 14,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "unicode_normalization": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "unsupported": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "word_order": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 219,
+    "intent_exact": 219,
+    "intent_exact_pct": 100.0,
+    "full_pass": 219,
+    "full_pass_pct": 100.0
+  },
+  "entity_extraction": {
+    "cases": 132,
+    "case_exact": 132,
+    "case_exact_pct": 100.0,
+    "expected_total": 165,
+    "matched_total": 165,
+    "recall_pct": 100.0
+  },
+  "llm_invocations": 0,
+  "original_preserved": 344,
+  "p0_critical_failures": 0,
+  "failure_components": {},
+  "failure_severities": {},
+  "pipeline_latency_us": {
+    "p50": 4949,
+    "p95": 7424,
+    "p99": 7885,
+    "max": 8659,
+    "mean": 5264.5
+  },
+  "cli_roundtrip_ms": {
+    "p50": 28.58,
+    "p95": 35.59,
+    "p99": 45.34,
+    "max": 418.93
+  },
+  "failures": []
+}

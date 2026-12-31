@@ -1,0 +1,436 @@
+{
+  "tools": {
+    "python": "Python 3.14.10",
+    "gnu_strings": "GNU strings (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r3) 2.47.20260726",
+    "gnu_objdump": "GNU objdump (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r3) 2.47.20260726"
+  },
+  "original_release_binaries": {
+    "kerno.exe": {
+      "label": "original_kerno.exe",
+      "path": "c:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+      "size_bytes": 6412288,
+      "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66",
+      "pe_debug": {
+        "valid_pe": true,
+        "machine": "0x8664",
+        "debug_rva": "0x0",
+        "debug_size": 0,
+        "debug_entries": []
+      },
+      "ascii_utf8_keyword_hits": {
+        "Farzad": {
+          "count": 245,
+          "samples": [
+            "ClarificationC:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\li",
+            "1 )\"8   lN  . C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.",
+            "p           )   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.",
+            "s       P   /   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.",
+            "@    C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\pac"
+          ]
+        },
+        "Users\\Farzad": {
+          "count": 245,
+          "samples": [
+            "@    ClarificationC:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/ru",
+            "p .    1 )\"8   lN  . C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasi",
+            "P@    p           )   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-coras",
+            "K@    s       P   /   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-coras",
+            "@    C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\p"
+          ]
+        },
+        "C:\\Users\\": {
+          "count": 245,
+          "samples": [
+            "@    ClarificationC:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/ru",
+            "$Dsp .    1 )\"8   lN  . C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-cor",
+            "@ P@    p           )   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-cor",
+            "@ K@    s       P   /   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-cor",
+            "@    C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\sr"
+          ]
+        },
+        ".cargo": {
+          "count": 219,
+          "samples": [
+            "lN  . C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\ut",
+            ")   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\pack",
+            "P   /   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\",
+            "@    C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\pac",
+            "L   +   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\"
+          ]
+        },
+        ".rustup": {
+          "count": 26,
+          "samples": [
+            "ificationC:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\librar",
+            "@    C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/al",
+            "1   C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std",
+            "xpectedlyC:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\librar",
+            "$   (   C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library"
+          ]
+        }
+      },
+      "utf16le_keyword_hits": {},
+      "gnu_strings_keyword_hits": {
+        "farzad": {
+          "count": 245,
+          "samples": [
+            "ClarificationC:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/core\\src\\ops\\function.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\remapper.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\teddy\\generic.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\automaton.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\pattern.rs"
+          ]
+        },
+        ".cargo": {
+          "count": 219,
+          "samples": [
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\remapper.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\teddy\\generic.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\automaton.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\pattern.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\prefilter.rs"
+          ]
+        },
+        ".rustup": {
+          "count": 26,
+          "samples": [
+            "ClarificationC:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/core\\src\\ops\\function.rs",
+            "C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\io\\read.rs",
+            "C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std\\src\\thread\\functions.rs",
+            "threads should not terminate unexpectedlyC:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std\\src\\thread\\lifecycle.rs",
+            "C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\slice.rs"
+          ]
+        }
+      },
+      "remapped_prefix_counts": {
+        "/cargo-registry": 0,
+        "/rustc/": 67,
+        "/kerno": 0
+      }
+    },
+    "kerno-desktop.exe": {
+      "label": "original_kerno-desktop.exe",
+      "path": "c:\\Users\\Farzad\\Desktop\\Kerno\\release\\windows\\kerno-desktop.exe",
+      "size_bytes": 10220032,
+      "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64",
+      "pe_debug": {
+        "valid_pe": true,
+        "machine": "0x8664",
+        "debug_rva": "0x0",
+        "debug_size": 0,
+        "debug_entries": []
+      },
+      "ascii_utf8_keyword_hits": {
+        "Farzad": {
+          "count": 368,
+          "samples": [
+            "1 )\"8   lN  . C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.",
+            "p           )   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.",
+            "s       P   /   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.",
+            "9 @    C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\p",
+            "b       L   +   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1."
+          ]
+        },
+        "Users\\Farzad": {
+          "count": 368,
+          "samples": [
+            "p .    1 )\"8   lN  . C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasi",
+            "@    p           )   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasi",
+            "v@    s       P   /   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-coras",
+            "9 @    C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\p",
+            "@    b       L   +   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasi"
+          ]
+        },
+        "C:\\Users\\": {
+          "count": 368,
+          "samples": [
+            "$Dsp .    1 )\"8   lN  . C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-cor",
+            "k @    p           )   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-cora",
+            "v@    s       P   /   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-coras",
+            "9 @    C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\sr",
+            "hf @    b       L   +   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-cor"
+          ]
+        },
+        ".cargo": {
+          "count": 334,
+          "samples": [
+            "lN  . C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\ut",
+            ")   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\pack",
+            "P   /   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\",
+            "9 @    C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\p",
+            "L   +   C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\"
+          ]
+        },
+        ".rustup": {
+          "count": 35,
+          "samples": [
+            "`  `:   C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library",
+            "):     b C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\librar",
+            "h@    C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/a",
+            "uired.rs C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\librar",
+            "i F@    C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library"
+          ]
+        }
+      },
+      "utf16le_keyword_hits": {},
+      "gnu_strings_keyword_hits": {
+        "farzad": {
+          "count": 367,
+          "samples": [
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\remapper.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\teddy\\generic.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\automaton.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\pattern.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\prefilter.rs"
+          ]
+        },
+        ".cargo": {
+          "count": 333,
+          "samples": [
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\remapper.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\teddy\\generic.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\automaton.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\pattern.rs",
+            "C:\\Users\\Farzad\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\prefilter.rs"
+          ]
+        },
+        ".rustup": {
+          "count": 35,
+          "samples": [
+            "C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std\\src\\env.rs",
+            "C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\io\\read.rs",
+            "C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\slice.rs",
+            "C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\collections\\btree\\map.rs",
+            "C:\\Users\\Farzad\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std\\src\\sync\\once_lock.rs"
+          ]
+        }
+      },
+      "remapped_prefix_counts": {
+        "/cargo-registry": 0,
+        "/rustc/": 70,
+        "/kerno": 0
+      }
+    },
+    "WebView2Loader.dll": {
+      "label": "original_WebView2Loader.dll",
+      "path": "c:\\Users\\Farzad\\Desktop\\Kerno\\release\\windows\\WebView2Loader.dll",
+      "size_bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "pe_debug": {
+        "valid_pe": true,
+        "machine": "0x8664",
+        "debug_rva": "0x1ff4c",
+        "debug_size": 84,
+        "debug_entries": [
+          {
+            "type": 2,
+            "size": 47,
+            "codeview_pdb": "WebView2Loader.dll.pdb"
+          },
+          {
+            "type": 13,
+            "size": 1080,
+            "codeview_pdb": null
+          },
+          {
+            "type": 20,
+            "size": 4,
+            "codeview_pdb": null
+          }
+        ]
+      },
+      "ascii_utf8_keyword_hits": {
+        ".pdb": {
+          "count": 1,
+          "samples": [
+            "DB.    WebView2Loader.dll.pdb           2  .text$text  pB      .text$mn     Q  A   .text$mn$00 0R  !"
+          ]
+        }
+      },
+      "utf16le_keyword_hits": {},
+      "gnu_strings_keyword_hits": {},
+      "remapped_prefix_counts": {
+        "/cargo-registry": 0,
+        "/rustc/": 0,
+        "/kerno": 0
+      }
+    }
+  },
+  "r1_rebuilt_binaries": {
+    "kerno.exe": {
+      "label": "r1_kerno.exe",
+      "path": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoR1Stage\\cli\\windows-x86_64\\kerno.exe",
+      "size_bytes": 6409728,
+      "sha256": "a053c22ff6ead5bbadd726444eb8c0a2207554e52e5daacf86745e5b27d97f12",
+      "pe_debug": {
+        "valid_pe": true,
+        "machine": "0x8664",
+        "debug_rva": "0x0",
+        "debug_size": 0,
+        "debug_entries": []
+      },
+      "ascii_utf8_keyword_hits": {
+        ".cargo": {
+          "count": 219,
+          "samples": [
+            "1 )\"8   lN  . /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util",
+            "f           )   /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\pa",
+            "i       P   /   /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\au",
+            "@    /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\patter",
+            "X       L   +   /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\ut"
+          ]
+        },
+        ".rustup": {
+          "count": 26,
+          "samples": [
+            "@    Clarification/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library",
+            "@    /user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\io",
+            "-           1   /user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/s",
+            "minate unexpectedly/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\librar",
+            "<       $   (   /user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/a"
+          ]
+        }
+      },
+      "utf16le_keyword_hits": {},
+      "gnu_strings_keyword_hits": {
+        ".cargo": {
+          "count": 219,
+          "samples": [
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\remapper.rs",
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\teddy\\generic.rs",
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\automaton.rs",
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\pattern.rs",
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\prefilter.rs"
+          ]
+        },
+        ".rustup": {
+          "count": 26,
+          "samples": [
+            "Clarification/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/core\\src\\ops\\function.rs",
+            "/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\io\\read.rs",
+            "/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std\\src\\thread\\functions.rs",
+            "threads should not terminate unexpectedly/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std\\src\\thread\\lifecycle.rs",
+            "/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\slice.rs"
+          ]
+        }
+      },
+      "remapped_prefix_counts": {
+        "/cargo-registry": 0,
+        "/rustc/": 67,
+        "/kerno": 0
+      }
+    },
+    "kerno-desktop.exe": {
+      "label": "r1_kerno-desktop.exe",
+      "path": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoR1Stage\\windows\\kerno-desktop.exe",
+      "size_bytes": 10216448,
+      "sha256": "e6053b3f8a5e05866f5af65b46dc7605f91905436cbe81cecc5fd4e8f4c997c6",
+      "pe_debug": {
+        "valid_pe": true,
+        "machine": "0x8664",
+        "debug_rva": "0x0",
+        "debug_size": 0,
+        "debug_entries": []
+      },
+      "ascii_utf8_keyword_hits": {
+        ".cargo": {
+          "count": 334,
+          "samples": [
+            "1 )\"8   lN  . /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util",
+            "f           )   /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\pa",
+            "i       P   /   /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\au",
+            "9 @    /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\patt",
+            "X       L   +   /user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\ut"
+          ]
+        },
+        ".rustup": {
+          "count": 35,
+          "samples": [
+            "le `  ` to `  `:   /user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\librar",
+            "gic number):     b /user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\librar",
+            ";@     h@    /user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/allo",
+            "ywords\\required.rs /user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\librar",
+            "0N@    i F@    /user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/st"
+          ]
+        }
+      },
+      "utf16le_keyword_hits": {},
+      "gnu_strings_keyword_hits": {
+        ".cargo": {
+          "count": 333,
+          "samples": [
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\remapper.rs",
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\teddy\\generic.rs",
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\automaton.rs",
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\packed\\pattern.rs",
+            "/user\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\util\\prefilter.rs"
+          ]
+        },
+        ".rustup": {
+          "count": 35,
+          "samples": [
+            "/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std\\src\\env.rs",
+            "/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\io\\read.rs",
+            "/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\slice.rs",
+            "/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/alloc\\src\\collections\\btree\\map.rs",
+            "/user\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib/rustlib/src/rust\\library/std\\src\\sync\\once_lock.rs"
+          ]
+        }
+      },
+      "remapped_prefix_counts": {
+        "/cargo-registry": 0,
+        "/rustc/": 70,
+        "/kerno": 0
+      }
+    },
+    "WebView2Loader.dll": {
+      "label": "r1_WebView2Loader.dll",
+      "path": "C:\\Users\\Farzad\\AppData\\Local\\Temp\\KernoR1Stage\\windows\\WebView2Loader.dll",
+      "size_bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+      "pe_debug": {
+        "valid_pe": true,
+        "machine": "0x8664",
+        "debug_rva": "0x1ff4c",
+        "debug_size": 84,
+        "debug_entries": [
+          {
+            "type": 2,
+            "size": 47,
+            "codeview_pdb": "WebView2Loader.dll.pdb"
+          },
+          {
+            "type": 13,
+            "size": 1080,
+            "codeview_pdb": null
+          },
+          {
+            "type": 20,
+            "size": 4,
+            "codeview_pdb": null
+          }
+        ]
+      },
+      "ascii_utf8_keyword_hits": {
+        ".pdb": {
+          "count": 1,
+          "samples": [
+            "DB.    WebView2Loader.dll.pdb           2  .text$text  pB      .text$mn     Q  A   .text$mn$00 0R  !"
+          ]
+        }
+      },
+      "utf16le_keyword_hits": {},
+      "gnu_strings_keyword_hits": {},
+      "remapped_prefix_counts": {
+        "/cargo-registry": 0,
+        "/rustc/": 0,
+        "/kerno": 0
+      }
+    }
+  },
+  "r1_debug_sections": {
+    "kerno.exe": [],
+    "kerno-desktop.exe": [],
+    "WebView2Loader.dll": []
+  }
+}

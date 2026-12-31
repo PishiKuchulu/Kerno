@@ -1,0 +1,17 @@
+[package]
+name = "command-nlp"
+description = "Tier-1 deterministic bilingual (Persian/English) tokenizer, intent registry, entity extractor, and fast NLP parser for FARMAN."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+command-core.workspace = true
+command-i18n.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

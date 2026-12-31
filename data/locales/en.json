@@ -1,0 +1,10 @@
+{
+  "app.name": "Kerno",
+  "app.ready": "Kerno is ready offline.",
+  "plan.preview_header": "Action plan preview (no action executed yet):",
+  "plan.clarification_required": "Your request is ambiguous. Please clarify the exact target before continuing.",
+  "plan.unsupported": "This request is not currently supported as a safe operating-system action.",
+  "security.confirmation_required": "Explicit confirmation is required before executing this action.",
+  "security.blocked_by_policy": "This action was blocked by Kerno's security policy.",
+  "model.not_installed": "No verified local GGUF model is installed. Deterministic offline commands remain available."
+}

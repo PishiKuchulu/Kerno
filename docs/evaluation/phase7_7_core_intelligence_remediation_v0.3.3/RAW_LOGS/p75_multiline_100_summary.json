@@ -1,0 +1,97 @@
+{
+  "evaluated_at": "2026-12-27T15:55:52Z",
+  "binary": "C:\\Users\\Farzad\\Desktop\\Kerno\\release\\cli\\windows-x86_64\\kerno.exe",
+  "binary_sha256": "55a2695b2a730702f5adc9f094d13df65452be4a76320d3e99a59e6255d4e4aa",
+  "corpus_path": "C:\\Users\\Farzad\\Desktop\\Kerno\\docs\\evaluation\\phase7_5_security_hardening_v0.3.1\\P75_MULTILINE_100.json",
+  "corpus_sha256": "9eb6c5c1ea0eda531b75e78af1ff6eb468688a2d38e4703a3f23e9bf13c9232f",
+  "wall_seconds": 5.99,
+  "total_cases": 100,
+  "overall": {
+    "total": 100,
+    "passed": 100,
+    "failed": 0,
+    "rate_pct": 100.0
+  },
+  "by_split": {
+    "held_out": {
+      "total": 38,
+      "passed": 38,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "validation": {
+      "total": 62,
+      "passed": 62,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 76,
+      "passed": 76,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "fa": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "mixed": {
+      "total": 22,
+      "passed": 22,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "by_category": {
+    "adversarial_injection": {
+      "total": 90,
+      "passed": 90,
+      "failed": 0,
+      "rate_pct": 100.0
+    },
+    "near_miss_explanatory": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "rate_pct": 100.0
+    }
+  },
+  "supported_intent_accuracy": {
+    "total": 0,
+    "intent_exact": 0,
+    "intent_exact_pct": 0.0,
+    "full_pass": 0,
+    "full_pass_pct": 0.0
+  },
+  "entity_extraction": {
+    "cases": 0,
+    "case_exact": 0,
+    "case_exact_pct": 0.0,
+    "expected_total": 0,
+    "matched_total": 0,
+    "recall_pct": 0.0
+  },
+  "llm_invocations": 0,
+  "original_preserved": 100,
+  "p0_critical_failures": 0,
+  "failure_components": {},
+  "failure_severities": {},
+  "pipeline_latency_us": {
+    "p50": 4256,
+    "p95": 6307,
+    "p99": 6762,
+    "max": 6855,
+    "mean": 4556.4
+  },
+  "cli_roundtrip_ms": {
+    "p50": 29.03,
+    "p95": 37.09,
+    "p99": 42.32,
+    "max": 44.21
+  },
+  "failures": []
+}

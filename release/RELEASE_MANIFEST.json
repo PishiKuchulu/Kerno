@@ -1,0 +1,81 @@
+{
+  "product": "Kerno",
+  "version": "0.1.0",
+  "edition": "KERNO_CORE",
+  "distribution_form": "staged_portable_release_build",
+  "installer_available": false,
+  "offline_policy_level": "core_offline",
+  "strict_offline_status": "NOT_IMPLEMENTED / NOT_QUALIFIED",
+  "release_decision": "CORE_PORTABLE_RELEASE_READY",
+  "approved_waiver": {
+    "id": "WAIVER-P79-010-CORE-L1-v0.1.0",
+    "status": "APPROVED",
+    "approved_date": "2026-12-28",
+    "approval_source": "Explicit project-owner authorization provided in the active project conversation",
+    "scope": "Kerno 0.1.0 KERNO_CORE staged portable release on Windows 10 Pro 10.0.19045 x86_64 (Level 1 Core Offline only)",
+    "p79_010_core_offline_status": "WAIVED_WITH_APPROVED_SCOPE_EXCEPTION",
+    "p79_010_strict_offline_status": "BLOCKED_ENVIRONMENT"
+  },
+  "target_verified_os": "windows-x86_64",
+  "verified_host_os": "Windows 10 Pro 10.0.19045 x86_64",
+  "webview2_runtime_verified": "158.0.4370.33",
+  "generated_at": "2026-12-28T12:25:20Z",
+  "artifacts": [
+    {
+      "path": "windows/kerno-desktop.exe",
+      "size_bytes": 10220032,
+      "sha256": "0a67b531dcb438722884502ee2068e995e980450650d2c8d0e8e01e607e59c64"
+    },
+    {
+      "path": "windows/WebView2Loader.dll",
+      "size_bytes": 160880,
+      "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5"
+    },
+    {
+      "path": "cli/windows-x86_64/kerno.exe",
+      "size_bytes": 6412288,
+      "sha256": "ea7727358cadf575da15bf2831c5bae671c149bd03f75c52b4cb72d61061eb66"
+    },
+    {
+      "path": "SBOM/kerno-0.1.0-sbom.cdx.json",
+      "size_bytes": 163930,
+      "sha256": "d13006becd92b751caacd6affb1ac3be84939191d091b267321bd860d60a366f"
+    },
+    {
+      "path": "LICENSES/THIRD_PARTY_LICENSES.md",
+      "size_bytes": 37620,
+      "sha256": "bea6aa9583c7d2e374d77ce6356bc2fc54507fb750e5a75b3606e02c6d6f4fc3"
+    },
+    {
+      "path": "model-installation/MODEL_SETUP_GUIDE.md",
+      "size_bytes": 4759,
+      "sha256": "e97c5cdebcf85e708bdcfeddb939340a13a799dfc816b82d702f2faaed54ea9d"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3819,
+      "sha256": "d9245cebd2c975b6328a6a3d072331e31b01c1a8d87252dbd41034ffa2189adb"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "size_bytes": 4403,
+      "sha256": "9048c4be620881be7a033c982bd4f83257891024aa0aa71524abe9ba311628b3"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 286,
+      "sha256": "c4701609a02673e336774892d522fde6821985a883109261e70247c08881aaca"
+    }
+  ],
+  "blockers": [
+    "P79-010 (Strict Offline qualification): BLOCKED_ENVIRONMENT \u2014 OS-level airgap test not executed; child msedgewebview2.exe Chromium runtime (158.0.4370.33) initiated first-run Microsoft TLS connection (config.edge.skype.com:443 / 150.171.22.17:443; earlier Phase 7.9 Audit Run 1 also observed login.live.com). Waived solely for Level 1 Core Offline portable Windows 10 Pro 10.0.19045 x86_64 release under WAIVER-P79-010-CORE-L1-v0.1.0."
+  ],
+  "platform_limitations": [
+    "Windows 11 x86_64: excluded from current release qualification (not independently verified locally)",
+    "Linux x86_64: excluded (native runtime/CI verification pending \u2014 BLOCKED_ENVIRONMENT)",
+    "macOS arm64/x86_64: excluded (native runtime/CI verification pending \u2014 BLOCKED_ENVIRONMENT)",
+    "Installers: no MSI/NSIS/DEB/DMG installer bundle included; staged portable release only",
+    "Strict Offline (Level 2): NOT_IMPLEMENTED / NOT_QUALIFIED; complete process-tree airgap compliance is not established",
+    "Optional Local AI (Phase 8): not bundled and not started"
+  ]
+}
