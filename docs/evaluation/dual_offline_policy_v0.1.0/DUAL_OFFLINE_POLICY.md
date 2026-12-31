@@ -4,7 +4,7 @@
 **Policy Version:** `0.1.0`  
 **Effective Decision Status:** Formalized policy specification (`Option C: Core Offline + Strict Offline`) — awaiting project-owner ratification for release gate application (`P79-010`).  
 **Scope:** Policy and architecture definition only. **No Strict Offline implementation and no Phase 8 work is performed by this document.**  
-**Authoritative Governance:** PFP v5.8.0 via [docs/PFP_AUTHORITY_MATRIX.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/PFP_AUTHORITY_MATRIX.md)
+**Authoritative Governance:** the internal governance framework via [docs/internal-governance-matrix.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/internal-governance-matrix.md)
 
 ---
 
@@ -71,12 +71,12 @@ Offline policy level is **orthogonal** to AI edition configuration (`crates/comm
 | **Offline Policy Level** (proposed `OfflinePolicyLevel`) | `CoreOffline` (Level 1 default), `StrictOffline` (Level 2 opt-in, future) | `command-config` + `command-security` + `command-platform` |
 | **Offline Verification State** (proposed `OfflineVerificationState`) | `OfflineCoreActive`, `StrictOfflinePending`, `StrictOfflineActive`, `StrictOfflineFailed`, `StrictOfflineUnavailable` | `command-security` + `command-platform` (read-only projection to CLI/UI) |
 
-### Governance Alignment (`docs/PFP_AUTHORITY_MATRIX.md`)
+### Governance Alignment (`docs/internal-governance-matrix.md`)
 - **`NFR-001` (Offline-first core operation):** Preserved and clarified into Level 1 (Core Offline) and Level 2 (Strict Offline).
 - **Security Compliance Gate:** Rust (`command-security`) remains the sole authority for offline enforcement and action gating; frontend UI cannot grant network permissions.
 - **No False Compliance Gate:** Every qualification status must distinguish `STATIC_VERIFIED`, `BUILD_VERIFIED`, `RUNTIME_VERIFIED`, `BLOCKED_ENVIRONMENT`, and `NOT_IMPLEMENTED`.
 - **`P79-010` Integrity:** This policy **does not silently redefine or auto-pass `P79-010`**. Any release under Level 1 while `P79-010` remains `BLOCKED_ENVIRONMENT` requires explicit project-owner governance action as documented in [CURRENT_CORE_RELEASE_DECISION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/dual_offline_policy_v0.1.0/CURRENT_CORE_RELEASE_DECISION.md) and [P79_010_WAIVER_PROPOSAL.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/dual_offline_policy_v0.1.0/P79_010_WAIVER_PROPOSAL.md).
-- **PFP Runtime Boundary:** PFP remains strictly governance-only (`0` runtime dependencies in `Cargo.toml`, `crates/`, `apps/`).
+- **Internal Governance Runtime Boundary:** internal governance remains strictly governance-only (`0` runtime dependencies in `Cargo.toml`, `crates/`, `apps/`).
 
 ---
 
@@ -84,4 +84,4 @@ Offline policy level is **orthogonal** to AI edition configuration (`crates/comm
 
 - **Current Status (v0.1.0):** Only **Level 1 (Core Offline)** is implemented in the shipped codebase and release binaries. **Level 2 (Strict Offline)** is **`NOT_IMPLEMENTED`** and **`NOT_QUALIFIED`**.
 - **Phase 8 Boundary:** Optional Local AI (GGUF / llama.cpp) is **NOT started** and remains independent of this policy. When Phase 8 is later authorized, local inference MUST obey the active offline policy level (no remote downloads or cloud fallbacks under either level).
-- **Amendment Rule:** Changes to Level 1 or Level 2 requirements require explicit project-owner approval and updated PFP traceability documentation.
+- **Amendment Rule:** Changes to Level 1 or Level 2 requirements require explicit project-owner approval and updated internal governance traceability documentation.

@@ -12,10 +12,10 @@
 | **Protected Files Integrity** | **`485 / 485` OK** (`0` missing, `0` mismatches) |
 | **Qualified Release Artifacts** | **`3 / 3` OK** (`release/SHA256SUMS.txt` matched verbatim) |
 | **Offline Clean-Slate Build & Tests** | `cargo metadata --locked --offline`, `fmt`, `clippy`, `test` (`118/118`), `build --release --offline`, `tsc`, Vitest (`5/5`): **ALL EXIT 0** |
-| **PFP Runtime Contamination** | `0` hits |
+| **Internal-Governance Runtime Contamination** | `0` hits |
 
 ## Key Notes
 1. **22 IDE-locked proc-macro DLLs** (`266,058,409` B / `253.73 MiB`) in `target/debug/build/` were held open by the active IDE `rust-analyzer` process and were intentionally left untouched rather than force-killing the user's editor.
 2. **Active IDE reload note:** Following a server restart during validation, the IDE's `rust-analyzer` automatically began regenerating `target/debug/` (`1,493,622,599` B / `1.3910 GiB`) and `target/flycheck0/` (`440,240` B). Clean-slate Cargo validation ran strictly inside an isolated `%TEMP%\KernoCleanupVerifyTarget` directory that was deleted afterward (`VERIFY_TARGET_EXISTS=False`).
 3. **Zero global caches touched** (`~/.cargo`, npm cache, Windows `%TEMP%` outside our own verification target, OS settings).
-4. **Zero source files, PFP governance files, historical evaluation corpora, lockfiles, or qualified release binaries were modified or removed.**
+4. **Zero source files, internal governance files, historical evaluation corpora, lockfiles, or qualified release binaries were modified or removed.**

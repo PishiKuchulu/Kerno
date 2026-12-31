@@ -12,7 +12,7 @@
 - `withGlobalTauri`: **`false`**
 - `capabilities/default.json` permissions: **`["core:default", "dialog:allow-open"]` only** — NO shell plugin, NO unrestricted filesystem plugin, NO HTTP plugin.
 - Strict CSP (`tauri.conf.json`): `default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost`
-- Zero PFP runtime contamination (`pfp_hits = []`), zero `.gguf`/model files (`gguf_or_model_files = []`), zero hardcoded API keys/tokens in binaries.
+- Zero internal-governance runtime contamination (`governance_hits = []`), zero `.gguf`/model files (`gguf_or_model_files = []`), zero hardcoded API keys/tokens in binaries.
 
 ## 3. Re-Executed Security Regressions (Phase 7.9)
 

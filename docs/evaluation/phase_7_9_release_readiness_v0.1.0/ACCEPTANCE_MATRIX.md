@@ -22,7 +22,7 @@ Allowed statuses: `PASS`, `FAIL`, `BLOCKED_ENVIRONMENT`, `NOT_APPLICABLE`.
 | `P79-016` | User documentation matches actual behavior | **FAIL** | Stale Stage 5 sizes/hashes in `release/README.md`, `release/RELEASE_NOTES.md`, `release/RELEASE_MANIFEST.json`; `docs/INSTALLATION.md` omits `WebView2Loader.dll` for portable Desktop; `"Windows 11"` claim vs verified Windows 10 Pro `10.0.19045` |
 | `P79-017` | Frozen historical evidence preserved | **PASS** | Post-audit verification matched all `501 / 501` protected files (`0` missing, `0` mismatches) |
 | `P79-018` | All applicable source and frontend gates pass | **PASS** | `fmt` EXIT 0, `clippy --offline -D warnings` EXIT 0, `cargo test --workspace --offline` `118/118`, `tsc` EXIT 0, Vitest `5/5`, Release build EXIT 0 |
-| `P79-019` | No PFP runtime contamination | **PASS** | `pfp_runtime_hits = []`, `0` markers in PE binaries |
+| `P79-019` | No internal-governance runtime contamination | **PASS** | `governance_runtime_hits = []`, `0` markers in PE binaries |
 | `P79-020` | Final release decision evidence-backed | **PASS** | Honest verdict: **`CORE_RELEASE_BLOCKED`** (strictly reflecting `P79-003` stale manifest, `P79-016` doc drift, and `P79-010` OS-airgap verification) |
 
 **Gate Totals:** `17 PASS` | `2 FAIL` (`P79-003`, `P79-016`) | `1 BLOCKED_ENVIRONMENT` (`P79-010`) | `0 NOT_APPLICABLE`.

@@ -13,7 +13,7 @@
 | `cargo test --workspace --offline` | **`0`** | **`41` suites, `118 passed; 0 failed; 0 ignored`** *(task-2864; pre-existing harmless MinGW `.rsrc` duplicate-manifest warning)* | Exact match (`118/118`) |
 | `npm.cmd run typecheck` (`apps/command-desktop`) | **`0`** | **PASS (`tsc --noEmit`)** *(task-2865)* | Exact match |
 | `npm.cmd test` (`apps/command-desktop`) | **`0`** | **PASS — `1` file, `5 passed (5)`**, `9.45s` *(task-2865)* | Exact match (`5/5`) |
-| PFP runtime dependency scan (`release/`, `crates/`, `apps/`, `Cargo.toml`) | **`0`** | **`0` hits (`PFP_HITS = 0`)** | Exact match (`0`) |
+| internal-governance runtime dependency scan (`release/`, `crates/`, `apps/`, `Cargo.toml`) | **`0`** | **`0` hits (`GOVERNANCE_HITS = 0`)** | Exact match (`0`) |
 | Core GGUF files scan | **`0`** | **`0` files (`GGUF = 0`)** | Exact match (`0`) |
 | Release binary hash verification | **`0`** | **`4/4` unchanged** (`kerno.exe`, `kerno-desktop.exe`, `WebView2Loader.dll`, `SHA256SUMS.txt`) | Exact match |
 | `release/RELEASE_MANIFEST.json` | **`0`** | **`9/9` match disk** | Exact match |

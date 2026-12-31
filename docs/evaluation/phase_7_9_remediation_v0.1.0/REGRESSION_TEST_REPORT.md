@@ -10,6 +10,6 @@
 | `release/RELEASE_MANIFEST.json` verification | Repo root | `0` | **PASS** — **`9 / 9`** entries match disk, `0` missing | Fixed from Phase 7.9 FAIL |
 | `release/SHA256SUMS.txt` verification | Repo root | `0` | **PASS** — **`3 / 3`** match disk; binaries unchanged | Unchanged |
 | Documentation consistency checks | Repo root | `0` | **PASS** — zero stale Stage 5 sizes; `WebView2Loader.dll` & `10.0.19045` verified | Fixed from Phase 7.9 FAIL |
-| PFP runtime dependency check | Repo root | `0` | **PASS** — `PFP_HITS = 0` | Exact match (`0`) |
+| internal-governance runtime dependency check | Repo root | `0` | **PASS** — `GOVERNANCE_HITS = 0` | Exact match (`0`) |
 | Core Edition GGUF / model weights check | Repo root | `0` | **PASS** — `GGUF = 0` | Exact match (`0`) |
 | Historical & immutable file preservation | Repo root | `0` | **PASS** — **`527 / 527`** immutable unchanged; pre-check vs Phase 7.9 **`501 / 501`** | Exact match (`0` mismatches) |

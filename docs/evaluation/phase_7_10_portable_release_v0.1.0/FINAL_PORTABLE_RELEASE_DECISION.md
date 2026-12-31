@@ -34,7 +34,7 @@
 | `P710-004` | Required runtime dependencies included | **PASS** | `windows/WebView2Loader.dll` co-located beside `windows/kerno-desktop.exe` |
 | `P710-005` | No unnecessary development artifacts | **PASS** | `0` forbidden/dev/cache/source/DB entries |
 | `P710-006` | No GGUF files | **PASS** | `GGUF = 0` |
-| `P710-007` | No PFP runtime artifacts | **PASS** | `PFP_HITS = 0` |
+| `P710-007` | No internal-governance runtime artifacts | **PASS** | `GOVERNANCE_HITS = 0` |
 | `P710-008` | ZIP path safety passed | **PASS** | `0` abs/traversal/dup/symlink entries; `testzip() = null` |
 | `P710-009` | Package manifest matches actual archive | **PASS** | `PACKAGE_MANIFEST.json` & `PACKAGE_SHA256SUMS.txt` generated & verified |
 | `P710-010` | Extracted files match package hashes | **PASS** | `11/11` extracted files match; internal `PACKAGE_SHA256SUMS.txt` `10/10` |

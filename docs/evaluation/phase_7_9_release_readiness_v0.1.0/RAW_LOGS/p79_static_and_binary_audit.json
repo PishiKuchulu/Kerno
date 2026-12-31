@@ -234,8 +234,8 @@
       ],
       "security_marker_counts": {
         "localhost:1420": 0,
-        "PFP_GENERATOR": 0,
-        "PFP_AUTHORITY": 0,
+        "INTERNAL_GOVERNANCE_GENERATOR": 0,
+        "INTERNAL_GOVERNANCE_AUTHORITY": 0,
         "openai_api": 0,
         "anthropic_api": 0,
         "sk_live_or_key": 0,
@@ -372,8 +372,8 @@
       ],
       "security_marker_counts": {
         "localhost:1420": 1,
-        "PFP_GENERATOR": 0,
-        "PFP_AUTHORITY": 0,
+        "INTERNAL_GOVERNANCE_GENERATOR": 0,
+        "INTERNAL_GOVERNANCE_AUTHORITY": 0,
         "openai_api": 0,
         "anthropic_api": 0,
         "sk_live_or_key": 0,
@@ -465,8 +465,8 @@
       "embedded_manifests": [],
       "security_marker_counts": {
         "localhost:1420": 0,
-        "PFP_GENERATOR": 0,
-        "PFP_AUTHORITY": 0,
+        "INTERNAL_GOVERNANCE_GENERATOR": 0,
+        "INTERNAL_GOVERNANCE_AUTHORITY": 0,
         "openai_api": 0,
         "anthropic_api": 0,
         "sk_live_or_key": 0,
@@ -697,7 +697,7 @@
       "core:default",
       "dialog:allow-open"
     ],
-    "pfp_runtime_hits": [],
+    "governance_runtime_hits": [],
     "gguf_or_model_files": []
   }
 }

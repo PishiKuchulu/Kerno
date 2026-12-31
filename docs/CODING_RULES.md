@@ -51,7 +51,7 @@
 
 - Every crate root (`src/lib.rs`) begins with a `//!` module doc comment stating its responsibility, architectural/security invariants, and current implementation vs scaffold status.
 - Public functions with non-trivial invariants or failure modes include concise `///` doc comments.
-- Do not duplicate normative rules across multiple Markdown files; cross-link the owning document (`docs/PFP_AUTHORITY_MATRIX.md`).
+- Do not duplicate normative rules across multiple Markdown files; cross-link the owning document.
 
 ## 6. Testing Conventions
 

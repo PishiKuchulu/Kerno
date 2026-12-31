@@ -26,5 +26,5 @@
 | Phase 7.10 evidence (`phase_7_10_portable_release_v0.1.0/`) | **`15 / 15` unchanged** |
 | Immutable baseline (`phase_7_9_remediation_v0.1.0/RAW_LOGS/baseline_before.json`) | **`527 / 527` unchanged** |
 | Core release authorization (`core_release_authorization_v0.1.0/`) | **`7 / 7` docs unchanged** |
-| PFP runtime dependency hits (`crates/`, `apps/`) | **`0`** |
+| internal-governance runtime dependency hits (`crates/`, `apps/`) | **`0`** |
 | Core GGUF files | **`0`** |

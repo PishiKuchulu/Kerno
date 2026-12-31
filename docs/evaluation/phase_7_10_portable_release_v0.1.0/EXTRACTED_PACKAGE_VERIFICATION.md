@@ -15,6 +15,6 @@
 | Every extracted file matches package input SHA-256 & byte size | **`11 / 11` (`all_hashes_match = true`)** |
 | Internal `PACKAGE_SHA256SUMS.txt` verified against extracted files | **`10 / 10`** |
 | `windows/WebView2Loader.dll` beside `windows/kerno-desktop.exe` | **`true`** |
-| Zero developer-specific / database / PFP / GGUF files | **`true`** |
+| Zero developer-specific / database / governance / GGUF files | **`true`** |
 | Application started directly from extracted directory | **`true`** (both CLI & Desktop) |
 | Temporary extraction directory removed post-test | **`true`** (`temp_dirs_cleaned = true`) |

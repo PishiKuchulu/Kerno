@@ -4,7 +4,7 @@
 **Policy Version:** `0.1.0`  
 **Evaluated Product:** Kerno `0.1.0` (`KERNO_CORE`), staged portable Windows x86_64 release  
 **Verified Host:** Windows 10 Pro `10.0.19045` x86_64 (`WebView2 Runtime 158.0.4370.33`)  
-**Governing Authority:** PFP v5.8.0 via [docs/PFP_AUTHORITY_MATRIX.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/PFP_AUTHORITY_MATRIX.md)
+**Governing Authority:** the internal governance framework via [docs/internal-governance-matrix.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/internal-governance-matrix.md)
 
 ---
 
@@ -12,7 +12,7 @@
 
 # **`CORE_RELEASE_BLOCKED`**
 
-*(Retained strictly under existing PFP governance because `P79-010` remains **`BLOCKED_ENVIRONMENT`**, and a proposed waiver is **NOT** an approved waiver.)*
+*(Retained strictly under existing internal governance because `P79-010` remains **`BLOCKED_ENVIRONMENT`**, and a proposed waiver is **NOT** an approved waiver.)*
 
 ---
 
@@ -23,7 +23,7 @@
 | `CORE_RELEASE_READY` | **NO** | No MSI/NSIS/DEB/DMG installer exists; Linux, macOS, and Windows 11 are not natively verified; `P79-010` is `BLOCKED_ENVIRONMENT`. |
 | `CORE_PORTABLE_RELEASE_READY` | **NO *(conditionally eligible after owner action)*** | All 19 non-airgap Phase 7.9 gates **PASS** (`0 FAIL`) and Level 1 Core Offline technical criteria pass on Windows 10 Pro `10.0.19045` x86_64, **but** `P79-010` remains `BLOCKED_ENVIRONMENT` without an approved owner waiver or executed OS airgap test. |
 | `CORE_RELEASE_READY_WITH_PLATFORM_LIMITATIONS` | **NO** | Cannot bypass an un-waived `BLOCKED_ENVIRONMENT` offline-isolation gate (`P79-010`) by labeling it only a platform limitation. |
-| **`CORE_RELEASE_BLOCKED`** | **YES — CURRENT AUTHORITATIVE DECISION** | Conservative, honest PFP decision: `0` code/security/manifest/doc failures remain, **only** the un-waived / unexecuted `P79-010` gate prevents release authorization. |
+| **`CORE_RELEASE_BLOCKED`** | **YES — CURRENT AUTHORITATIVE DECISION** | Conservative, honest internal-governance decision: `0` code/security/manifest/doc failures remain, **only** the un-waived / unexecuted `P79-010` gate prevents release authorization. |
 | `CORE_RELEASE_FAILED` | **NO** | `0 FAIL` gates remain across Phase 7.9 Remediation (`P79-003` and `P79-016` are `PASS`; `118/118` Rust tests, `5/5` Vitest, `527/527` immutable files intact; `0` outbound connections from Kerno binaries). |
 
 ---
@@ -39,7 +39,7 @@
 | Rust offline workspace tests | **`118 / 118`** (`41` suites, `cargo test --workspace --offline`) | [REGRESSION_TEST_REPORT.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_remediation_v0.1.0/REGRESSION_TEST_REPORT.md) |
 | Frontend tests & typecheck | **Vitest `5 / 5`**, `npm.cmd run typecheck` exit `0` | [REGRESSION_TEST_REPORT.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_remediation_v0.1.0/REGRESSION_TEST_REPORT.md) |
 | Historical / immutable preservation | **`527 / 527`** immutable files unchanged (`0` mismatches) | [HISTORICAL_PRESERVATION_REPORT.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_remediation_v0.1.0/HISTORICAL_PRESERVATION_REPORT.md) |
-| PFP runtime contamination | **`0`** (`PFP_HITS = 0`) | [REGRESSION_TEST_REPORT.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_remediation_v0.1.0/REGRESSION_TEST_REPORT.md) |
+| internal-governance runtime contamination | **`0`** (`GOVERNANCE_HITS = 0`) | [REGRESSION_TEST_REPORT.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_remediation_v0.1.0/REGRESSION_TEST_REPORT.md) |
 | Core GGUF files | **`0`** (`GGUF = 0`) | [REGRESSION_TEST_REPORT.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_remediation_v0.1.0/REGRESSION_TEST_REPORT.md) |
 | Kerno CLI & Desktop root outbound TCP | **`0`** across `240` CLI cmds + `3` Desktop remediation runs + `2` Phase 7.9 runs | [OFFLINE_OPERATION_VERIFICATION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_release_readiness_v0.1.0/OFFLINE_OPERATION_VERIFICATION.md), [P79_010_WEBVIEW2_NETWORK_ATTRIBUTION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_remediation_v0.1.0/P79_010_WEBVIEW2_NETWORK_ATTRIBUTION.md) |
 | WebView2 child first-run observation | **`1`** TLS conn `150.171.22.17:443` / `config.edge.skype.com` (PID `2648`, `Profile1_FirstRun`); earlier Audit Run 1 saw `login.live.com` (PID `2164`) | [P79_010_WEBVIEW2_NETWORK_ATTRIBUTION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/phase_7_9_remediation_v0.1.0/P79_010_WEBVIEW2_NETWORK_ATTRIBUTION.md) |
@@ -48,11 +48,11 @@
 
 ---
 
-## 4. Why PFP Does Not Permit Unilateral Self-Release Here
+## 4. Why Internal Governance Does Not Permit Unilateral Self-Release Here
 
-Under [docs/PFP_AUTHORITY_MATRIX.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/PFP_AUTHORITY_MATRIX.md) (`No False Compliance Gate` & `Security Compliance Gate`):
+Under [docs/internal-governance-matrix.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/internal-governance-matrix.md) (`No False Compliance Gate` & `Security Compliance Gate`):
 1. `P79-010` is an authoritative Phase 7.9 gate whose current verified status is `BLOCKED_ENVIRONMENT`.
-2. Reclassifying `P79-010` as "Level 2 only" *without* explicit project-owner approval would silently weaken an active gate and violate PFP authority rules.
+2. Reclassifying `P79-010` as "Level 2 only" *without* explicit project-owner approval would silently weaken an active gate and violate internal governance authority rules.
 3. The engineering agent MUST prepare a formal waiver proposal — **never approve its own waiver**.
 
 ---

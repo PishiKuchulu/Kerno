@@ -15,7 +15,7 @@
 | 6 | `WebView2Loader.dll` co-located beside `kerno-desktop.exe` | **`True` PASS** |
 | 7–8 | `release/README.md`, `release/RELEASE_NOTES.md`, `docs/INSTALLATION.md` current with `config.edge.skype.com:443`, `WAIVER-P79-010-CORE-L1-v0.1.0`, `10.0.19045` | **`3 / 3` PASS** |
 | 9 | GGUF model files in workspace (excl. `node_modules`/`target`/`.git`) | **`0` PASS** |
-| 10 | PFP runtime hits across `release/`, `crates/`, `apps/`, `Cargo.toml` | **`0` PASS** |
+| 10 | internal-governance runtime hits across `release/`, `crates/`, `apps/`, `Cargo.toml` | **`0` PASS** |
 
 ---
 
@@ -28,7 +28,7 @@
 | Duplicate archive entries | **`0` (`[]`)** |
 | Absolute paths, drive letters, backslashes, or `..` traversal | **`0` (`[]`)** |
 | Symbolic link entries (`S_ISLNK`) | **`0` (`[]`)** |
-| Forbidden/dev files (`.gguf`, `.sqlite`, `.db`, `.pdb`, `node_modules`, `/target/`, `pfp_generator`, `.env`, `.git/`, dotfiles) | **`0` (`[]`)** |
+| Forbidden/dev files (`.gguf`, `.sqlite`, `.db`, `.pdb`, `node_modules`, `/target/`, `internal_governance_generator`, `.env`, `.git/`, dotfiles) | **`0` (`[]`)** |
 | Dual-build reproducibility (Build #1 == Build #2) | **`true`** (`7,695,026` B, SHA-256 `2b4d2cb3a15ef25ea1b82818e0875fc68842b2a941db6ac7d7adea6f81d52035`) |
 | Repro temp directory cleanup (`%TEMP%\KernoP710ReproCheck`) | **`true`** |
 

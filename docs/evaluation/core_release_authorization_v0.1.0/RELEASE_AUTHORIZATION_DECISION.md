@@ -3,7 +3,7 @@
 **Document ID:** `RELEASE_AUTHORIZATION_DECISION`  
 **Decision Date:** `2026-12-28`  
 **Waiver Reference:** `WAIVER-P79-010-CORE-L1-v0.1.0` (`APPROVED`)  
-**PFP Authority Verdict:** `SUFFICIENT_UNDER_PFP_V5_8_0`
+**Internal Governance Authority Verdict:** `SUFFICIENT_UNDER_INTERNAL_GOVERNANCE`
 
 ---
 
@@ -19,7 +19,7 @@
 
 | Condition | Status | Evidence |
 |---|---|---|
-| Waiver validly approved under PFP | **PASS** | [PFP_AUTHORITY_VERIFICATION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/PFP_AUTHORITY_VERIFICATION.md), [WAIVER_FINAL_APPROVAL_RECORD.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/WAIVER_FINAL_APPROVAL_RECORD.md) |
+| Waiver validly approved under internal governance | **PASS** | [INTERNAL_GOVERNANCE_VERIFICATION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/INTERNAL_GOVERNANCE_VERIFICATION.md), [WAIVER_FINAL_APPROVAL_RECORD.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/WAIVER_FINAL_APPROVAL_RECORD.md) |
 | Approved scope strictly respected | **PASS** | Kerno `0.1.0` `KERNO_CORE` staged portable release on Windows 10 Pro `10.0.19045` `x86_64` ONLY |
 | All applicable Core Offline release gates pass | **PASS** | `19 PASS | 0 FAIL | 1 WAIVED_WITH_APPROVED_SCOPE_EXCEPTION (P79-010 Core L1 only)` ([FINAL_RELEASE_REQUALIFICATION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/FINAL_RELEASE_REQUALIFICATION.md)) |
 | Mandatory public user disclosures present (7/7) | **PASS** | [PUBLIC_RELEASE_DISCLOSURE_VERIFICATION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/PUBLIC_RELEASE_DISCLOSURE_VERIFICATION.md) |

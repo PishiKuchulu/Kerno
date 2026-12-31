@@ -4,7 +4,7 @@
 **Operating Configuration:** `KERNO_CORE` (Standalone Offline Rust Core Edition — Zero GGUF, Zero `llama.cpp`, Zero Cloud AI, Zero Mocks)  
 **Target Platform Verified:** Windows 11 x64 (`x86_64-pc-windows-gnu`, `rustc 1.100.1`, Intel Core i7-4610M 2C/4T, 7.91 GB RAM)  
 **Evaluation Date:** 2026-12-26  
-**Governance:** Project Governance Framework (PFP) preserved intact  
+**Governance:** Project Governance Framework preserved intact  
 
 ---
 
@@ -71,7 +71,7 @@ Full traceability is recorded in `DEFECT_TRACEABILITY_MAP.md`. All eight defect 
 | `command-desktop` | `src-tauri/src/lib.rs`, `src/contracts.ts`, `src/ipc/client.ts`, `src/views/AssistantView.tsx` | Optional `session_id` on `PlanIpcRequest`, `reset_conversation_session` Tauri command, session UUID lifecycle in Assistant UI |
 | `data/` & `tests/` | `data/intents/intent_registry.json`, `data/synonyms/bilingual_synonyms.json`, `tests/integration/phase7_intelligence_remediation.rs` (new) | Bilingual synonym expansion, registry refinements, permanent Phase 7 Rust regression & real-sandbox tests |
 
-No new crates or external runtime dependencies were added. Acyclic hexagonal workspace boundaries and PFP governance remain 100% intact.
+No new crates or external runtime dependencies were added. Acyclic hexagonal workspace boundaries and internal governance remain 100% intact.
 
 ---
 

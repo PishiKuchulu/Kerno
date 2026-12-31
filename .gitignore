@@ -31,7 +31,7 @@ models/weights/
 *.local.toml
 
 # Governance reference archive kept locally outside versioned app source
-/PFP_GENERATOR_V5_8_0.zip
+/*.zip
 
 # OS & editor files
 %SystemDrive%/

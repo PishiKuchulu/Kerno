@@ -13,6 +13,6 @@
 | `P78-009` | Zero regression across 12 frozen historical CLI suites (`1,899` cases) | `1,896 / 1,899 (99.84%)` (up from `1,895 / 1,899`), `P0 = 0`, `llm_invoked = 0` | **PASS** |
 | `P78-010` | Static, build, Rust, frontend, and determinism gates pass | `fmt` EXIT 0, `clippy -D warnings` EXIT 0, `cargo test --workspace` `118/118`, `tsc` EXIT 0, Vitest `5/5`, Release build EXIT 0, determinism `2,000/2,000` (UUID-canonical) | **PASS** |
 | `P78-011` | Real Windows file & directory Symbolic Link verification | Unmodified `run_windows_symlink_audit.py`: **`10/10 PASS`**; extended audit: **`16/16 PASS`** (`all_intact = true`); Rust test **`ok`** | **PASS** |
-| `P78-012` | PFP governance cleanliness, artifact hygiene, zero GGUF/LLM/mocks | `PFP_RUNTIME_HITS = 0`, `GGUF_BIN_FILES = 0`, `llm_invoked = 0` across 4,427 CLI calls, temp dirs removed | **PASS** |
+| `P78-012` | internal governance cleanliness, artifact hygiene, zero GGUF/LLM/mocks | `GOVERNANCE_RUNTIME_HITS = 0`, `GGUF_BIN_FILES = 0`, `llm_invoked = 0` across 4,427 CLI calls, temp dirs removed | **PASS** |
 
 **Overall Verdict:** **`PHASE_7_8_COMPLETE`** *(Windows x86_64 `KERNO_CORE` scope; Phase 8 NOT authorized automatically).*

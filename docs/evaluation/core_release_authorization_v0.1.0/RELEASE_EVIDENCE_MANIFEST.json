@@ -15,7 +15,7 @@
     "approval_date": "2026-12-28",
     "approval_source": "Explicit project-owner authorization provided in the active project conversation",
     "digital_signature_claimed": false,
-    "pfp_authority_verdict": "SUFFICIENT_UNDER_PFP_V5_8_0",
+    "governance_authority_verdict": "SUFFICIENT_UNDER_INTERNAL_GOVERNANCE",
     "original_proposal": {
       "path": "docs/evaluation/dual_offline_policy_v0.1.0/P79_010_WAIVER_PROPOSAL.md",
       "size_bytes": 6802,
@@ -53,7 +53,7 @@
     "binaries_unchanged": "4/4",
     "webview2_loader_colocated": true,
     "public_disclosures_verified": "21/21",
-    "pfp_runtime_dependencies": 0,
+    "governance_runtime_dependencies": 0,
     "core_gguf_files": 0,
     "immutable_baseline_preserved": "527/527",
     "dual_offline_policy_preserved": "12/12"
@@ -156,7 +156,7 @@
       "sha256": "9f70d34a1bba58ae5d002ce659a1dc2efcc2f42fdb933e4c347ce334d0f327b1"
     },
     {
-      "file": "PFP_AUTHORITY_VERIFICATION.md",
+      "file": "INTERNAL_GOVERNANCE_VERIFICATION.md",
       "size_bytes": 3605,
       "sha256": "9415be0a6409a46fb46332afb049d390df16282a1f8b675fe371e710de967f44"
     },

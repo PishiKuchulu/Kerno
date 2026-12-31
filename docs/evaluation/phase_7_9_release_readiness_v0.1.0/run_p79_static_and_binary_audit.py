@@ -145,8 +145,8 @@ def parse_pe_and_manifests(rel_path: str) -> dict:
     # Binary security marker checks (supplementary to behavioral tests!)
     markers = {
         "localhost:1420": len(re.findall(rb"localhost:1420", data)),
-        "PFP_GENERATOR": len(re.findall(rb"PFP_GENERATOR", data, re.I)),
-        "PFP_AUTHORITY": len(re.findall(rb"PFP_AUTHORITY", data, re.I)),
+        "INTERNAL_GOVERNANCE_GENERATOR": len(re.findall(rb"INTERNAL_GOVERNANCE_GENERATOR", data, re.I)),
+        "INTERNAL_GOVERNANCE_AUTHORITY": len(re.findall(rb"INTERNAL_GOVERNANCE_AUTHORITY", data, re.I)),
         "openai_api": len(re.findall(rb"api\.openai\.com", data, re.I)),
         "anthropic_api": len(re.findall(rb"api\.anthropic\.com", data, re.I)),
         "sk_live_or_key": len(re.findall(rb"sk-[A-Za-z0-9]{20,}", data)),
@@ -233,16 +233,16 @@ def audit_supply_chain() -> dict:
     caps = json.loads((REPO / "apps/command-desktop/src-tauri/capabilities/default.json").read_text(encoding="utf-8"))
     # Scan build.rs files across repo
     build_scripts = sorted(p.relative_to(REPO).as_posix() for p in REPO.rglob("build.rs") if "target" not in p.parts and "node_modules" not in p.parts)
-    # PFP runtime scan
-    pfp_hits = []
+    # internal-governance runtime scan
+    governance_hits = []
     for folder in ("crates", "apps", "tests"):
         for fp in (REPO / folder).rglob("*"):
             if "node_modules" in fp.parts or "target" in fp.parts or not fp.is_file():
                 continue
             if fp.suffix in (".rs", ".ts", ".tsx", ".toml", ".json"):
                 txt = fp.read_text(encoding="utf-8", errors="ignore")
-                if any(tok in txt for tok in ("PFP_GENERATOR", "PFP_AUTHORITY", "PFP_GATE_REGISTRY")):
-                    pfp_hits.append(fp.relative_to(REPO).as_posix())
+                if any(tok in txt for tok in ("INTERNAL_GOVERNANCE_GENERATOR", "INTERNAL_GOVERNANCE_AUTHORITY", "INTERNAL_GATE_REGISTRY")):
+                    governance_hits.append(fp.relative_to(REPO).as_posix())
 
     # GGUF/model weights scan
     gguf_files = [
@@ -261,7 +261,7 @@ def audit_supply_chain() -> dict:
         "tauri_csp": tauri_conf.get("app", {}).get("security", {}).get("csp"),
         "tauri_with_global_tauri": tauri_conf.get("app", {}).get("withGlobalTauri"),
         "tauri_capabilities_permissions": caps.get("permissions"),
-        "pfp_runtime_hits": pfp_hits,
+        "governance_runtime_hits": governance_hits,
         "gguf_or_model_files": gguf_files,
     }
 
@@ -292,7 +292,7 @@ def main() -> None:
         print(f"  {row['path']}: sha256sums={row['sha256sums_match']} | release_manifest={row['release_manifest_match']}")
 
     supply = audit_supply_chain()
-    print(f"SUPPLY_CHAIN: pkgs={supply['total_locked_packages']} http_client={supply['has_http_client_crate']} updater={supply['has_updater_crate']} pfp_hits={len(supply['pfp_runtime_hits'])} gguf={len(supply['gguf_or_model_files'])}")
+    print(f"SUPPLY_CHAIN: pkgs={supply['total_locked_packages']} http_client={supply['has_http_client_crate']} updater={supply['has_updater_crate']} governance_hits={len(supply['governance_runtime_hits'])} gguf={len(supply['gguf_or_model_files'])}")
 
     out_data = {
         "timestamp": datetime.now(timezone.utc).isoformat(),

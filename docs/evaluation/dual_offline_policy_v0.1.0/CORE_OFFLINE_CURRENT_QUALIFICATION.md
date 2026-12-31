@@ -54,7 +54,7 @@ Additional doc verified unchanged: `docs/INSTALLATION.md` (`6,673` B, SHA-256 `2
 
 - **Phase 7.9 Remediation Gates:** `19 PASS` (`P79-001`–`009`, `P79-011`–`020`), `0 FAIL`, `1 BLOCKED_ENVIRONMENT` (`P79-010`).
 - **Automated Tests:** `cargo fmt --check` exit `0`; `cargo clippy --offline -D warnings` exit `0`; `cargo test --workspace --offline` **`118/118`** (`41` suites); `tsc --noEmit` exit `0`; Vitest **`5/5`**.
-- **Artifact & Governance Hygiene:** `527/527` immutable files unchanged; **`PFP_HITS = 0`** in runtime source; **`GGUF = 0`** in Core release.
+- **Artifact & Governance Hygiene:** `527/527` immutable files unchanged; **`GOVERNANCE_HITS = 0`** in runtime source; **`GGUF = 0`** in Core release.
 - **Disclosed Third-Party Runtime Behavior:** Child `msedgewebview2.exe` (`158.0.4370.33`) initiated `1` TLS connection (`150.171.22.17:443` / `config.edge.skype.com`) on `Profile1_FirstRun` (and `login.live.com` in earlier Phase 7.9 Audit Run 1). Classified **`WEBVIEW2_RUNTIME_INITIATED`**. Details in [WEBVIEW2_RUNTIME_POLICY.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/dual_offline_policy_v0.1.0/WEBVIEW2_RUNTIME_POLICY.md).
 
 ---
@@ -66,6 +66,6 @@ Additional doc verified unchanged: `docs/INSTALLATION.md` (`6,673` B, SHA-256 `2
 | Does Kerno `0.1.0` satisfy **Level 1 (Core Offline)** technical requirements on Windows 10 Pro `10.0.19045` x86_64? | **Yes** (with item #15 noting OS airgap test was not executed and third-party WebView2 disclosure required). |
 | Does Kerno `0.1.0` satisfy **Level 2 (Strict Offline)**? | **NO — `NOT_IMPLEMENTED` / `NOT_QUALIFIED`.** |
 | Are Windows 11, Linux, or macOS natively qualified? | **NO — unverified / `BLOCKED_ENVIRONMENT`.** |
-| What is the current formal PFP release status? | **`CORE_RELEASE_BLOCKED`** — because `P79-010` remains `BLOCKED_ENVIRONMENT` and has neither been closed by an OS airgap test nor formally waived by the project owner. |
+| What is the current formal internal governance release status? | **`CORE_RELEASE_BLOCKED`** — because `P79-010` remains `BLOCKED_ENVIRONMENT` and has neither been closed by an OS airgap test nor formally waived by the project owner. |
 
 *Note on UI wording gap for future implementation:* The current Desktop sidebar (`apps/command-desktop/src/App.tsx`) displays a generic `"Offline-First"` badge (`WifiOff` icon). It does **not** claim `"Air-Gapped"` or `"Strict Offline"`, which is compliant with Level 1 non-deception, but future work specified in [USER_EXPERIENCE_SPECIFICATION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/dual_offline_policy_v0.1.0/USER_EXPERIENCE_SPECIFICATION.md) should replace it with the explicit Rust-authoritative `OFFLINE_CORE_ACTIVE` state and WebView2 disclosure.

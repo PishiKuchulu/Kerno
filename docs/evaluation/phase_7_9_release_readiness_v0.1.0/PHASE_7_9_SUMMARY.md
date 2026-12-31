@@ -27,7 +27,7 @@
 - **Bit-for-bit Code/Data Correspondence:** Clean-slate offline rebuild matches exact byte sizes (`6,412,288` B and `10,220,032` B) with **only 5 differing bytes** per binary — COFF `TimeDateStamp` (`0x88..0x8A`) and PE `CheckSum` (`0xD8..0xD9`).
 - **MinGW `.rsrc` Warning Proven Harmless:** 2 non-conflicting XML manifests in `kerno-desktop.exe` (`tauri-winres` Common-Controls `6.0.0.0` + `rustc` CRT `longPathAware` & `asInvoker`). `kerno.exe` has 0 warnings and 1 manifest.
 - **Portable First-Run & Isolation:** CLI exit codes `0/1/1/1/2/3/4`, SQLite `integrity=ok`, cross-profile isolation (`4` vs `0`), Desktop WebView2 init + EN↔FA RTL toggle + graceful close + relaunch ALL verified; developer profile untouched.
-- **Security Regressions:** Unmodified Windows symlink audit **`10/10 PASS`**, extended symlink audit **`16/16 PASS`** (`all_intact = true`), offline Rust workspace **`118/118`** (`41` suites), frontend `tsc` + Vitest **`5/5`**, `PFP_RUNTIME_HITS = 0`, `GGUF = 0`.
+- **Security Regressions:** Unmodified Windows symlink audit **`10/10 PASS`**, extended symlink audit **`16/16 PASS`** (`all_intact = true`), offline Rust workspace **`118/118`** (`41` suites), frontend `tsc` + Vitest **`5/5`**, `GOVERNANCE_RUNTIME_HITS = 0`, `GGUF = 0`.
 - **Preservation:** **`501 / 501`** baseline files verified unchanged post-audit (`0` missing, `0` mismatches).
 
 ---

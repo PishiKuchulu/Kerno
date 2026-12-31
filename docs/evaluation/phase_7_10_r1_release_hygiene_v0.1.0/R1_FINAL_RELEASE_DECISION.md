@@ -37,7 +37,7 @@
 | `R1-018` | Clean extraction verified | Extract to `%TEMP%\KernoR1Extracted` | `R1_CHECKSUM_VERIFICATION.md` | `24/24` hashes & exact file list match | **PASS** | Temp cleaned afterward |
 | `R1-019` | Rust & frontend regression tests passed | Live CLI test commands | `R1_REGRESSION_TEST_REPORT.md` | `fmt` `0`, `clippy` `0`, `118/118` Rust (`41` suites), `tsc` `0`, Vitest `5/5`, build `0` | **PASS** | Pre-existing harmless MinGW `.rsrc` warning |
 | `R1-020` | Clean-package CLI & Desktop runtime checks passed | Live isolated first-run & relaunch | `R1_RUNTIME_VERIFICATION.md` | `13/13` CLI cmds + Desktop launch/EN↔FA/close/relaunch, SQLite `ok`, dev DB untouched | **PASS** | WebView2 first-run DNS `config.edge.skype.com`; relaunch `0` |
-| `R1-021` | Governance & historical preservation verified | Post-run SHA-256 & PFP/GGUF scan | `R1_REGRESSION_TEST_REPORT.md` | `527/527` immutable, `7/7` auth, `PFP_HITS=0`, `GGUF=0` | **PASS** | Waiver scope unchanged |
+| `R1-021` | Governance & historical preservation verified | Post-run SHA-256 & governance/GGUF scan | `R1_REGRESSION_TEST_REPORT.md` | `527/527` immutable, `7/7` auth, `GOVERNANCE_HITS=0`, `GGUF=0` | **PASS** | Waiver scope unchanged |
 
 **Totals:** **`21 PASS | 0 FAIL | 0 BLOCKED`**
 

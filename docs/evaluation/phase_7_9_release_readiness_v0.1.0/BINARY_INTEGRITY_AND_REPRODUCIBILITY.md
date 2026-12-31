@@ -20,7 +20,7 @@
 ### Static Binary Marker Check (Supplementary to Behavioral Tests)
 | Marker | `kerno.exe` | `kerno-desktop.exe` | `WebView2Loader.dll` | Assessment |
 |---|---:|---:|---:|---|
-| `PFP_GENERATOR` / `PFP_AUTHORITY` | `0` | `0` | `0` | Clean — zero PFP runtime contamination |
+| `INTERNAL_GOVERNANCE_GENERATOR` / `INTERNAL_GOVERNANCE_AUTHORITY` | `0` | `0` | `0` | Clean — zero internal-governance runtime contamination |
 | `api.openai.com` / `api.anthropic.com` | `0` | `0` | `0` | Clean — zero cloud AI endpoints |
 | `sk-*` / `ghp_*` token patterns | `0` | `0` | `0` | Clean — zero hardcoded credentials |
 | `localhost:1420` | `0` | `1` | `0` | Serialized `build.devUrl` in `tauri.conf.json` (unused under `custom-protocol`; confirmed by live offline launch) |

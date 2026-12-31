@@ -21,5 +21,5 @@
 # **`CORE_RELEASE_BLOCKED`** *(sole remaining release blocker: `P79-010` `BLOCKED_ENVIRONMENT`)*
 
 - **19 / 20** Phase 7.9 gates now **`PASS`** (`17` prior + `P79-003` + `P79-016`), **`0 FAIL`**, **`1 BLOCKED_ENVIRONMENT` (`P79-010`)**.
-- All **`527 / 527`** immutable files unchanged; **`118 / 118`** Rust tests (`41` suites); **`5 / 5`** frontend tests; `PFP_HITS = 0`; `GGUF = 0`.
+- All **`527 / 527`** immutable files unchanged; **`118 / 118`** Rust tests (`41` suites); **`5 / 5`** frontend tests; `GOVERNANCE_HITS = 0`; `GGUF = 0`.
 - **No Phase 8 work started.**

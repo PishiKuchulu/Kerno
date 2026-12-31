@@ -22,8 +22,8 @@ Staged release binaries were **NOT** overwritten by the validation rebuild.
 
 Exact byte sizes match (`+0` B diff). Different SHA-256 digests are expected because `CARGO_TARGET_DIR` differed (`%TEMP%\KernoCleanupVerifyTarget` vs `target/`) and PE/COFF binaries linked with MinGW-w64 embed build timestamps/paths.
 
-## Core-Only & PFP Runtime Hygiene
+## Core-Only & Internal-Governance Runtime Hygiene
 - `doctor`: `product_name = "Kerno"`, `operating_configuration = "kerno_core"`, `core_ready = true`, `model_status.state = "not_installed"`.
 - `interpret "Show system information."`: `route = "fast_nlp"`, `status = "interpreted"`, `intent = "system.info"`, `llm_invoked = false`.
-- `PFP_RUNTIME_HITS = 0` across `crates/`, `apps/`, and `Cargo.toml`.
+- `GOVERNANCE_RUNTIME_HITS = 0` across `crates/`, `apps/`, and `Cargo.toml`.
 - Zero `.gguf` / model weight files present anywhere in the workspace.

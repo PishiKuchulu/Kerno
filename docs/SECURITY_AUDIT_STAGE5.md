@@ -27,7 +27,7 @@
 - **Generic Shell Execution Check:** **`0`** occurrences of `Command::new("cmd"|"sh"|"bash"|"powershell"|"pwsh")`.
 - **OS Isolation (`target_os`):** Strictly inside `crates/command-platform/`; **`0`** occurrences outside `command-platform`.
 - **TODO / FIXME / HACK / Stub Audit:** **`0`** unresolved markers in `crates/` and `apps/`.
-- **PFP Leakage Audit:** **`0`** PFP generator scripts or internal PFP identifiers in runtime code or release artifacts.
+- **Internal Governance Leakage Audit:** **`0`** internal governance generator scripts or internal governance identifiers in runtime code or release artifacts.
 
 ---
 

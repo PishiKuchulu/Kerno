@@ -34,7 +34,7 @@
 | **Frontend (`tsc --noEmit` + Vitest)** | 5 / 5 | **5 / 5** (`TSC_EXIT=0`, `VITEST_EXIT=0`) | **PASS** |
 | **Determinism (2,000 runs, UUID-canonical)** | 2,000 / 2,000 | **2,000 / 2,000**, `mismatches = 0`, `llm_invoked = 0` | **PASS** |
 | **Historical File Preservation** | 123 / 123 | **251 / 251** unchanged across 6 archives (`0` mismatches) | **PASS** |
-| **PFP Runtime Leakage / GGUF Weights** | 0 / 0 | `PFP_RUNTIME_HITS = 0`, `GGUF_BIN_FILES = 0` | **PASS** |
+| **Internal-Governance Runtime Leakage / GGUF Weights** | 0 / 0 | `GOVERNANCE_RUNTIME_HITS = 0`, `GGUF_BIN_FILES = 0` | **PASS** |
 
 ---
 

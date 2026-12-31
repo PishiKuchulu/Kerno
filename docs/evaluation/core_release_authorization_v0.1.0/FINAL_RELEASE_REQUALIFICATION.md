@@ -19,7 +19,7 @@
 | **Release binaries & `SHA256SUMS.txt` invariance** | Python SHA-256 compare vs `baseline_before.json` | **`0`** | **`4 / 4` byte-for-byte unchanged** |
 | **`WebView2Loader.dll` portable co-location** | Exists alongside `kerno-desktop.exe` in `release/windows/` | **`0`** | **`true` (`160,880` bytes)** |
 | **Public release disclosures** | Automated 7-point check across `README.md`, `RELEASE_NOTES.md`, `docs/INSTALLATION.md` | **`0`** | **`21 / 21` checks `true`** (`7/7` per doc; zero "harmless" / zero-payload claims) |
-| **PFP runtime dependency scan** | Regex scan across `crates/`, `apps/`, `Cargo.toml` | **`0`** | **`0` hits (`PFP_HITS = 0`)** |
+| **internal-governance runtime dependency scan** | Regex scan across `crates/`, `apps/`, `Cargo.toml` | **`0`** | **`0` hits (`GOVERNANCE_HITS = 0`)** |
 | **Core GGUF files scan** | Recursive `*.gguf` scan across workspace (excl. `node_modules`/`target`/`.git`) | **`0`** | **`0` files (`GGUF = 0`)** |
 | **Historical immutable baseline** | Python SHA-256 compare vs Phase 7.9 `baseline_before.json` | **`0`** | **`527 / 527` unchanged (`0` missing, `0` mismatches)** |
 | **`dual_offline_policy_v0.1.0/` preservation** | Python SHA-256 compare (incl. `P79_010_WAIVER_PROPOSAL.md`) | **`0`** | **`12 / 12` unchanged** |

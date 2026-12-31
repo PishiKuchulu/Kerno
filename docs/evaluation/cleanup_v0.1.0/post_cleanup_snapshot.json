@@ -36,7 +36,7 @@
         "files": 68
       },
       {
-        "name": "PFP_GENERATOR_V5_8_0.zip",
+        "name": "internal-governance-archive.zip",
         "bytes": 475487,
         "gib": 0.0004,
         "files": 1
@@ -689,7 +689,7 @@
       {
         "bytes": 475487,
         "mib": 0.45,
-        "path": "PFP_GENERATOR_V5_8_0.zip"
+        "path": "internal-governance-archive.zip"
       },
       {
         "bytes": 459055,

@@ -5,7 +5,7 @@
 **Final Waiver Status:** **`APPROVED`**  
 **Approval Date:** `2026-12-28`  
 **Approval Source:** Explicit project-owner authorization provided in the active project conversation ([OWNER_APPROVAL_RECORD.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/OWNER_APPROVAL_RECORD.md))  
-**PFP Authority Determination:** **`SUFFICIENT_UNDER_PFP_V5_8_0`** ([PFP_AUTHORITY_VERIFICATION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/PFP_AUTHORITY_VERIFICATION.md))
+**Internal Governance Authority Determination:** **`SUFFICIENT_UNDER_INTERNAL_GOVERNANCE`** ([INTERNAL_GOVERNANCE_VERIFICATION.md](file:///C:/Users/Farzad/Desktop/Kerno/docs/evaluation/core_release_authorization_v0.1.0/INTERNAL_GOVERNANCE_VERIFICATION.md))
 
 ---
 

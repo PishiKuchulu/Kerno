@@ -25,7 +25,7 @@
 - Establish acyclic 14-member Cargo workspace with pinned stable Rust toolchain and strict lints.
 - Define all canonical shared types (`command-core`), versioned JSON schemas (`data/schemas/`), and explicit module contracts.
 - Implement minimal buildable baselines for config, i18n/Persian normalization, security policy enforcement, SQLite audit storage, local model manifest/SHA-256 verification, shared `command-app` facade, CLI, and Desktop IPC bridge + TypeScript contract scaffold.
-- Publish normative engineering documents, 7 ADRs, PFP authority mapping, traceability matrix, tests, and cross-platform GitHub Actions CI.
+- Publish normative engineering documents, 7 ADRs, internal governance authority mapping, traceability matrix, tests, and cross-platform GitHub Actions CI.
 
 **Explicit Stage 1 Non-Goals (Deferred to Later Stages):**
 - Full bilingual NLP grammar coverage and entity extractors (Stage 2).

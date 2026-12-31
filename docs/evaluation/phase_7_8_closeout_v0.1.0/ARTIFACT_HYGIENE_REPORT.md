@@ -2,7 +2,7 @@
 
 | Check | Result | Evidence |
 |---|---|---|
-| **PFP Governance Separation** | **PASS** | `PFP_RUNTIME_HITS = 0` across `crates/**/src/*.rs`, `apps/**/src/*.ts`, `apps/**/src/*.tsx`, and `Cargo.toml` |
+| **Internal Governance Separation** | **PASS** | `GOVERNANCE_RUNTIME_HITS = 0` across `crates/**/src/*.rs`, `apps/**/src/*.ts`, `apps/**/src/*.tsx`, and `Cargo.toml` |
 | **No GGUF / Model Weights** | **PASS** | `GGUF_BIN_FILES = 0` outside `target/` and `node_modules/` |
 | **No Cloud AI / External Inference** | **PASS** | `llm_invoked = 0` across all `4,427` evaluated CLI requests |
 | **No Secrets / Plaintext Credentials** | **PASS** | Credential refusal emits 0 steps; SQLite history check verified zero `key=clear` leakage |

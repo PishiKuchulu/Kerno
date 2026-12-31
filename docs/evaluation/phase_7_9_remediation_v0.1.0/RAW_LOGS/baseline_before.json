@@ -62,7 +62,7 @@
       "size_bytes": 1077,
       "sha256": "6c0425b2a2b5705b455834f7ed81ad0a1b77f38a6e4782e0cd850a55a92e8ee0"
     },
-    "PFP_GENERATOR_V5_8_0.zip": {
+    "internal-governance-archive.zip": {
       "size_bytes": 475487,
       "sha256": "aa637b2f81bc01bb85f162001e868ad61cda477ce3033b30f5ff553f3088dbb1"
     },
@@ -646,7 +646,7 @@
       "size_bytes": 4682,
       "sha256": "2dc0c15f974dc7b2ff8a1e1c3c067167c6f1de79e7b5a1f8fcaaa914ad42a870"
     },
-    "docs/PFP_AUTHORITY_MATRIX.md": {
+    "docs/internal-governance-matrix.md": {
       "size_bytes": 11621,
       "sha256": "da8b300fd62e4865c3a3e426318634b3b41d9be7909ea80845696f6f97d8cd5b"
     },

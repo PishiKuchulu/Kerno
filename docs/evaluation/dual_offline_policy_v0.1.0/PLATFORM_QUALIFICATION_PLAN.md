@@ -2,7 +2,7 @@
 
 **Document ID:** `PLATFORM_QUALIFICATION_PLAN`  
 **Policy Version:** `0.1.0`  
-**Governance Rule:** Per PFP `No False Compliance Gate`, **cross-compilation, static inspection, or emulation NEVER substitutes for native runtime qualification.**
+**Governance Rule:** Per the internal `No False Compliance Gate`, **cross-compilation, static inspection, or emulation NEVER substitutes for native runtime qualification.**
 
 ---
 

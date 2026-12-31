@@ -2,7 +2,7 @@
 
 > **STATUS: `PROPOSED — NOT APPROVED`**  
 > **This document is a formal waiver PROPOSAL only. A proposed waiver is NOT an approved waiver.**  
-> **Approval Authority:** Explicit decision required from the **Project Owner / PFP Governance Authority**. No AI agent or implementation step may self-approve this waiver.
+> **Approval Authority:** Explicit decision required from the **Project Owner / Internal Governance Authority**. No AI agent or implementation step may self-approve this waiver.
 
 ---
 
@@ -26,7 +26,7 @@
 - **Original `P79-010` Status:** `BLOCKED_ENVIRONMENT` because:
   1. True OS-level airgap testing (NIC disconnected / Windows Firewall outbound block) was **not** executed on the development host without explicit owner/admin authorization.
   2. When running on a live-internet host, Microsoft's OS-hosted **`msedgewebview2.exe`** (`158.0.4370.33`) child `NetworkService` process initiates first-run Microsoft TLS connections even when Kerno's own Rust binaries make zero network calls.
-- **Why Required:** Under `docs/PFP_AUTHORITY_MATRIX.md` (`No False Compliance Gate`), `P79-010` may **not** be silently redefined, ignored, or marked `PASS` without either executing the airgap test or approving a scoped, time-bounded governance waiver.
+- **Why Required:** Under the internal governance matrix (`No False Compliance Gate`), `P79-010` may **not** be silently redefined, ignored, or marked `PASS` without either executing the airgap test or approving a scoped, time-bounded governance waiver.
 
 ---
 
@@ -46,7 +46,7 @@
    - `Profile1_SecondRun_Relaunch`: `0` remote TCP, `0` new DNS entries.
    - `Profile2_FirstRun`: `0` remote TCP within 18s window; CRL/Edge DNS entries observed.
    - Earlier Phase 7.9 Audit Run 1: `msedgewebview2.exe` PID `2164` → `150.171.22.17:443` / `login.live.com`.
-4. **All Other Release Gates Pass:** `19/20` Phase 7.9 gates `PASS`, `0 FAIL`, `118/118` Rust offline tests, `5/5` Vitest frontend tests, `527/527` immutable files unchanged, `PFP_HITS = 0`, `GGUF = 0`.
+4. **All Other Release Gates Pass:** `19/20` Phase 7.9 gates `PASS`, `0 FAIL`, `118/118` Rust offline tests, `5/5` Vitest frontend tests, `527/527` immutable files unchanged, `GOVERNANCE_HITS = 0`, `GGUF = 0`.
 
 ---
 
@@ -70,7 +70,7 @@
 
 ---
 
-## 6. Project Owner / PFP Governance Authority Decision Block
+## 6. Project Owner / Internal Governance Authority Decision Block
 
 *(Leave blank until explicitly executed by the authorized Project Owner.)*
 

@@ -26,5 +26,5 @@
 - `target/`, `node_modules/`, build caches, PDB/debug symbols
 - Source code (`crates/`, `apps/`), audit scripts, test datasets
 - Historical evaluation archives (`docs/evaluation/`)
-- PFP governance archives (`PFP_GENERATOR_V5_8_0.zip`)
+- Internal governance archives (`internal-governance-archive.zip`)
 - GGUF model weights, local SQLite databases, developer profiles/configs

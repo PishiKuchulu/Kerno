@@ -23,7 +23,7 @@
 
 ## 2. Key Verification Results
 
-- **Pre-Packaging Integrity (`10/10`):** `release/RELEASE_MANIFEST.json` `9/9`, `release/SHA256SUMS.txt` `3/3` (`utf-8-sig`), 3 key binaries exact match, `WebView2Loader.dll` co-located, disclosures present, `GGUF = 0`, `PFP_HITS = 0`.
+- **Pre-Packaging Integrity (`10/10`):** `release/RELEASE_MANIFEST.json` `9/9`, `release/SHA256SUMS.txt` `3/3` (`utf-8-sig`), 3 key binaries exact match, `WebView2Loader.dll` co-located, disclosures present, `GGUF = 0`, `GOVERNANCE_HITS = 0`.
 - **ZIP Path Safety & Hygiene:** `crc_check_failed_entry = null`, sorted deterministic order, `0` duplicates, `0` bad/traversal paths, `0` symlinks, `0` forbidden/dev files.
 - **Clean-Directory Extraction:** **`11/11`** files extracted, exact file list match, **`11/11`** hashes match input, internal `PACKAGE_SHA256SUMS.txt` **`10/10`**.
 - **Extracted CLI First-Run:** **`13/13`** commands ran from extracted ZIP in isolated profile (`--help`, `--version`, `doctor --json`, `capabilities`, `interpret` EN/FA, `plan`, `preview`, `execute` read-only `0` / delete `3` / ambiguous `4` / Wi-Fi password safe zero-step refusal `1`, `history`); SQLite `integrity=ok` (`6` records).
