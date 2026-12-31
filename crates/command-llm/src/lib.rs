@@ -510,31 +510,39 @@ mod tests {
             "python3"
         };
 
-        let cfg = ModelConfig {
+        let ok_cfg = ModelConfig {
+            inference_timeout_ms: 10_000,
+            ..ModelConfig::default()
+        };
+        let timeout_cfg = ModelConfig {
             inference_timeout_ms: 500,
+            ..ModelConfig::default()
+        };
+        let cancel_cfg = ModelConfig {
+            inference_timeout_ms: 5_000,
             ..ModelConfig::default()
         };
 
         // 1. Real subprocess returning valid structured JSON
         let ok_backend = LlamaCppProcessBackend::with_subprocess_harness(
-            cfg.clone(),
+            ok_cfg.clone(),
             PathBuf::from(python),
             vec![
                 "-c".to_owned(),
                 r#"print('{"schema_version":"1.0.0","intent_id":"system.info","confidence":0.9,"requires_clarification":false,"clarification_question":null,"proposed_steps":[{"action_type":"query_system_info","arguments":{"aspect":"os_version"}}]}')"#.to_owned(),
             ],
         );
-        let boundary = LocalLlmBoundary::with_engine(cfg.clone(), Arc::new(ok_backend));
+        let boundary = LocalLlmBoundary::with_engine(ok_cfg, Arc::new(ok_backend));
         let prop = boundary.propose_structured_action(&sample_request())?;
         assert_eq!(prop.intent_id, "system.info");
 
         // 2. Real subprocess sleeping past timeout -> must kill child & return InferenceTimeout
         let slow_backend = LlamaCppProcessBackend::with_subprocess_harness(
-            cfg.clone(),
+            timeout_cfg.clone(),
             PathBuf::from(python),
             vec!["-c".to_owned(), "import time; time.sleep(5)".to_owned()],
         );
-        let slow_boundary = LocalLlmBoundary::with_engine(cfg, Arc::new(slow_backend));
+        let slow_boundary = LocalLlmBoundary::with_engine(timeout_cfg, Arc::new(slow_backend));
         let err = slow_boundary.propose_structured_action(&sample_request());
         assert!(matches!(
             err,
@@ -542,13 +550,19 @@ mod tests {
         ));
 
         // 3. Cooperative cancellation flag
+        let cancel_backend = LlamaCppProcessBackend::with_subprocess_harness(
+            cancel_cfg.clone(),
+            PathBuf::from(python),
+            vec!["-c".to_owned(), "import time; time.sleep(5)".to_owned()],
+        );
+        let cancel_boundary = LocalLlmBoundary::with_engine(cancel_cfg, Arc::new(cancel_backend));
         let cancel_flag = Arc::new(AtomicBool::new(false));
         let flag_clone = Arc::clone(&cancel_flag);
         std::thread::spawn(move || {
             std::thread::sleep(std::time::Duration::from_millis(80));
             flag_clone.store(true, Ordering::SeqCst);
         });
-        let cancel_err = slow_boundary.propose_with_metrics(&sample_request(), cancel_flag);
+        let cancel_err = cancel_boundary.propose_with_metrics(&sample_request(), cancel_flag);
         assert!(matches!(
             cancel_err,
             Err(IntelligenceError::InferenceCancelled)

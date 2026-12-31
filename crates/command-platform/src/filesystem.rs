@@ -50,18 +50,16 @@ pub fn resolve_known_directory(
 /// (`FILE_ATTRIBUTE_REPARSE_POINT = 0x0400`) using safe Rust std APIs only.
 #[must_use]
 pub fn is_symlink_or_reparse_point(meta: &fs::Metadata) -> bool {
-    if meta.file_type().is_symlink() {
-        return true;
-    }
     #[cfg(target_os = "windows")]
     {
         use std::os::windows::fs::MetadataExt;
         const FILE_ATTRIBUTE_REPARSE_POINT: u32 = 0x0400;
-        (meta.file_attributes() & FILE_ATTRIBUTE_REPARSE_POINT) != 0
+        meta.file_type().is_symlink()
+            || (meta.file_attributes() & FILE_ATTRIBUTE_REPARSE_POINT) != 0
     }
     #[cfg(not(target_os = "windows"))]
     {
-        false
+        meta.file_type().is_symlink()
     }
 }
 
@@ -209,10 +207,10 @@ pub fn search_files_bounded(
                     continue;
                 }
             }
-            if let Some(ref pat) = pat_filter {
-                if !name.to_lowercase().contains(pat) {
-                    continue;
-                }
+            if let Some(ref pat) = pat_filter
+                && !name.to_lowercase().contains(pat)
+            {
+                continue;
             }
 
             let size_bytes = meta.len();

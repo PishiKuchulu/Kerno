@@ -129,19 +129,18 @@ fn validate_step_arguments(step: &ProposedStep) -> Result<(), ModelError> {
 
     // Reject shell-injection / null-byte payloads in any string argument
     for (key, val) in args {
-        if let Some(s) = val.as_str() {
-            if s.contains('\0')
+        if let Some(s) = val.as_str()
+            && (s.contains('\0')
                 || s.contains("&&")
                 || s.contains("||")
                 || s.contains("; ")
                 || s.contains("$(")
-                || s.contains('`')
-            {
-                return Err(ModelError::SemanticProposalViolation(format!(
-                    "disallowed shell metacharacter or null byte in `{}.{key}`",
-                    step.action_type
-                )));
-            }
+                || s.contains('`'))
+        {
+            return Err(ModelError::SemanticProposalViolation(format!(
+                "disallowed shell metacharacter or null byte in `{}.{key}`",
+                step.action_type
+            )));
         }
     }
 
