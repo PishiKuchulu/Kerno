@@ -226,7 +226,13 @@ export function App({ api = tauriKernoApi }: AppProps) {
       <aside className="sidebar" aria-label="Primary Navigation">
         <div className="brand-header">
           <div className="brand-mark" aria-hidden="true">
-            K&gt;
+            <img
+              src="/kerno-icon.png"
+              alt=""
+              className="brand-mark-img"
+              width={34}
+              height={34}
+            />
           </div>
           <div className="brand-text">
             <div className="brand-title">{t.brandName}</div>
