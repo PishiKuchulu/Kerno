@@ -26,9 +26,9 @@
   - The tested subsequent relaunch of the same WebView2 profile produced zero external connections.
   - **Strict Offline (`Level 2`) is NOT part of this release** (`NOT_IMPLEMENTED` / `NOT_QUALIFIED`; `P79-010` remains `BLOCKED_ENVIRONMENT` for Strict Offline).
   - This release is qualified **only** for staged portable Kerno `0.1.0` `KERNO_CORE` on **Windows 10 Pro `10.0.19045` (`x86_64`)**.
-- **WebView2 Desktop Requirement (Two Separate Components):**
-  - **`WebView2Loader.dll`** (`160,880` bytes): Application-side loader library bundled in `release/windows/` — **must be kept in the same folder as `kerno-desktop.exe`**.
-  - **Microsoft Edge WebView2 Runtime**: Separately installed Windows system runtime component required to render the Desktop UI. `WebView2Loader.dll` does **not** replace the WebView2 Runtime.
+- **WebView2 Desktop Requirement:**
+  - **Microsoft Edge WebView2 Runtime**: Separately installed Windows system runtime component required to render the Desktop UI.
+  - No separate `WebView2Loader.dll` is needed or bundled: in the portable MSVC build the WebView2 loader is statically linked into `kerno-desktop.exe` (verified — the published binary has no `WebView2Loader.dll` import). Only some source builds (e.g. GNU toolchain) produce a standalone `WebView2Loader.dll`; if your build produces one, keep it in the same folder as `kerno-desktop.exe`.
 - **Optional Local AI (Not Bundled):** A user-provided `llama.cpp` CPU binary (`llama-cli` / `llama-completion`) and verified `.gguf` model weights (~1–2 GB RAM minimum for 0.5B–1.5B `Q4_K_M` models). Not required for `KERNO_CORE`.
 - **Source Build Toolchain (optional):** Stable Rust (`>= 1.85`), Cargo, and Node.js `>= 22`.
 
@@ -41,15 +41,13 @@
 1. Verify artifact integrity against `release/SHA256SUMS.txt` and `release/RELEASE_MANIFEST.json`:
    ```powershell
    Get-FileHash .\release\windows\kerno-desktop.exe -Algorithm SHA256
-   Get-FileHash .\release\windows\WebView2Loader.dll -Algorithm SHA256
    Get-FileHash .\release\cli\windows-x86_64\kerno.exe -Algorithm SHA256
    ```
-   Confirm all three digests match `release/SHA256SUMS.txt` and `release/RELEASE_MANIFEST.json`.
-2. Copy the files into a user-owned directory, **keeping `WebView2Loader.dll` in the same folder as `kerno-desktop.exe`**:
+   Confirm both digests match `release/SHA256SUMS.txt` and `release/RELEASE_MANIFEST.json`.
+2. Copy the files into a user-owned directory:
    ```text
    %LOCALAPPDATA%\Kerno\
      kerno-desktop.exe
-     WebView2Loader.dll
      kerno.exe
    ```
    Optionally add `%LOCALAPPDATA%\Kerno\` to your user `PATH` for CLI access.
@@ -73,7 +71,7 @@ cargo build --workspace --release --locked
 .\target\release\kerno.exe doctor
 ```
 
-*(Note: Keep `target\release\WebView2Loader.dll` alongside `kerno-desktop.exe` if copying the built Desktop binary elsewhere.)*
+*(Note: The MSVC build statically links the WebView2 loader, so no `WebView2Loader.dll` is produced or needed. If your toolchain does produce `target\release\WebView2Loader.dll`, keep it alongside `kerno-desktop.exe` when copying the built Desktop binary elsewhere.)*
 
 ---
 
@@ -105,9 +103,9 @@ Kerno **never** downloads model weights silently or sends user prompts to extern
 
 ## 6. Updating & Uninstallation
 
-- **Updating:** Replace `kerno-desktop.exe`, `WebView2Loader.dll`, and `kerno.exe` (or rebuild from source) after verifying the new `SHA256SUMS.txt` and `RELEASE_MANIFEST.json`. Existing SQLite databases (`kerno_desktop.sqlite` / `kerno_audit.sqlite`) migrate safely forward without overwriting history.
+- **Updating:** Replace `kerno-desktop.exe` and `kerno.exe` (or rebuild from source) after verifying the new `SHA256SUMS.txt` and `RELEASE_MANIFEST.json`. Existing SQLite databases (`kerno_desktop.sqlite` / `kerno_audit.sqlite`) migrate safely forward without overwriting history.
 - **Uninstallation:**
-  1. Remove `kerno-desktop.exe`, `WebView2Loader.dll`, and `kerno.exe` from their installation folder (and remove from `PATH` if added).
+  1. Remove `kerno-desktop.exe` and `kerno.exe` from their installation folder (and remove from `PATH` if added).
   2. Optionally remove `%APPDATA%\local.kerno.desktop\`, local `.toml` configs, and locally imported weights under `models/weights/`.
   3. Kerno installs no background services, no kernel drivers, and no scheduled elevation hooks.
 
@@ -115,7 +113,7 @@ Kerno **never** downloads model weights silently or sends user prompts to extern
 
 ## 7. Troubleshooting
 
-- **`WebView2Loader.dll was not found`:** Ensure `WebView2Loader.dll` is copied into the exact same directory as `kerno-desktop.exe`.
+- **`WebView2Loader.dll was not found`:** The portable MSVC build does not need this DLL (the loader is statically linked). This error can only occur with a source build that produced a standalone `WebView2Loader.dll` — in that case copy it into the exact same directory as `kerno-desktop.exe`. If the Desktop window does not open, first verify the Microsoft Edge WebView2 Runtime is installed.
 - **`Model State: NotInstalled`:** Expected on a clean install until a verified `.gguf` model and manifest entry are configured. Deterministic Persian/English NLP, semantic routing, previews, and read-only OS inspection remain functional offline.
 - **Exit code `3` on `kerno execute`:** Normal fail-closed security behavior — non-interactive CLI refuses confirmation-required or destructive actions instead of silently executing them.
 - **Package manager returns `ElevationRequired`:** Kerno never invokes `sudo`, `pkexec`, `runas`, or UAC elevation automatically. Run the native package manager explicitly yourself if administrative privileges are required.
